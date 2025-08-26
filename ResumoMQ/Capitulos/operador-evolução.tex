@@ -1,0 +1,55 @@
+\section{Operador Evolução}
+	Podemos também agora propor o seguinte operador $U(t,t_0)$ tal que:
+	\begin{equation*}
+	    \ket{\psi,t_1}=U(t_1,t_0)\ket{\psi,t_0}
+	\end{equation*}
+	e exigimos que ele conserve a probabilidade, e isso implica que ele seja unitário. Temos que:
+	\begin{equation*}
+        \label{eq:evolution_product}
+        \ket{\psi,t_2} = U(t_2,t_1)\ket{\psi,t_1} = U(t_2,t_1)U(t_1,t_0)\ket{\psi,t_0}
+    \end{equation*}
+    	Portanto, temos a seguinte igualdade:
+	
+	\begin{equation*}
+        \label{eq:evolution_product_operator}
+        U(t_2,t_0) = U(t_2,t_1)U(t_1,t_0)
+    \end{equation*}
+    
+	que mostra que o produto é uma evolução temporal e associativo. Fazendo $t_2=t_0$ temos que:
+	
+	\[I=U(t_0,t_1)U(t_1,t_0) \implies U^{-1}(t_1,t_0)=U(t_0,t_1)\]
+	
+	E também podemos escrever o operador $U(t_n,t_1)$ da seguinte forma:
+	
+	\[U(t_n,t_1)=U(t_n,t_{n-1}) \dots U(t_3,t_2)U(t_2,t_1)\]
+	Um resultado importante para a formulação dos propagadores. Assim, expandindo em Taylor até a primeira ordem, temos que $U(t,t_0)=I+\epsilon\Omega$ e, usando que $U^\dagger U=I$, onde o símbolo "$\dagger$" indica que este é o adjunto, podemos então:
+	
+	\[U^\dagger U=(I+\epsilon\Omega^\dagger t)(I+\epsilon\Omega t)=I+ \epsilon(\Omega^\dagger+\Omega)t+O(\epsilon^2)=I\]
+	
+	Desprezando os termos de segunda ordem, teremos que $\Omega=-\Omega^\dagger$. Esses operadores podem ser redefinidos utilizando a unidade imaginária, $\Omega=-\frac{i}{\hbar}H$. Porém, temos que na mecânica clássica o gerador da evolução temporal é o hamiltoniano, então podemos realizar o mesmo aqui, apenas redefinindo que $H \to H/\hbar$. Isso deve-se ao fato de que $H$ tem dimensão de energia, e a razão $H/\hbar$ tem dimensão de inverso de tempo, o que é consistente com a frequência $\omega$ via a relação de Planck $E=\hbar\omega$. Dessa forma, essa definição satisfaz as leis que foram obtidas anteriormente na teoria. E a partir dessa definição temos que o operador $U$ satisfaz a seguinte equação diferencial:
+	
+	\[\dv{t} U=-\frac{i}{\hbar}HU\]
+	
+	Podemos aplicar dos dois lados um vetor de estado, e essa equação será válida independentemente de $U$, então obtemos a seguinte equação que nos permite conhecer a evolução temporal dos vetores de estado. Essa equação é chamada de Equação de Schrödinger.
+	
+	\[i\hbar \dv{t} \ket{\psi,t}=H\ket{\psi,t}\]
+	Agora que é conhecido a equação que rege a dinâmica das funções de onda podemos tentar conhecer a variação temporal do valor esperado de um observável.
+	$$\dv{t}(\bra{\psi}A\ket{\psi})=-\frac{1}{i\hbar}\bra{\psi}HA\ket{\psi}+\bra{\psi} \pdv{A}{t} \ket{\psi}+\frac{1}{i\hbar}\bra{\psi}AH\ket{\psi}$$ 
+	
+	E definindo o seguinte operador 
+	
+	\begin{equation*}
+		\comm{A}{B}=AB-BA
+	\end{equation*}
+	E assim escrevemos a equação como
+	\begin{equation*}
+		\dv{\expval{A}}{t}=\frac{1}{i\hbar}\expval{\qty[A,H]}+\expval{\pdv{A}{t}}
+	\end{equation*}
+	Também pode ser escrito sem utilizar o valor esperado
+	
+	$$\dv{A}{t}=\frac{1}{i\hbar}\qty[A,H]+\pdv{A}{t}$$
+	
+	Então comparando com a equação que obtemos na mecânica clássica, vemos que a quantização canônica dos parenteses de poisson é
+	
+	$$ \qty{A, B} \to \frac{1}{i\hbar}\qty[A,B]$$
+	\newpage

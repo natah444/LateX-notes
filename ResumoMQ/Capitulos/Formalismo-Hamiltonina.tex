@@ -1,0 +1,101 @@
+\section{Formalismo Hamiltoniano}
+
+\textcolor{red}{Eu vou fazer observacoes em vermelho. Uma vez corrigidas voce pode eliminar minhas observacoes.}
+	
+	Partindo do formalismo lagrangiano da mecânica clássica temos que a ação é um funcional definido da seguinte forma:
+	
+	\begin{equation*}
+	    S\qty[q^i,\dot{q}^i,t]= \int_{t_1}^{t_2}L(q^i,\dot{q}^i,t) dt
+	\end{equation*}
+	
+	Onde a função $L(q^i,\dot{q}^i,t)$ é dita lagrangiana e $q^i(t)$ é uma curva parametrizada no espaço. Existe um interesse em buscar em quais curvas esse funcional é minimizado, podemos buscar uma noção de derivada para esse funcional, dita derivada funcional.
+	
+	\begin{equation*}
+	    \lim_{\epsilon \to 0}\frac{S\qty[q^i+\epsilon v^i]-S\qty[q^i]}{\epsilon}= \int dt \frac{\delta S}{\delta q^i} v^i	
+	\end{equation*}
+	Sendo que no lado direito da equação foi omitido o somatório e os intervalos de integração também foram omitidos, e somente serão expostos quando houver necessidade, o parâmetro $\epsilon$ é uma quantidade real, e as nossas funções $v^i$ são de tal forma que no contorno da região de integração elas são nulas. E assim, realizando as devidas operações e expandindo à primeira ordem, temos:
+	
+	\begin{equation*}
+		\delta S = \epsilon \int dt \qty(\pdv{L}{q^i}v^i + \pdv{L}{\dot{q}^i}\dot{v}^i) = \epsilon \int dt \qty(\pdv{L}{q^i}- \dv{t}\pdv{L}{\dot{q}^i})v^i+ \pdv{L}{q^i}v^i|^{t_2}_{t_1}
+	\end{equation*}
+	
+	    Assim, temos que a condição para que o termo de borda seja nulo é que $v^i(t_2)=v^i(t_1)=0$ para todo $i$ . Dessa forma, a derivada funcional da ação é:
+	
+    \begin{equation*}
+	\frac{\delta S}{\delta q_i}=\pdv{L}{q_i}- \dv{t}\pdv{L}{\dot{q}_i}
+    \end{equation*}
+	\newpage
+	Se buscarmos os caminhos que extremizam essa ação, teremos que esse termo será nulo. Para encontrar os caminhos de mínima ação partimos de um postulado: As soluções das equações de Euler-Lagrange são aquelas que minimizam a ação. Também podemos formular uma mecânica a partir da transformada específica da lagrangiana. A transformada de Legendre de uma Lagrangiana qualquer é dada por:
+    \begin{equation*}
+        \mathcal{L}_e\qty{L}(q^i,\pdv{L}{q^i},t):=\pdv{L}{q^i}q^i-L
+    \end{equation*}
+    Para que tenhamos uma estrutura suficientemente adequada para os propósitos físicos é necessária que essas funções possuam
+    \begin{equation*}
+        (\pdv[2]{L}{q^i}{q^j}) \geq 0
+    \end{equation*}
+    Uma generalização de funções convexas em N graus de liberdade.
+    Também podemos definir a seguinte variável :$\,p_i:= \pdv{L}{\dot{q_i}}$, dita momento conjugado. E assim, definir o que será chamado de Hamiltoniana do sistema. 
+    \begin{equation*}
+        H(q^i,p_i,t):=\mathcal{L}_e\qty{L}(q^i,p_i,t)= p_i\dot{q}^i - L
+    \end{equation*},\textcolor{red}{Voce pode indicar que vai definir a transformada de Legendre. Depois definir o momento e depois obter a lagrangeana.}
+	\textcolor{red}{sob que condicoes é possível escrever $\dot q^i$ em funcao de $p_i$?}
+	Agora que obtemos a Hamiltoniana do sistema, reescrever a ação $S$ em termos dela, e assim encontrar as equações de movimento.
+\begin{equation*}
+    S[q^i,p_i,t]= \int dt \, (p_i\dot{q}^i-H)
+\end{equation*}
+
+	E, realizando a variação funcional e requerendo que ela seja nula, teremos que:
+	
+	\begin{equation*}
+	     \delta S = \int dt \, (\delta p_i \,\dot{q}^i + p_i \delta \dot{q}^i - \pdv{H}{q}\delta q^i - \pdv{H}{p}\delta p_i) = 0
+	\end{equation*}
+	E a condições de contorno são: $\delta q^i(t_1)=\delta q^i(t_2)=0=\delta p_i(t_1)=\delta p_i(t_2)$ nos leva às seguintes duas equações:
+	\begin{align*}
+		\dot{p}_i&=-\pdv{H}{q^i}\\
+		\dot{q^i}&=\pdv{H}{p_i}
+	\end{align*}
+	Essas são as equações canônicas de Hamilton.
+	
+	Agora podemos conhecer como os observáveis mudam ao longo do tempo. Seja $A(q,p,t)$ um observável que dependa dessas variáveis, a sua derivada temporal total se torna:
+	
+	$$\dv{t} A=\pdv{A}{q_i}\dot{q}_i+\pdv{A}{p_i}\dot{p_i}+\pdv{A}{t}$$
+	
+	Mas nós conhecemos essas derivadas temporais devido às equações de Hamilton, então, substituindo, teremos que:
+	\begin{equation}
+	    \dv{t} A=\pdv{A}{q_i}\pdv{H}{p_i}-\pdv{A}{p_i}\pdv{H}{q_i}+\pdv{A}{t}
+	\end{equation}
+	
+	
+	E definindo agora o que será dito parênteses de Poisson 
+    \begin{equation*}
+        \qty{A, B} = \pdv{A}{q_i}\pdv{B}{p_i}-\pdv{A}{p_i}\pdv{B}{q_i},
+    \end{equation*}
+  Temos então uma forma de representar compactamente a evolução temporal de um observável da seguinte maneira:
+	
+	$$\dv{t} A=\qty{ A, H}+\pdv{A}{t}$$
+
+    Essa equação nos fornece a variação temporal de uma variável dinâmica no espaço que constituem os pontos $(q,p)$, esse espaço é dito o espaço de fase. Assim também pode ser visto que a condição para que seja uma constante de movimento é tal que.
+    \begin{equation*}
+        \qty{ A, H}=-\pdv{A}{t}
+    \end{equation*}
+    E se a variável dinâmica for independente explicitamente do tempo temos que
+    \begin{equation*}
+        \qty{ A, H}=0
+    \end{equation*}
+    Ou seja, é necessário que comute com os parenteses de Poisson, essa relação é importante para posteriormente, comentar sobre simetrias. Esses parenteses possuem as seguintes propriedades:
+    \begin{enumerate}[label=\roman*]
+        \item $\qty{A,B}=-\qty{B,A}$ (anticomutatividade)
+        \item $\qty{A+B,C+D}=\qty{A,C}+\qty{A,D}+\qty{B,C}+\qty{B,D}$ (bilinearidade)
+        \item $\qty{A,\qty{B,C}}+\qty{B,\qty{C,A}}+\qty{C,\qty{A,B}}=0$ (Identidade de Jacobi)
+    \end{enumerate}
+    Uma álgebra de Lie é uma espaço vetorial $\mathfrak{g}$ sobre um corpo $K$, dotado de uma operação 
+    \begin{equation*}
+        [.,.]:\mathfrak{g} \times \mathfrak{g} \to \mathfrak{g}
+    \end{equation*}
+    chamado usualmente de colchete de Lie ( ou comutador), essa operação tem que possuir as seguinte propriedades: anticomutatividade, bilinearidade e que satisfaça a Identidade de Jacobi. Então vemos que o espaço que lidando estamos dotado dos parênteses de Poisson constituem também uma álgebra de Lie. Também possuímos o que chama-se relações canônicas do Parenteses de Poisson.
+    \begin{align*}
+    \qty{q^i,p_j}=\delta^i_j\, ; \, \,
+    \qty{q^i,q^j}=\qty{p_i,p_j}=0
+    \end{align*}
+	\textcolor{red}{não é bom terminar uma secao em uma equacao. Deve ter uma discussao. O que podemos obter dessa equação? Quando $A$ é uma quantidade conservada/constante de movimento?. QUais sao as propriedades do Parenteses de Poisson, quais sao os PP fundamentais? ${q_i,p_j}$?}
+    \newpage

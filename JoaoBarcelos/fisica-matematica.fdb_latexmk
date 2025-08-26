@@ -1,0 +1,16 @@
+# Fdb version 4
+["pdflatex"] 1756045585.69627 "/home/nata/coisas/notas/latex/JoaoBarcelos/fisica-matematica.tex" "fisica-matematica.pdf" "fisica-matematica" 1756045586.01152 2
+  "/home/nata/coisas/notas/latex/JoaoBarcelos/fisica-matematica.tex" 1756045585.02983 6514 c8f233874a259def80f05ca5e90fed08 ""
+  "/usr/local/texlive/2025/texmf-dist/tex/latex/base/bk10.clo" 1748806692 8288 5fad9726bfdf9dca0dd3386f9d1d3e2a ""
+  "/usr/local/texlive/2025/texmf-dist/tex/latex/base/book.cls" 1748806692 23268 0045640547c14751e547e94fe4a0e0a8 ""
+  "/usr/local/texlive/2025/texmf-dist/web2c/texmf.cnf" 1749313668 42213 4e2ca030e8e2640502016e9e45868dcb ""
+  "/usr/local/texlive/2025/texmf-var/web2c/pdftex/pdflatex.fmt" 1755990272 3605797 339d9445bbdcb9d86774adf0d37b4b01 ""
+  "/usr/local/texlive/2025/texmf.cnf" 1755990105.12127 455 5b996dcaa0eb4ef14a83b026bc0a008c ""
+  "fisica-matematica.aux" 1756045577.69483 32 3985256e7290058c681f74d7a3565a19 "pdflatex"
+  "fisica-matematica.tex" 1756045585.02983 6514 c8f233874a259def80f05ca5e90fed08 ""
+  "pacote.sty" 0 -1 0 ""
+  (generated)
+  "fisica-matematica.aux"
+  "fisica-matematica.log"
+  "fisica-matematica.pdf"
+  (rewritten before read)

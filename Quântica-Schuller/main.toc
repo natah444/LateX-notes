@@ -1,0 +1,46 @@
+\contentsline {section}{Introduction}{1}{Doc-Start}%
+\contentsline {section}{\numberline {1}Axioms of quantum mechanics}{2}{section.1}%
+\contentsline {subsection}{\numberline {1.1}Desiderata}{2}{subsection.1.1}%
+\contentsline {subsection}{\numberline {1.2}The axioms of quantum mechanics}{5}{subsection.1.2}%
+\contentsline {section}{\numberline {2}Banach spaces}{9}{section.2}%
+\contentsline {subsection}{\numberline {2.1}Generalities on Banach spaces}{9}{subsection.2.1}%
+\contentsline {subsection}{\numberline {2.2}Bounded linear operators}{13}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}Extension of bounded linear operators}{21}{subsection.2.3}%
+\contentsline {section}{\numberline {3}Separable Hilbert Spaces}{25}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Relationship between norms and inner products}{25}{subsection.3.1}%
+\contentsline {subsection}{\numberline {3.2}Hamel versus Schauder}{33}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Separable Hilbert spaces}{35}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Unitary maps}{36}{subsection.3.4}%
+\contentsline {section}{\numberline {4}Projectors, bras and kets}{41}{section.4}%
+\contentsline {subsection}{\numberline {4.1}Projectors}{41}{subsection.4.1}%
+\contentsline {subsection}{\numberline {4.2}Closed linear subspaces}{42}{subsection.4.2}%
+\contentsline {subsection}{\numberline {4.3}Orthogonal projections}{43}{subsection.4.3}%
+\contentsline {subsection}{\numberline {4.4}Riesz representation theorem, bras and kets}{46}{subsection.4.4}%
+\contentsline {section}{\numberline {5}Measure theory}{49}{section.5}%
+\contentsline {subsection}{\numberline {5.1}General measure spaces and basic results}{49}{subsection.5.1}%
+\contentsline {subsection}{\numberline {5.2}Borel $\sigma $-algebras}{55}{subsection.5.2}%
+\contentsline {subsection}{\numberline {5.3}Lebesgue measure on $\mathbb {R}^d$}{57}{subsection.5.3}%
+\contentsline {subsection}{\numberline {5.4}Measurable maps}{58}{subsection.5.4}%
+\contentsline {subsection}{\numberline {5.5}Push-forward of a measure}{59}{subsection.5.5}%
+\contentsline {section}{\numberline {6}Integration of measurable functions}{60}{section.6}%
+\contentsline {subsection}{\numberline {6.1}Characteristic and simple functions}{60}{subsection.6.1}%
+\contentsline {subsection}{\numberline {6.2}Integration of non-negative measurable simple functions}{61}{subsection.6.2}%
+\contentsline {subsection}{\numberline {6.3}Integration of non-negative measurable functions}{63}{subsection.6.3}%
+\contentsline {subsection}{\numberline {6.4}Lebesgue integrable functions}{69}{subsection.6.4}%
+\contentsline {subsection}{\numberline {6.5}The function spaces $L^p(M,\Sigma ,\mu )$}{73}{subsection.6.5}%
+\contentsline {section}{\numberline {7}Self-adjoint and essentially self-adjoint operators}{78}{section.7}%
+\contentsline {subsection}{\numberline {7.1}Adjoint operators}{78}{subsection.7.1}%
+\contentsline {subsection}{\numberline {7.2}The adjoint of a symmetric operator}{79}{subsection.7.2}%
+\contentsline {subsection}{\numberline {7.3}Closability, closure, closedness}{80}{subsection.7.3}%
+\contentsline {subsection}{\numberline {7.4}Essentially self-adjoint operators}{81}{subsection.7.4}%
+\contentsline {subsection}{\numberline {7.5}Criteria for self-adjointness and essential self-adjointness}{82}{subsection.7.5}%
+\contentsline {section}{\numberline {8}Spectra and perturbation theory}{84}{section.8}%
+\contentsline {subsection}{\numberline {8.1}Resolvent map and spectrum}{84}{subsection.8.1}%
+\contentsline {subsection}{\numberline {8.2}The spectrum of a self-adjoint operator}{85}{subsection.8.2}%
+\contentsline {subsection}{\numberline {8.3}Perturbation theory for point spectra of self-adjoint operators}{86}{subsection.8.3}%
+\contentsline {section}{\numberline {9}Case study: momentum operator}{92}{section.9}%
+\contentsline {section}{\numberline {10}Inverse spectral theorem}{93}{section.10}%
+\contentsline {subsection}{\numberline {10.1}Projection-valued measures}{94}{subsection.10.1}%
+\contentsline {section}{\numberline {11}Spectral theorem}{95}{section.11}%
+\contentsline {section}{Further readings}{96}{section.11}%
+\contentsline {section}{Alphabetical Index}{98}{section*.2}%

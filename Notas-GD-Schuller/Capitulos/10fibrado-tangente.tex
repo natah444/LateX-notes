@@ -1,0 +1,135 @@
+\subsection{Espaço cotangente e o diferencial}
+ 
+ Seja M uma variedade  e $p \in M$.  O espaço cotangente em p é
+ 
+ \begin{equation*}
+ 	(T_pM)^*:=T^*_pM
+ \end{equation*}
+
+Como o espaço tangente possui dimensão finita, teremos que $T_pM \cong_{vec} T^*_pM$, assim podemos definir a base dual desse espaço como sendo $\qty{(dx^a)_p}$ definidas por
+
+\begin{equation*}
+	(dx^a)_p \qty\Big (\pdv{x^b})_p= \delta^a_b
+\end{equation*}
+Agora podemos definir espaços tensoriais
+
+Definição:  Seja M uma variedade e $p \in M$. Um espaço tensorial é definido como
+
+\begin{equation*}
+	(T^r_s)_p M:=(T^r_s)_p T_pM= \underbrace{T_pM \otimes \dots \otimes T_pM }_{\text{r vezes}} \otimes \underbrace{T^*_pM \otimes  \dots \otimes T^*_pM}_{\text{s vezes}}
+\end{equation*}
+
+Definição: Seja M,N variedades e seja $\phi: M \to N$ suave. A diferencial de $\phi$ no ponto $p$ é definida como
+
+\begin{eqnarray*}
+	d_p\phi : T_pM \xrightarrow{\sim} T_{\phi(p)}M \\
+	X \mapsto d_p\phi(X)
+\end{eqnarray*}
+
+Definida por 
+
+\begin{eqnarray*}
+	d_p \phi(X): \mathcal{C}^{\infty}(N) \to \mathbb{R}\\
+	g \mapsto X(g \circ \phi)
+\end{eqnarray*}
+A representação em cartas deixa mais claro a sua interpretação da sua definição.
+
+Seja M uma variedade e $(U,x)$ sua carta , N uma variedade e $(V,y)$ sua carta teremos que a representação do operador derivada direcional no ponto $p \in M$ é dado por $X_{\gamma,p}(f)=X^a\partial_a (f \circ x^{-1})(x(p))$. E então $X(g \circ \phi)=X^a \partial_a (g \circ \phi \circ x^{-1})=X^a \partial_a (g \circ id_N\circ \phi  \circ x^{-1})(x(p))=X^a \partial_a (g \circ y^{-1} \circ y \circ \phi \circ  x^{-1})(x(p))$. Agora precisamos entender o que cada função pode ser entendida, temos que a composição $y\phi x^{-1} \in y(V)$, podemos então conhecendo o cálculo definir uma função projeção da i-ésima coordenada de $y^i(y(p'))=y^i \in \mathbb{R}/, p' \in V$ e assim obtemos.
+
+\begin{equation*}
+	d_p \phi(X)(g)=X(g \circ \phi)=X^a \pdv{y^b}{x^a} \partial_b(g \circ y^{-1})(y(p'))
+\end{equation*} 
+Onde $p'=\phi(p)$
+
+E agora trazendo para uma notação mais compacta quando não houver ambiguidades, podemos
+\begin{equation*}
+	d_p \phi(X)(g)=X(g \circ \phi)= \tilde{X}^b \partial_b( g \circ y^{-1})|_{y(\phi(p))}=\tilde{X}(g) \in T_{\phi(p)}N
+\end{equation*}
+
+Definição: Seja M uma variedade e $f: M \to \mathbb{R}$ suave. $\text{O gradiente de } f \text{ em $p \in M$}$ é definido como
+
+\begin{eqnarray*}
+	d_pf : T_pM \xrightarrow{\sim} T_{f(p)}\mathbb{R} \cong_{vec} \mathbb{R}\\
+	X \mapsto d_pf(X):= X(id_\mathbb{R} \circ f)
+\end{eqnarray*}
+
+Falta mostrar a base do espaço dual cotangente
+
+\subsection{Push-Forward e Pull-back}
+O push-foward de uma função suave entre variedades é outro nome para o mapa diferencial dessa função no ponto p a notação agora será $d_p \phi \equiv (\phi_*)_p$
+
+Definição  Seja $\phi :M \to N$ uma mapa suave entre variedades. O pull-back de $\phi$ é dado por
+
+\begin{eqnarray*}
+	(\phi^*)_p : T^*_{\phi(g)}N \to T^*_pM
+\end{eqnarray*}
+
+Definido como
+
+\begin{eqnarray*}
+	(\phi^*)_p(\w): T_pM \to \mathbb{R}\\
+	X \mapsto  (\phi^*)_p(\w):=\w((\phi_*)_p(X))
+\end{eqnarray*}
+\subsection{Imersões e embebedamentos}
+\newpage
+\subsection{Fibrado Tangente}
+Seria interessante, definir um campo vetorial suave a cada ponto da variedade, porém como cada um deles percentem a um espaço distinto, fica mais complicado de definir-lo suavemente, podemos então definir o que se diz fibrado tangente.
+
+Definição : Dado uma variedade suave, o fibrado tangente em M é a união disjunta dos espaços tangentes à M
+\begin{equation*}
+	TM:=\bigsqcup_{p \in M}T_pM=\bigcup_{p \in M}(p,X)
+\end{equation*}
+Onde está equipado de uma projeção canônica $\pi$
+\begin{eqnarray*}
+	\pi : TM \to M\\
+		(p,X_p) \mapsto p		
+\end{eqnarray*}
+
+Agora seja $\mathcal{A}_M$ um atlas suave em M com $(U,x) \in \mathcal{A}_M$. Se $(X,p) \in preim_\pi(U) $ então $X \in T_{\pi((p,X))}M$. Posso definir um mapa tal que
+
+\begin{eqnarray*}
+	\xi : preim_\pi(U) \to x(U) \times \mathbb{R}^{dim M} \cong_{set} \mathbb{R}^{2 dim M}\\
+	(p,X_p) \mapsto (x(p),X^1_p,X^2_p, \dots X^{dim M}_p)
+\end{eqnarray*}
+
+E isso forma um atlas do fibrado tangente
+
+
+\begin{equation*}
+	\mathcal{A}_{TM}:=\{(preim_\pi(U),\xi) \,| \,(U,x) \in \mathcal{A}_M\}
+\end{equation*}
+
+e de forma similar podemos definir o fibrado cotangente
+
+\begin{equation*}
+	T^*M:= \bigsqcup_{p \in M} T^*_pM
+\end{equation*}
+E irei denotar o par ordenado $(p,X_p) \equiv X$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

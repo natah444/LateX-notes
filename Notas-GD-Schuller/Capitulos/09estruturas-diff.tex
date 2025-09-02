@@ -1,0 +1,69 @@
+\subsection{Espaços Tangentes à uma variedade}
+
+
+Definição: Seja $M$ uma variedade. Podemos definir um espaço vetorial sobre o seguinte conjunto 
+\begin{equation*}
+	\mathcal{C}^{\infty}:= \{f: M \to \mathbb{R}| f \text{ é suave}\}
+\end{equation*}
+
+O seguinte objeto é relevante para estudarmos como outros objetos variam ao longo de um parâmetro em uma variedade.
+
+Definição:  Uma curva suave $\gamma$ em $M$ é uma mapa suave $\gamma: I \subseteq \mathbb{R} \to M$.
+
+Agora conseguimos trazer a seguinte pergunta : Como as funções variam ao longo de uma curva em um ponto $p \in M$ ?
+
+Definição: Seja $\gamma: I \to M$ uma curva suave tal que $\gamma(0)=p$ e seja $f \in \mathcal{C}^{\infty}$. Dizemos que $X_{\gamma,p}$ é o operador derivada direcional ao longo da curva $\gamma$ no ponto p definido por :
+\begin{eqnarray*}
+	X_{\gamma,p}: \mathcal{C}^{\infty} \to \mathbb{R}\\
+	f \mapsto (f \circ \gamma)'(0)
+\end{eqnarray*}
+O operador X é dito como o vetor tangente à curva no ponto p, podemos então definir um espaço vetorial sobre esse conjunto de vetores tangentes a um ponto.
+
+\begin{equation*}
+	T_pM:=\{X_{\gamma,p} \, |\,\gamma \text{ é suave em p}\}
+\end{equation*}
+
+Sendo que teremos duas operaações dadas por:
+
+\begin{eqnarray*}
+	\oplus : T_pM \times T_pM \to T_pM\\
+	(X_{\gamma,p},X_{\delta,p}) \mapsto  X_{\gamma,p} \oplus X_{\delta,p}	 
+\end{eqnarray*}
+
+E 
+
+\begin{eqnarray*}
+	\odot : \mathbb{R} \times T_pM \to T_pM\\
+	(\lambda,X_{\delta,p}) \mapsto  \lambda \odot X_{\delta,p}	 
+\end{eqnarray*}
+
+Sendo que essas duas operações estão definidas para toda $f \in \mathcal{C}^{\infty}$
+
+
+\begin{eqnarray*}
+ (X_{\gamma,p} \oplus X_{\delta,p})(f):=(X_{\gamma,p}(f)+X_{\delta,p})(f)	 
+\end{eqnarray*}
+
+E 
+
+\begin{eqnarray*}
+	(\lambda \odot X_{\gamma,p})(f):=\lambda X_{\gamma,p}(f)	 
+\end{eqnarray*}
+
+Com essas operações, o espaço tangente no ponto $p$ é um espaço vetorial. Para demonstrar esse fato, encontre a representação em coordenadas $(U,x)$de cada objeto e dai será direto sua demonstração ( pelo menos mostrar que essas operações estão sim bem definidas ( fiz no papel por isso nao escrevi mucha conta)).
+\newpage
+\subsection{Algebra e Derivações}
+
+
+Definição: Uma álgebra sobre um corpo K é uma quádrupla $(A,+, \cdot, \bullet)$ em que a tripla $(A,+, \cdot)$ é um K-espaço vetorial e que $\bullet: A \times A \to A$ seja K-bilinear.
+
+Temos a deinição também de uma álgebra associativa, unital ou abeliana. e também de um tipo especial apresentado logo a seguir.
+
+Definição: Uma álgebra de Lie é uma algebra em que o produto $v \bullet w$ é dado por um $\qty[-,-]$ e que satisfaça:
+
+\begin{enumerate}[label=\roman*)]
+	\item  Antissimetria :$\qty[v,w]=-\qty[w,v]$ \\
+	\item Identidade de Jacobi :$ \qty[u,\qty[v,w]]+ \qty[v,\qty[w,u]]+\qty[w,\qty[u,v]]=0$
+\end{enumerate}
+
+

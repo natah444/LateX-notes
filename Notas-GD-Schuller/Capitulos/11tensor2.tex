@@ -1,0 +1,43 @@
+\subsection{Campos vetoriais}
+Definição: Seja M uma variedade suave e seja $TM \xrightarrow{\pi} M$ um fibrado tangente. Um campo vetorial em M é um seção suave do fibrado tangente i.e um mapa  suave $\sigma : M \rightarrow TM$ sendo que $\pi \circ \sigma=id_M$. o conjunto dos campos vetoriais definidos em $TM$ é
+
+\begin{equation*}
+	\Gamma (TM):=\{\sigma : M \to TM \, | \, \sigma \text{ é suave e } \pi \circ \sigma= id_M\}
+\end{equation*}
+
+Definição : Seja $\phi: M \to N$ suave. O push-forward de $\phi_*$ é definido como
+\begin{eqnarray*}
+	\phi_* : TM \to TN\\
+		X \mapsto (\phi_*)_{\pi(X)}(X)
+\end{eqnarray*}
+
+De forma similar definimos o pull-back por
+
+\begin{eqnarray*}
+	\phi^* : T^*N \to T^*M\\
+	\w \mapsto \w((\phi^*)_{\pi(X)}(X))
+\end{eqnarray*}
+
+Para eu definir um push-foward para os campos vetoriais, existe um problema, seja $\Phi_*:\Gamma (TM)\to\Gamma (TN)$ , porém existe problemas dado a continuidade da função $\Phi_*(\sigma)$ ... (irei mostrar quando entender melhor ainda isso) para contornar isso tudo basta que $\phi$ seja um diffeomorfismo. E define que 
+\begin{equation*}
+	\Phi_*(\sigma):= \phi_* \circ \sigma \phi^{-1}
+\end{equation*}
+
+E podemos então $\Phi_*(\sigma)=\tau= \phi_* \circ \sigma \phi^{-1}$. Aplicando então dos dois lados da equação $\phi$. Temos que $\tau \circ \phi= \phi_* \circ \sigma$
+
+Agora podemos definir operações para fazer esse conjunto um $\mathcal{C}^\infty(M)$-módulo, a operação $\oplus$ será definida usualmente porém
+
+\begin{eqnarray*}
+	\odot: C^{\infty}(M) \times \Gamma(TM) \to \Gamma(TM) \\
+		(f, \sigma) \mapsto f \odot \sigma
+\end{eqnarray*}
+
+Onde,
+	\begin{equation*}
+	(f \odot \sigma)(p):= f(p)\sigma(p)
+	\end{equation*} 
+	
+\subsection{Aneis e módulos sobre um anél}
+
+Definição: Um anél é uma tripla $(R,+, \vdot)$ em que $(R, +)$ é um grupo abeliano e a segunda operação é associativa é distributiva com a operação soma.
+

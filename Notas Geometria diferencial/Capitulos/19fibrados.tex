@@ -1,4 +1,25 @@
 \subsection{Fibrados}
+	\textbf{Definição 6.1.} Sejam $F$, $M$, e $E$ variedades $C^r$ e seja $\pi: E \to M$ uma aplicação $C^r$. A quádrupla $(E, \pi, M, F)$ é chamada de fibrado $C^r$ (localmente trivial) se para cada ponto $p \in M$ existe um conjunto aberto $U$ contendo $p$ e um difeomorfismo $C^r$, $\phi: \pi^{-1}(U) \to U \times F$ tal que o seguinte diagrama comuta:
+	
+	
+	Em geometria diferencial, a atenção é geralmente focada em fibrados $C^\infty$ (fibrados suaves), mas o caso contínuo também é de interesse. Nós nos restringiremos ao caso suave.
+	\vspace{1cm}
+
+	\textbf{Definição 6.2.} Se $(E, \pi, M, F)$ é um fibrado suave, então $E$ é chamado o espaço total, $\pi$ é chamado a projeção do fibrado, $M$ é chamado o espaço base e $F$ é chamado a fibra típica. Para cada $p \in M$, o conjunto $F_p := \pi^{-1}(p)$ é chamado a fibra sobre p.
+	
+	Como a notação de quádrupla é complicada, é comum denotar um fibrado por um único símbolo. Por exemplo, poderíamos escrever $\xi$ (E, $\pi, M, F$). Na literatura, é comum ver $E$ referir-se tanto ao espaço total quanto ao próprio fibrado (um abuso de notação). O mapa $\pi$ também é uma maneira comum de referenciar o fibrado.
+	
+	\vspace{1cm}
+	
+	\textbf{Definição 6.5 (Morfismo de fibrado (tipo I)).} Sejam $\xi_1 = (E_1, \pi_1, M, F_1)$ e $\xi_2 = (E_2, \pi_2, M, F_2)$ fibrados lisos com o mesmo espaço base $M$. Um **morfismo de fibrado (tipo I) sobre** $M$ de $\xi_1$ para $\xi_2$ é uma aplicação lisa $h: E_1 \to E_2$ tal que o seguinte diagrama comuta:
+	
+	Este tipo de morfismo também é chamado de M-morfismo. Se $h$ também for um difeomorfismo, então $h$ é chamado de isomorfismo de fibrado sobre M e, neste caso, os fibrados são ditos isomórficos sobre M ou equivalentes. Um isomorfismo de fibrado para si mesmo é chamado de automorfismo de fibrado.
+	
+	\vspace{1cm}
+	
+	\textbf{Definição 6.11.} Seja $\xi = (E, \pi, M, F)$ um fibrado e $G$ um grupo de Lie. Suponha que temos uma ação esquerda efetiva $\lambda: G \times F \to F$. Seja $\{ ( \phi_\alpha, U_\alpha )\}$ um atlas de fibrado para $\xi$. Suponha que para cada interseção não vazia $U_\alpha \cap U_\beta$ exista uma aplicação lisa $g_{\alpha\beta}: U_\alpha \cap U_\beta \to G$ tal que $\lambda(g_{\alpha\beta}(p), y) = \Phi_\alpha |_p \Phi_\beta|_p (y)$ para todos $p \in U_\alpha \cap U_\beta$ e $y \in F$. Então o atlas $\{( \phi_\alpha, U_\alpha )\}$ é chamado de atlas de fibrado $(G, \lambda)$. Se a ação $\lambda$ é compreendida ou padrão de alguma forma, também se fala de um atlas de fibrado $G$.
+	
+	Como a ação $\lambda$ na definição acima é assumida como efetiva, segue-se que a família $\{g_{\alpha\beta}\}$ satisfaz as condições de cociclo.
 \subsection{Um grupo de lie agindo sobre uma variedade}
 Um mapa suave "$\triangleright: G \times M \to M$ é dito uma ação pela esquerda se
 

@@ -1,5 +1,7 @@
 \subsection{Fibrados}
-	\textbf{Definição 6.1.} Sejam $F$, $M$, e $E$ variedades $C^r$ e seja $\pi: E \to M$ uma aplicação $C^r$. A quádrupla $(E, \pi, M, F)$ é chamada de fibrado $C^r$ (localmente trivial) se para cada ponto $p \in M$ existe um conjunto aberto $U$ contendo $p$ e um difeomorfismo $C^r$, $\phi: \pi^{-1}(U) \to U \times F$ tal que o seguinte diagrama comuta:
+	\textbf{Definição.} Sejam $F$, $M$, e $E$ variedades $C^r$ e seja $\pi: E \to M$ uma aplicação $C^r$. A quádrupla $(E, \pi, M, F)$ é chamada de fibrado $C^r$ (localmente trivial) se $\forall p \in M : \exists U \subset M: p \in U : $ tal que $\phi: \pi^{-1}(U) \to U \times F$ tal que
+	
+	\begin{equation*}
 	
 	
 	Em geometria diferencial, a atenção é geralmente focada em fibrados $C^\infty$ (fibrados suaves), mas o caso contínuo também é de interesse. Nós nos restringiremos ao caso suave.
@@ -17,9 +19,26 @@
 	
 	\vspace{1cm}
 	
-	\textbf{Definição 6.11.} Seja $\xi = (E, \pi, M, F)$ um fibrado e $G$ um grupo de Lie. Suponha que temos uma ação esquerda efetiva $\lambda: G \times F \to F$. Seja $\{ ( \phi_\alpha, U_\alpha )\}$ um atlas de fibrado para $\xi$. Suponha que para cada interseção não vazia $U_\alpha \cap U_\beta$ exista uma aplicação lisa $g_{\alpha\beta}: U_\alpha \cap U_\beta \to G$ tal que $\lambda(g_{\alpha\beta}(p), y) = \Phi_\alpha |_p \Phi_\beta|_p (y)$ para todos $p \in U_\alpha \cap U_\beta$ e $y \in F$. Então o atlas $\{( \phi_\alpha, U_\alpha )\}$ é chamado de atlas de fibrado $(G, \lambda)$. Se a ação $\lambda$ é compreendida ou padrão de alguma forma, também se fala de um atlas de fibrado $G$.
+	\textbf{Definição 6.11.} Seja $\xi = (E, \pi, M, F)$ um fibrado e $G$ um grupo de Lie. Suponha que temos uma ação esquerda efetiva $\lambda: G \times F \to F$. Seja $\{ ( \phi_\alpha, U_\alpha )\}$ um atlas de fibrado para $\xi$. Suponha que para cada interseção não vazia $U_\alpha \cap U_\beta$ exista uma aplicação lisa $g_{\alpha\beta}: U_\alpha \cap U_\beta \to G$ tal que $\lambda(g_{\alpha\beta}(p), y) = \Phi_{\alpha \beta} |_p (y)$ para todos $p \in U_\alpha \cap U_\beta$ e $y \in F$. Então o atlas $\{( \phi_\alpha, U_\alpha )\}$ é chamado de atlas de fibrado $(G, \lambda)$. Se a ação $\lambda$ é compreendida ou padrão de alguma forma, também se fala de um atlas de fibrado $G$.
 	
-	Como a ação $\lambda$ na definição acima é assumida como efetiva, segue-se que a família $\{g_{\alpha\beta}\}$ satisfaz as condições de cociclo.
+	\newpage
+	\textbf{Definição 6.13.} Seja $\xi_1 = (E_1, \pi_1, M_1, F)$ um $(G, \lambda)$-fibrado com sua estrutura de $(G, \lambda)$-fibrado determinada pela classe de equivalência estrita do atlas $(G, \lambda)$ $\{(\varphi_\alpha, U_\alpha)\}_{\alpha \in A}$. Seja $\xi_2 = (E_2, \pi_2, M_2, F)$ um $(G, \lambda)$-fibrado com sua estrutura de $(G, \lambda)$-fibrado determinada pela classe de equivalência estrita do atlas $(G, \lambda)$ $\{(\psi_\beta, V_\beta)\}_{\beta \in B}$. Então um \emph{morfismo tipo II de fibrado} $h : \xi_1 \rightarrow \xi_2$ é chamado de um \emph{morfismo de $(G, \lambda)$-fibrados} ao longo de $h$ se:
+		
+	\begin{itemize}
+		\item[(i)] $\hat{h}$ transporta cada fibra de $E_1$ difeomorficamente em uma fibra correspondente de $E_2$;
+		
+		\item[(ii)] Sempre que $U_\alpha \cap h^{-1}(V_\beta)$ não for vazio, existe uma aplicação suave $h_{\alpha\beta} : U_\alpha \cap h^{-1}(V_\beta) \rightarrow G$ tal que, para cada $p \in U_\alpha \cap h^{-1}(V_\beta)$, temos:
+		
+		\[
+		\tilde{t}_\beta \circ \hat{h} \circ t_\alpha^{-1}(p, y) = (h_{\alpha\beta}(p), \lambda(h_{\alpha\beta}(p), y))
+		\]
+		
+		para todo $y \in F$, onde, como de costume, $\varphi_\alpha = (\pi_1, t_\alpha)$ e $\psi_\beta = (\pi_2, \tilde{t}_\beta)$.
+	\end{itemize}
+	
+	Se $M_1 = M_2$ e $h = \mathrm{id}_M$, então chamamos $\hat{h}$ uma \emph{equivalência de $(G, \lambda)$-fibrados} sobre $M$. (Neste caso, $\hat{h}$ é um difeomorfismo.) A condição (ii) simplesmente afirma que $\hat{h}$ deve ser dada pela ação em cada fibra quando vista em cartas $(G, \lambda)$. Para que essa definição seja válida, deve-se mostrar que é bem-definida. Ou seja, deve-se mostrar que a condição (ii) é independente da escolha dos representantes $\{(\varphi_\alpha, U_\alpha)\}_{\alpha \in A}$ e $\{(\psi_\beta, V_\beta)\}_{\beta \in B}$ das classes de equivalência estrita de atlas que definem as estruturas de $(G, \lambda)$-fibrado.
+	
+	O fibrado produto $\mathrm{pr}_1 : M \times F \rightarrow M$ tem uma estrutura trivial de $(G, \lambda)$-fibrado para qualquer $G$ atuando em $F$. De fato, basta tomar a estrutura dada pelo único atlas $\{(\mathrm{id}_{M \times F}, M)\}$, onde temos o cociclo de transição resultante $\{g_{11}\}$, e onde $g_{11}(x) := e$ para todo $x$. De fato, se $\{U_\alpha\}$ é qualquer cobertura aberta de $M$, então $\{(\mathrm{id}_{U_\alpha \times F}, U_\alpha)\}_{\alpha \in A}$ é um atlas $(G, \lambda)$ estritamente equivalente a $\{(\mathrm{id}_{M \times F}, M)\}$ e portanto define a mesma estrutura trivial de $(G, \lambda)$-fibrado. Por fibrado trivial de $(G, \lambda)$ sobre $M$ entendemos ou este produto $(G, \lambda)$-fibrado ou qualquer outro que seja equivalente a ele.
 \subsection{Um grupo de lie agindo sobre uma variedade}
 Um mapa suave "$\triangleright: G \times M \to M$ é dito uma ação pela esquerda se
 

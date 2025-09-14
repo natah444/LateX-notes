@@ -1,7 +1,59 @@
 \subsection{Conjuntos}
+Não irei tratar das definições de conjuntos aqui, irei dar a noção básica de algumas operações entre conjuntos,
 
-Adotando o ponto de vista ingênuo da teoria dos conjuntos, irei apenas definir um conjunto como sendo algo formado por elementos e que possui uma relação básica entre um objeto e conjunto dito relação de pertinência " $\in$". Um conjunto fica definido pelo axioma da especificação, i.e, podemos definir um conjunto para o qual os elementos sejam aqueles que satisfazem o proposição "p" .
+Seja X,Y conjuntos tal que sejam subconjuntos de A temos as seguintes operações interessantes
 
-\begin{equation*}
-	X=\qty{x ; p(x) \, \text{seja verdade}}
-\end{equation*}
+\begin{itemize}
+	\item $\forall x \in X \rightarrow x \in Y  \iff X \subset Y $
+	\item $\forall z \in Z : z \in X \lor z \in Y \iff Z=X \cup Y $
+	\item $\forall z \in Z : z \in X \land z \in Y \iff Z=X \cap Y $
+\end{itemize}
+
+E agora irei demonstrar as propriedades em que o livro do Elon listou,
+
+1)Mostre que $A \cup \emptyset=A$
+
+	Seja $x \in A \cup \emptyset$ então ele pertence tanto a $A$ ou quanto a $\emptyset$,vejamos primeiro caso. Se x pertencer a $A$, já basta, agora se x pertence ao conjunto vazio, teremos que como o vazio possuir elemento é uma sentença falsa podemos concluir qualquer outra verdade então por vacuidade teremos que x pertence a $A$. Portanto, $A \cup \emptyset \subset A$. Reciprocamente, como $x \in A \implies x \in A \cup \emptyset$, os conjuntos são de fato os mesmos.
+	
+2)Mostre que $A \cup A= A$
+
+	Seja $x$ que pertença a união, como em cada um dos casos $x \in A$ então $A \cup A \subset A$. Reciprocamente, temos então que $x \in A \rightarrow x \in A \cup A$ é sempre verdade logo é uma implicação, portanto $A \subset A \cup A$
+	
+3) Mostre que $A \cup B = B \cup A$
+
+	Seja $ x \in A \cup B : x \in A \lor x \in B \iff x \in B \lor x \in A \iff x \in B \cup A$. Logo, como são equivalentes as proposições os conjuntos são os mesmos.
+	
+4) Mostre que $(A \cup B) \cup C = A \cup ( B \cup C)$
+
+Seja $ x \in (A \cup B) \cup C \iff x \in (A \cup B) \lor x \in C \iff x \in A \lor x \in B \lor x \in C \iff x \in A \lor x \in B \cup C \iff x \in A \cup ( B \cup C)$
+
+5) $ A \cup B =A \iff B \subset A$
+
+Suponhamos primeiro que $A \cup B =A$ então $ x \in A \cup B \iff A$ ,i.e   $A \cup B \subset A$ então, para o caso em que $ x \in B \implies x \in A$. Dessa forma, como foi um elemento arbitrário temos que $B \subset A$. Reciprocamente, suponha que B seja um subconjunto de A então a sua união será $A \cup B = \{ x ; x \in A \lor x \in B\} \implies \{x ; x \in A \lor x \in A \}=A$. Então está provado. 
+
+\section{Exercicios}
+1) Dados os conjuntos A e B, seja X um conjunto com as seguintes propriedades:
+\begin{itemize}
+	\item $A \subset X \text{ e } B \subset X$
+	\item Se $A \subset Y \text{ e } B \subset Y $ então $X \subset Y$
+\end{itemize}
+
+Prove que $X=A \cup B$
+
+Demonstração: Seja $x \in A \cup B \iff x \in A \lor x \in B$ como $A,B \subset X$ temos que $x \in A \lor x \in B \implies x \in X \lor x \in X \iff x \in X$, então $A \cup B \subset X$. Reciprocamente, temos $A \subset A \cup B \land B \subset A \cup B \implies X \subset A \cup B$. Logo pela propriedade de inclusão ser anti simétrica temos que $X= A \cup B$.
+
+2)
+
+3)Sejam $A,B \subset E$. Prove $A \cap B = \emptyset$ se, e somente se, $A \subset B^c$. Prove também que $A \cup B =E$ se, e somente se, $A^c \subset B$ 
+
+Demonstração:  Suponha que a intercção seja vazia, então não existe elemento em que pertença simultaneamente a $A$ e $B$, então $ \forall x \in A \implies \forall x \notin B \iff  \forall x \in B^c $, isto é, $A \subset B^c$. Para a segunda parte do exercício, suponha que o complementar de A é subconjunto de B, então como sabemos que $A \cup A^c=E$ teremos que
+$E \cup B=(A \cup A^c )\cup B=A \cup ( A^c \cup B)=A \cup B$, mas como $B \subset E$ então $E \cup B= E$. Dessa forma, a recíproca esta provada, agora partirei para a implicação,
+
+4)Dados $A,B \subset E$, prove que $A \subset B$ se , e somente se, $A \cap B^c= \emptyset$
+
+Demonstração: Se A for subconjunto de B,$ \forall x \in A \implies x \in B$ então $A \cap B^c= \{x ; x \in A \land x \notin B\}$.Portanto, $x \in A \cap B^c \iff x \in B \land x \in B^c$.Como isso é uma contradição, então é de fato vazio.Reciprocamente, seja $x \in A \cap B^c \iff x \in A \land x \in B^c$, mas como é vazio então, se $x \in A \iff x \notin B^c \iff x \in B$, justamente a definição de subconjunto.
+
+6) Dados $A,B \subset E$ são tais que $A \cap X = \emptyset$ e $A \cup X =E$. Prove que $X=A^c$
+
+	Como, $A \cap X = \emptyset \iff \neg (\exists x : x \in A \land x \in X) \iff \forall x : x \in A^c \lor x \in X^c$, então seja $x \in X$ para que a sentença seja verdadeira é necessário que $x \in A^c$, pois já que não pode pertencer ao complemento do conjunto X por isso ser uma contradição, assim $X \subset A^c$.Reciprocamente, seja $ x \in A^c$, claro que $x \in E$ então $ x \in A \cup X$, como essa implicação é verdadeira, temos que alguma da proposições tem que ser, vemos que $ x \in A \cup X \iff x \in A \lor x \in X$ a primeira é falsa, pois não há elementos que pertençam ao conjunto e seu complemento, então nos resta apenas com a proposição $x \in X$. Dessa forma, temos que por implicações, $(x \in A^c \implies x \in X) \iff A^c \subset X$.  
+

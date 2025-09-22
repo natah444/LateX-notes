@@ -1,0 +1,183 @@
+Eu agora irei trazer a noção do gradiente de uma função escalar $f: \mathbb{R}^3 \to \mathbb{R}$. A derivada parcial se assume bem conhecida, agora busco definir uma derivada dita derivada direcional por:
+
+\begin{equation}
+	\dv{f}{v}:= \lim_{\epsilon \to 0}\frac{f(x+\epsilon v)-f(x)}{\epsilon}
+\end{equation}
+Fazendo uma expansão em Taylor $f(x+\epsilon v)=f(x)+\epsilon \sum_{i}^{3} v^i\pdv{f}{x^i}$ é fácil de ver que
+
+\begin{equation}
+	\dv{f}{v}= \nabla f \cdot v
+\end{equation}
+onde $\nabla f= \pdv{f}{x^1}e_1+\pdv{f}{x^2}e_2+\pdv{f}{x^2}e_2+\pdv{f}{x^3}e_3$
+
+Então é facil de ver que a nossa definição depende de gradiente depende de um sistema de coordenadas e também do produto interno definido no espaço. O diferencial de uma função em avaliada em um vetor e em um ponto é dada por
+
+\begin{equation}
+	d_pf(v)=\sum_{i}^{}v^i \pdv{f}{x^i}(p)= \nabla f \cdot v (f(p))
+\end{equation}
+
+Podemos reescrever $df$ omitirei o ponto $p$. $df= \sum \pdv{f}{x^i}dx^i$, onde o $\{dx^i\}$ é a base dual. E como isso é uma definição que não depende do produto interno ela depende somente dos sistemas de coordenadas ( muito útil a frente).
+E o operador gradiente é um operador que $\nabla_V : \mathcal{F} \to V$. Que pega funções e retorna vetores, veja que o grad depende do espaço ( do produto interno)
+
+Agora podemos buscar em definir o divergente de uma função vetorial, a forma mais clássica é definir como o fluxo ao longo de um volume no limite indo a 0. Seja $F: R^3 \to R^3$
+
+\begin{equation}
+	\div{F}:= \frac{1}{V} \int_{ \partial V}{F \cdot dS}
+\end{equation}
+Para o sistema cartesiano e considerando que o volume definido pelas bases ( cubo)
+
+$F=F_1 e_1+F_2 e_2 +F_3 e_3$ e o cubo esta com um dos vértices
+ em 0 e tem lados 2a
+ Então o volume infinitesimal do cubo é $V=6\Delta x\Delta y \Delta z $
+
+ 
+Lado 1: $\sigma_1(u,v)=(x+\Delta x,u,v) ;\sigma_u=(0,1,0); \sigma_v=(0,0,1);\sigma_u \wedge 
+\sigma_v=e_1$
+
+Lado 2: $\sigma_2(u,v)=(x-\Delta x,v,u) ;\sigma_u=(0,0,1); \sigma_v=(0,1,0); \sigma_u \wedge \sigma_v=-e_1$
+
+Lado 3: $\sigma_3(u,v)=(u,x +\Delta y,v) ;\sigma_u=(1,0,0); \sigma_v=(0,0,1);\sigma_u \wedge \sigma_v=e_2$
+
+Lado 4: $\sigma_4(u,v)=(v,x-\Delta y,u) ;\sigma_u=(0,0,1); \sigma_v=(1,0,0);\sigma_u \wedge \sigma_v=-e_2$
+
+Lado 5: $\sigma_5(u,v)=(u,v,x+\Delta z) ;\sigma_u=(1,0,0); \sigma_v=(0,1,0);\sigma_u \wedge \sigma_v=e_3$
+
+Lado 6: $\sigma_6(u,v)=(v,u,x-\Delta z) ;\sigma_u=(0,1,0); \sigma_v=(1,0,0);\sigma_u \wedge \sigma_v=-e_3$
+
+E a integral de superfície se torna
+
+\begin{equation}
+	\sum_{i}^{6} \iint_{\sigma(A)} F \cdot \hat{n}_idA_i
+\end{equation}
+
+As integrais podem ser aproximadas
+
+1) $\iint F_1(x+\Delta x,y,z)=F_1(x,y,z)+\Delta x \pdv{F_1}{x}(x,y,z)$
+
+2) $\iint F_1(x-\Delta x,y,z)=F_1(x,y,z)-\Delta x \pdv{F_1}{x}(x,y,z)$
+
+3) $\iint F_2(x,y+\Delta y,z)=F_2(x,y,z)+\Delta y \pdv{F_2}{y}(x,y,z)$
+
+4) $\iint F_2(x,y-\Delta y,z)=F_2(x,y,z)-\Delta y \pdv{F_2}{y}(x,y,z)$
+
+5) $\iint F_3(x,y,z+\Delta z)=F_3(x,y,z)+\Delta z \pdv{F_3}{z}(x,y,z)$
+
+6) $\iint F_3(x+h,y,z-\Delta z)=F_3(x,y,z)-\Delta z \pdv{F_3}{z}(x,y,z)$
+
+Porém os lados impar realizam um produto com +$e_i$ e os pares $-e_i$. Dessa forma teremos
+
+\begin{eqnarray*}
+		F_1(x,y,z)+\Delta x \pdv{F_1}{x}(x,y,z) 2\Delta y 2\Delta z + 	-F_1(x,y,z)+\Delta x \pdv{F_1}{x}(x,y,z) 2\Delta y 2\Delta z+ 	F_2(x,y,z)+\Delta y \pdv{F_2}{2}(x,y,z) 2\Delta x 2\Delta z \\  	-F_2(x,y,z)+\Delta y \pdv{F_2}{y}(x,y,z) 2\Delta x 2\Delta z+  	F_3(x,y,z)+\Delta z \pdv{F_3}{z}(x,y,z) 2\Delta x 2\Delta y + 	-F_3(x,y,z)+\Delta z \pdv{F_3}{z}(x,y,z) 2\Delta x 2\Delta y\\= 2\Delta x \pdv{F_1}{x}(x,y,z) 2\Delta y 2\Delta z+ 2\Delta y \pdv{F_2}{y}(x,y,z) 2\Delta x 2\Delta z+ 2\Delta z \pdv{F_3}{z}(x,y,z) \Delta x \Delta y= (\pdv{F_1}{x}+\pdv{F_2}{y}+\pdv{F_3}{z}) 6\Delta x \Delta y \Delta z=(\pdv{F_1}{x}+\pdv{F_2}{y}+\pdv{F_3}{z}) V
+\end{eqnarray*}
+
+E agora voltando a definição de divergente temos então que
+
+\begin{equation*}
+	\div{F}= \pdv{F_1}{x}+\pdv{F_2}{y}+\pdv{F_3}{z}
+\end{equation*}
+
+
+Agora temos por fim mais um operador diferencial que é o rotacional
+
+\begin{equation*}
+	\curl{F}\cdot \hat{n}= \lim_{A \to 0} \frac{1}{A}\oint_{\gamma} F \cdot d\gamma
+\end{equation*}
+
+Agora irei focar apenas na integral
+\begin{eqnarray*}
+	\oint_\gamma F \cdot d\gamma=\sum_{i}\oint_{\gamma_i} F \cdot \gamma_i=\int F_1(x+h,y,z)dx-F_1(x-h,y,z)dx+\int F_2(x,y+h,z)dy-F_2(x,y-h,z)dy+ \\ \int   =\pdv{F_1}{x}2hdx+\pdv{F_2}{y}2hdy
+\end{eqnarray*}
+
+Agora substitui esse resultado na definição de rotacional
+
+
+\begin{equation*}
+	\curl{F} \cdot e_3:= (\curl{F})_3=\lim_{A \to 0} \frac{1}{4h^2}(\pdv{F_1}{y}4h^2-\pdv{F_2}{x}4h^2)= \pdv{F_1}{y}-\pdv{F_2}{x}
+\end{equation*}
+
+Agora irei passar para o sistema de coordenadas cilindricas $(r,\phi,z)$ sendo que as transformações são
+
+\begin{eqnarray*}
+		x= r \cos(\phi)\\
+		y=r \sin(\phi)\\
+		z=z \quad \quad \quad
+\end{eqnarray*}
+ 
+ A temos que essa transformação faz nosso vetor posição se torne $\vec{X}=re_r+ze_z$, podemos obter como o produto interno muda conforme os vetores tangentes a cada ponto
+ 
+ Seja $X(r,\phi,z)=(r\cos(\phi),r\sin(\phi),z);$
+ 
+ Os versores são
+ \begin{eqnarray*}
+ 	\tilde{e}_1:=X_r=\cos(\phi)e_1+\sin(\phi)e_2 \\
+ 	\tilde{e}_1:=X_\phi=-\sin(\phi)e_1+\cos(\phi)e_2 \\
+ 	\tilde{e}_3:=X_z=1e_3 
+ \end{eqnarray*}
+ 
+ Podemos induzir o produto interno nesse novo sistema conhecendo então como é o produto desses vetores da base por meio do sistema anterior e isso gera o uma aplicação linear simétrica positiva definida  $g:T_pM \times T_pM \to \mathbb{R}$ que varia ponto a ponto no espaço tangente dito tensor métrico riemanniano
+ 
+ \begin{equation}
+ 	g_{ij}:=X_i \cdot X_j
+ \end{equation}
+ E para esse sistema de coordenadas o tensor métrico é dado por:
+	\begin{equation}
+		g= diag(1,r^2,1)
+	\end{equation}
+
+E o produto interno será dado por:
+
+\begin{equation*}
+	g(X,Y)=g_{ij}X^iY^j
+\end{equation*}
+	Também podemos usando o tensor realizar um isomorfismo e passar de um vetor a um covetor( elemento do espaço dual) e então $g(X,-)=g_{ij}X^i dx^j$
+	
+Agora vejamos que como $df(v)$ é a derivada ao longo de $v$ a noção de gradiente fica em $df= \pdv{f}{x^i}dx^i$. Assim encaramos que as componentes do operador gradiente são na realidade as componentes de um covetor ( assim como devia ser) e agora podemos realizar o isomorfismo e transforma-lo em vetor por meio de $g^{-1}(df,-)=g^{ij}(\nabla f)_i e_j=g^{ij}\partial_i f e_j$
+
+e dai obtemos que o operador gradiente também sua outra representação 
+
+\begin{equation*}
+	\nabla(f)= \sum_{ij} g^{ij}\partial_i(f) e_j
+\end{equation*}
+
+Agora que obtemos o operador nabla em um sistema de coordenadas qualquer realizamos a definição com o produto interno no espaço 
+
+
+\begin{eqnarray*}
+	\div{F}=()
+\end{eqnarray*}
+
+E agora usando o tensor métrico das cilindricas temos então que:
+
+\begin{eqnarray*}
+	\nabla f= g^{1 1}\partial_1 f e_1+g^{1 2}\partial_1 f e_2 +g^{1 3}\partial_1 f e_3+g^{2 1}\partial_2 f e_1+g^{2 2}\partial_2 f e_2+g^{2 3}\partial_2 f e_3+g^{3 1}\partial_3 f e_1+g^{3 2}\partial_3 f e_2+g^{3 3}\partial_3 f e_3
+\end{eqnarray*}
+
+\begin{equation}
+	\nabla f =(\partial_1 f) e_1+\frac{1}{r^2}(\partial_2 f) e_2+(\partial_3 f) e_3
+\end{equation}
+
+Para o caso do divergente temos que o produto interno do operador com outro vetor é o divergente. Mesmo não sendo exatamente isso podemos formular essa ideia trazendo como uma Derivação específica
+
+
+\begin{eqnarray*}
+	\div{F}=(d\tilde{x}^i\tilde{\partial}_i)(F^k\tilde{e}_k)=d\tilde{x}^i(\tilde{e}_k)(\tilde{\partial}_iF^k)+d\tilde{x}^iF^k \tilde{\partial}_i(\tilde{e}_k)=\tilde{\partial}_i (g^{\lambda i}F_\lambda)+d\tilde{x}^i(\tilde{\partial}_i(\tilde{e}_k))g^{\lambda i}F_\lambda 
+\end{eqnarray*}
+
+E com essa formula obtém-se para um sistema de coordenadas ortogonal
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

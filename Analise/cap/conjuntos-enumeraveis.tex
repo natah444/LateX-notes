@@ -1,0 +1,30 @@
+Seja dados, um conjunto $\mathbb{N}$, e uma função $s: \mathbb{N} \to \mathbb{N}$ injetora que $\mathbb{N}-s(\mathbb{N})=\{1\}$ E temos o principio de indução, dado um subconjunto dos naturais tal que um pertença a ele, e para todo elemento de X, terá que seu sucessor também estará então $X=\mathbb{N}$. Definamos a operação soma por:
+
+\begin{equation*}
+	m+n:=s^n(m)
+\end{equation*}
+
+Então podemos por essa definição ver que 
+
+\begin{eqnarray*}
+	m+1=s^1(m)s(m) \\
+	m+s(n)=s^{s(n)}(m)=s \circ s^n(m)=s(m+n)
+\end{eqnarray*}
+
+A ultima das igualdades é associatividade em 1, mostrarei que vale para p. Seja $X=\{p \in \mathbb{N}; m+s^p(n)=s^p(m+n), \forall m,n \in \mathbb{N}\}$ $1 \in X$. Com efeito, por construção tem que $m+s(n)=s^{s(n)}(m)=s(s^n(m))=s(m+n)$, então seja $p \in X$ vejamos então
+$m+s^{s(p)}(n)=m+s(s^p(n))=m+s(n+p)=s^{s(n+p)}(m)=s(s^{n+p}(m))=s(m+s^p(n))=s(s^p(m+n))=s^{s(p)}(m+n)$. Dessa forma $s(p) \in X$, então $X=\mathbb{N}$
+
+
+Agora abandonando essa notação irei demonstrar a comutatividade. Seja $X=\{n \in \mathbb{N}; m+n=n+m, \forall m \in \mathbb{N}\}$ $1 \in X $ De fato, seja $Y=\{m \in \mathbb{N}; m+1=1+m, 1 \in \mathbb{N}\}$ $1 \in Y$ por construção e então seja $a \in Y$ e $a+1$ seu sucessor.
+
+\begin{eqnarray}
+	(a+1)+1=a+(1+1)=(1+1)+a=1+(1+a)=1+(a+1)
+\end{eqnarray}
+
+Sendo que foi utilizado associatividade e que $a,1 \in Y$ Dessa forma, temos que $Y=\mathbb{N}$. Portanto, $1 \in X$, agora seja $n \in X$ e $n+1$ seu sucessor.
+
+\begin{eqnarray*}
+	(n+1)+m=n+(1+m)=(1+m)+n=(m+1)+n=m+(n+1)
+\end{eqnarray*}
+
+Então, $X=\mathbb{N}$

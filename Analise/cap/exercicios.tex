@@ -1,0 +1,39 @@
+\subsection{Capitulo 1}
+1.1) Dados os conjuntos A e B, seja X um conjunto com as seguintes propriedades:
+\begin{itemize}
+	\item $A \subset X \text{ e } B \subset X$
+	\item Se $A \subset Y \text{ e } B \subset Y $ então $X \subset Y$
+\end{itemize}
+
+Prove que $X=A \cup B$
+
+\textbf{Demonstração}: Seja $x \in A \cup B \iff x \in A \lor x \in B$ como $A,B \subset X$ temos que $x \in A \lor x \in B \implies x \in X \lor x \in X \iff x \in X$, então $A \cup B \subset X$. Reciprocamente, temos $A \subset A \cup B \land B \subset A \cup B \implies X \subset A \cup B$. Logo pela propriedade de inclusão ser anti simétrica temos que $X= A \cup B$.
+
+1.2)
+
+1.3)Sejam $A,B \subset E$. Prove $A \cap B = \emptyset$ se, e somente se, $A \subset B^c$. Prove também que $A \cup B =E$ se, e somente se, $A^c \subset B$ 
+
+\textbf{Demonstração}:  Suponha que a intercção seja vazia, então não existe elemento em que pertença simultaneamente a $A$ e $B$, então $ \forall x \in A \implies \forall x \notin B \iff  \forall x \in B^c $, isto é, $A \subset B^c$. Para a segunda parte do exercício, suponha que o complementar de A é subconjunto de B, então como sabemos que $A \cup A^c=E$ teremos que
+$E \cup B=(A \cup A^c )\cup B=A \cup ( A^c \cup B)=A \cup B$, mas como $B \subset E$ então $E \cup B= E$. Dessa forma, a recíproca esta provada, agora partirei para a implicação,
+
+1.4)Dados $A,B \subset E$, prove que $A \subset B$ se , e somente se, $A \cap B^c= \emptyset$
+
+\textbf{Demonstração}: Se A for subconjunto de B,$ \forall x \in A \implies x \in B$ então $A \cap B^c= \{x ; x \in A \land x \notin B\}$.Portanto, $x \in A \cap B^c \iff x \in B \land x \in B^c$.Como isso é uma contradição, então é de fato vazio.Reciprocamente, seja $x \in A \cap B^c \iff x \in A \land x \in B^c$, mas como é vazio então, se $x \in A \iff x \notin B^c \iff x \in B$, justamente a definição de subconjunto.
+
+1.6) Dados $A,B \subset E$ são tais que $A \cap X = \emptyset$ e $A \cup X =E$. Prove que $X=A^c$
+
+\textbf{Demonstração}: Como, $A \cap X = \emptyset \iff \neg (\exists x : x \in A \land x \in X) \iff \forall x : x \in A^c \lor x \in X^c$, então seja $x \in X$ para que a sentença seja verdadeira é necessário que $x \in A^c$, pois já que não pode pertencer ao complemento do conjunto $X$ por isso ser uma contradição, assim $X \subset A^c$.Reciprocamente, seja $ x \in A^c$, claro que $x \in E$ então $ x \in A \cup X$, como essa implicação é verdadeira, temos que alguma da proposições tem que ser, vemos que $ x \in A \cup X \iff x \in A \lor x \in X$ a primeira é falsa, pois não há elementos que pertençam ao conjunto e seu complemento, então nos resta apenas com a proposição $x \in X$. Dessa forma, temos que por implicações, $(x \in A^c \implies x \in X) \iff A^c \subset X$.  A
+
+1.16) Dado uma família de conjuntos $(A_{\lambda})_{\lambda \in L}$, seja $X$ um conjunto que possui as seguintes propriedades:
+
+\begin{itemize}
+	\item $\forall \lambda \in L, \text{tem-se } A_\lambda \subset X $
+	\item Se $ A_\lambda \subset Y , \forall \lambda \in L, \text{então } X \subset Y$
+\end{itemize}
+Prove então que $X=\bigcup_{\lambda \in L}A_\lambda$
+
+Demonstração: $x \in \bigcup_{\lambda \in L}A_\lambda \iff \exists \lambda \in L: x \in A_\lambda \implies x \in X$, sendo que a última implicação foi devido ao item 1, portanto $\bigcup_{\lambda \in L}A_\lambda \subset X$. Reciprocamente, seja $Y=\bigcup_{\lambda \in L}A_\lambda$, $A_\lambda \subset Y$ De fato, $x \in A_\lambda \implies \exists \lambda \in L : x \in A_\lambda \iff x \in \bigcup_{\lambda \in L}A_\lambda$, para $\lambda$ qualquer. Então pelo item 2, tem-se que $X \subset \bigcup_{\lambda \in L}A_\lambda$.
+
+\subsection{Capitulo 2}
+
+2.1)

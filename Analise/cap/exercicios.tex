@@ -13,7 +13,7 @@ Prove que $X=A \cup B$
 
 1.3)Sejam $A,B \subset E$. Prove $A \cap B = \emptyset$ se, e somente se, $A \subset B^c$. Prove também que $A \cup B =E$ se, e somente se, $A^c \subset B$ 
 
-\textbf{Demonstração}:  Suponha que a intercção seja vazia, então não existe elemento em que pertença simultaneamente a $A$ e $B$, então $ \forall x \in A \implies \forall x \notin B \iff  \forall x \in B^c $, isto é, $A \subset B^c$. Para a segunda parte do exercício, suponha que o complementar de A é subconjunto de B, então como sabemos que $A \cup A^c=E$ teremos que
+\textbf{Demonstração}:  Suponha que a intersecção seja vazia, então não existe elemento em que pertença simultaneamente a $A$ e $B$, então $ \forall x \in A \implies \forall x \notin B \iff  \forall x \in B^c $, isto é, $A \subset B^c$. Para a segunda parte do exercício, suponha que o complementar de A é subconjunto de B, então como sabemos que $A \cup A^c=E$ teremos que
 $E \cup B=(A \cup A^c )\cup B=A \cup ( A^c \cup B)=A \cup B$, mas como $B \subset E$ então $E \cup B= E$. Dessa forma, a recíproca esta provada, agora partirei para a implicação,
 
 1.4)Dados $A,B \subset E$, prove que $A \subset B$ se , e somente se, $A \cap B^c= \emptyset$
@@ -36,4 +36,31 @@ Demonstração: $x \in \bigcup_{\lambda \in L}A_\lambda \iff \exists \lambda \in
 
 \subsection{Capitulo 2}
 
-2.1)
+2.1) Prove que, na presença dos axiomas P1 e P2, o axioma (A) abaixo é equivalente a P3. (A) Para todo subconjunto não-vazio $A \subset N$, tem-se $A-s(A) \neq 0$
+
+\begin{proof}
+	O axioma P1 garante a injetividade de $s$ e o P2 garante que $N-s(N)=\{1\}$. Então seja $X$ um conjunto qualquer não-vazio, se $1 \in X$ e com o novo axioma temos que $X-s(X)={1}$. então $n \in X$
+	
+\end{proof}
+2.2) Dados os números naturais a, b, prove que existe um numero natural $m$ tal que $m\cdot a > b$
+\begin{proof}
+	Seja $a\geq 1$, temos pela monotonicidade $a \cdot S(b) \geq
+	S(b)> b$. Logo, temos que tomando $m=S(b)$. Como foi escolhido $a,b$ arbitrários temos que hipótese é verdadeira.
+	
+\end{proof} 
+ 2.3) Seja a um número natural. Se um conjunto X é tal que  $a\in$ X e, além disso, $n \in$ X $\implies n+1 \in$ X, então X contém todos os números naturais maiores que $a$.
+ 
+ \begin{proof}
+ 	Seja X um conjunto que satisfaça a hipótese, então suponha que $a=1$. Se torna o principio de indução e como $X=\mathbb{N}$.Se  $a>1$ então $a+1 \in X$. Supondo que vale $a+n \in X$ temos que como $a+n \in X$ temos que seu sucessor também, então por indução vale para qualquer $n \in \mathbb{N}$. Dessa forma, todos os números maiores que $a$ pertencem a X. 
+ \end{proof}
+ \begin{problema}
+ 	Um elemento $a \in \mathbb{N}$ chama-se antecessor de $b \in \mathbb{N}$ quando se tem $a <b $ mas não existe $c \in \mathbb{N}$ tal que $a<c<b$. Prove que, exceto $1$, todo número natural possui um antecessor.
+ \end{problema}
+ 
+ \begin{proof}
+ 	Seja $a=S(1)$ temos que $S(1)>1$. Logo, $1$ é antecessor de $S(1)$, utilizando o problema anterior sabemos que se definindo $X=\{n; n+1 \in X\}$, se $a \in X$ esse conjunto possui todos os naturais maiores ou iguais a $a$. Então vale o principio de indução e todos os números naturais em exceção do $1$ possui antecessor.
+ \end{proof}
+ 
+ \begin{proof}
+ 	
+ \end{proof}

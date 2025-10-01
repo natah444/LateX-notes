@@ -1,0 +1,214 @@
+\documentclass{article}
+\usepackage{pacotepessoal}
+\title{Metodos B - Lista 1}
+\newtheorem{problema}{Exercício}
+
+\begin{document}
+	\section{Problemas}
+	\begin{problema}
+		1) (3.0) Classifique as equações abaixo, encontrando a equação característica. No item (a)
+		obtenha as integrais gerais da equação característica e escreva sua forma canônica em
+		cada região do domínio de definição onde seu tipo se conserva. No item (b), com o auxílio
+		da mudança de variável u(x,y) = v(x,y) exp(ax + by), reescreva-a em termos da variável
+		v(x,y) e escolha a e b de modo que os coeficientes das derivadas de primeira ordem se
+		anulem (assuma A, B e C constantes reais).
+		
+		\begin{enumerate}
+			\item (1,5) $x^2u_{xx}+2xyu_{xy}-3y^2u_{yy}-2xu_x+4yu_y+16x^4u=0$
+			\item (1,5) $2au_{xx}+2au_{xy}+au_{yy}+2bu_x+2cu_y+u=0$
+		\end{enumerate}
+	\end{problema}
+	\begin{proof}[Item 1]
+		A parte principal da equação é
+		\begin{equation*}
+			x^2u_{xx}+2xyu_{xy}-3y^2u_{yy}
+		\end{equation*}
+		Vemos que como podemos escrever essa parte como $\sum_{i,j=1}^{2}a_{ij}u_{x_ix_j}$. Comparando os termos vemos que $a_{11}=x^2, \quad a_{12}=a_{21}=xy, \quad a_{22}=3y^2$.
+		
+		\begin{equation*}
+			\Delta=a^2_{12}-a_{11}a_{22}=x^2y^2+3x^2y^2=4x^2y^2 \geq 0
+		\end{equation*}
+	Então seu tipo é hiperbólica
+		
+		Seja, a equação das curvas características
+		
+		\begin{equation*}
+			\dv{y}{x}=\frac{a_{12} \pm \sqrt{a_{12}^2-a_{11}a_{22}}}{2a_{11}}
+		\end{equation*}
+	Resolvendo para a derivada em $y$ temos que
+			\begin{equation*}
+			\dv{y}{x}=\frac{xy + \sqrt{4x^2y^2}}{x^2}=\frac{xy \pm 2|xy|}{x^2}=\frac{y \pm 2y}{x}
+			\end{equation*}
+	Onde foi considerado que $xy >0$
+	
+	Agora encontremos as duas soluções:
+	
+	\begin{enumerate}
+		\item Curva $\xi$
+		\begin{eqnarray*}
+			\dv{y}{x}=\frac{y + 2y}{x}=\frac{3y}{x} \iff \frac{dy}{y}=\frac{3dx}{x}= \\
+			\ln(y)=\ln(x^3)+k_1 \iff y=K_1{x^3} \iff \xi(x,y)=\frac{y}{x^3}	
+		\end{eqnarray*}
+		
+		\item Curva $\eta$
+		\begin{eqnarray*}
+			\dv{y}{x}=\frac{y - 2y}{x}=\frac{-y}{x} \iff \frac{dy}{y}=\frac{-dx}{x}= \\
+			\ln(y)=\ln(x^{-1})+k_2 \iff y=K_2{x^{-1}} \iff \eta(x,y)=xy	
+		\end{eqnarray*}
+	\end{enumerate}
+	
+	Agora que foi descoberto as curvas é necessário encontrar suas derivadas transformar a EDP em sua forma canônica.
+	\begin{eqnarray*}
+		\xi_x=\frac{-3y}{x^4} \\
+	\end{eqnarray*}
+	Sabendo que $u_x=\xi_x u_\xi+\eta_x u_\eta=-\frac{3y}{x^4}u_\xi+y u_\eta$ e que
+	\begin{eqnarray*}
+	u_{xy}=\xi_{xy}u_\xi+\xi_x(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_{xy} u_\eta+\eta_x(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})\\
+	u_{xx}=\xi_{xx} u_\xi+\xi_x(\xi_x u_{\xi \xi}+\eta_x u_{\xi \eta})+\eta_{xx} u_\eta+\eta_x(\xi_x u_{\xi \eta}+\eta_x u_{\eta \eta})\\
+	u_{yy}=\xi_{yy} u_\xi+\xi_y(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_{yy} u_\eta+\eta_y(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})
+		\end{eqnarray*}
+	Substituindo obtém-se
+		\begin{eqnarray*}
+			u_x = -\frac{3y}{x^4} u_\xi + y u_\eta \\
+			u_y = \frac{1}{x^3} u_\xi + x u_\eta
+		\\
+		u_{xy} = -\frac{3}{x^4} u_\xi + u_\eta - \frac{3y}{x^7} u_{\xi\xi} - \frac{2y}{x^3} u_{\xi\eta} + xy u_{\eta\eta}
+		\\
+		u_{xx} = \frac{12y}{x^5} u_\xi + \frac{9y^2}{x^8} u_{\xi\xi} - \frac{6y^2}{x^4} u_{\xi\eta} + y^2 u_{\eta\eta}
+		\\		u_{yy} = \frac{1}{x^6} u_{\xi\xi} + \frac{2}{x^2} u_{\xi\eta} + x^2 u_{\eta\eta}
+	\end{eqnarray*}
+
+		
+Assim a equação diferencial parcial se torna.
+
+\begin{eqnarray*}
+	x^2(\frac{12y}{x^5} u_\xi + \frac{9y^2}{x^8} u_{\xi\xi} - \frac{6y^2}{x^4} u_{\xi\eta} + y^2 u_{\eta\eta})+2xy(-\frac{3}{x^4} u_\xi + u_\eta - \frac{3y}{x^7} u_{\xi\xi} - \frac{2y}{x^3} u_{\xi\eta} + xy u_{\eta\eta})\\
+	-3y^2(\frac{1}{x^6} u_{\xi\xi} + \frac{2}{x^2} u_{\xi\eta} + x^2 u_{\eta\eta})-2x(-\frac{3y}{x^4} u_\xi + y u_\eta)+4y(\frac{1}{x^3} u_\xi + x u_\eta)+16x^4u \Rightarrow \\
+	\frac{12y}{x^3} u_\xi + \frac{9y^2}{x^6} u_{\xi\xi} - \frac{6y^2}{x^2} u_{\xi\eta} + 2x^2y^2 u_{\eta\eta}-\frac{6y}{x^3} u_\xi + 2xyu_\eta - \frac{6y^2}{x^6} u_{\xi\xi} - \frac{4y^2}{x^2} u_{\xi\eta} + x^2y^2 u_{\eta\eta}\\-\frac{3y^2}{x^6} u_{\xi\xi} - \frac{6y^2}{x^2} u_{\xi\eta} -3 y^2x^2 u_{\eta\eta}+\frac{6y}{x^3} u_\xi -2xy u_\eta+\frac{4y}{x^3} u_\xi + 4yx u_\eta+16x^4u=0
+\end{eqnarray*}
+\begin{eqnarray*}
+	(12\xi-6\xi+6\xi+4\xi)u_\xi+(9\xi^2-6\xi^2-3\xi^2)u_{\xi \xi}+(2\eta^2+\eta^2-3\eta^2)u_{\eta \eta}+(-6\xi \eta-4\xi \eta-6\xi \eta)u_{\xi \eta}+(2\eta -2\eta+4 \eta)u_{\eta}\\+16\frac{\eta}{\xi}u=0 \\
+\end{eqnarray*}
+Simplificando temos que
+\begin{eqnarray*}
+	(16\xi)u_\xi+(-16\xi\eta)u_{\xi \eta}+(4 \eta)u_{\eta}+16\frac{\eta}{\xi}u=0 
+\end{eqnarray*}
+	Então agora isolando o termo $u_{\xi\eta}$, para obtermos a forma canônica e 
+
+\begin{equation}
+	u_{\xi \eta}=\frac{1}{\xi \eta}u_\xi+\frac{1}{4\xi} u_\eta+\frac{1}{\xi^2}u 
+\end{equation}
+\end{proof}
+\newpage
+\begin{proof}[Item 2]
+	\begin{equation*}
+		2au_{xx}+2au_{xy}+2bu_{x}+2cu_{u}+u=0
+	\end{equation*}
+
+Temos que $\Delta=a^2 \geq 0$
+Temos então que
+
+\begin{enumerate}
+	\item Curva $\xi$
+	
+	$\dv{y}{x}=\frac{a +a}{2a}=1/2 \Rightarrow y=\frac{x}{2}+\xi \Rightarrow \xi=y-\frac{x}{2}$
+	\item Curva $\eta$
+	
+	$\dv{y}{x}=\frac{a -a}{2a}=0 \Rightarrow y=\eta $
+\end{enumerate}
+ Como qualquer derivada segunda nessas curvas resultarão zero teremos que 
+ 
+ \begin{eqnarray*}
+ 	u_{xy}=\xi_x(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_x(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})\\
+ 	u_{xx}=\xi_x(\xi_x u_{\xi \xi}+\eta_x u_{\xi \eta})+\eta_x(\xi_x u_{\xi \eta}+\eta_x u_{\eta \eta})\\
+ 	u_{yy}=\xi_y(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_y(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})
+ \end{eqnarray*}
+ 
+	
+\end{proof}
+
+\begin{problema}
+	2) (1.0) Com base no fenômeno físico, deduza a equação de difusão de partículas,
+	explicando as passagens da demonstração e indicando as hipóteses e lei(s) física(s)
+	utilizada(s). Compare a equação de difusão com a equação da condução de calor. Por fim
+	examine a equação de difusão no estado estacionário identificando o tipo de equação.
+\end{problema}
+
+\begin{proof}[Questão 2]
+	O fenômeno de difusão ocorre quando queremos descrever a passagem de partículas de um meio para outro meio
+\end{proof}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+\end{document}

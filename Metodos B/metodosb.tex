@@ -57,15 +57,27 @@
 		\end{eqnarray*}
 	\end{enumerate}
 	
-	Agora que foi descoberto as curvas é necessário encontrar suas derivadas transformar a EDP em sua forma canônica.
-	\begin{eqnarray*}
-		\xi_x=\frac{-3y}{x^4} \\
-	\end{eqnarray*}
-	Sabendo que $u_x=\xi_x u_\xi+\eta_x u_\eta=-\frac{3y}{x^4}u_\xi+y u_\eta$ e que
+	Agora que foi encontrado as curvas, é necessário encontrar suas derivadas transformar a EDP em sua forma canônica.
+	\begin{align*}
+		\xi_{x}& = -\frac{3y}{x^4}&  
+		\xi_{xx}& = \frac{12}{x^5}&
+		\xi_{xy}&=-\frac{3}{x^4}& 
+		\xi_{y}& = \frac{1}{x^3}&  
+		\xi_{yy}& = 0&\\
+		\eta_{x}& = y&  
+		\eta_{xx}& =0 &
+		\eta_{xy}&=1& 
+		\eta_{y}& =x &  
+		\eta_{yy}& = 0&	
+	\end{align*}
+	\newpage
+	E derivando da forma devida obtém-se
 	\begin{eqnarray*}
 	u_{xy}=\xi_{xy}u_\xi+\xi_x(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_{xy} u_\eta+\eta_x(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})\\
 	u_{xx}=\xi_{xx} u_\xi+\xi_x(\xi_x u_{\xi \xi}+\eta_x u_{\xi \eta})+\eta_{xx} u_\eta+\eta_x(\xi_x u_{\xi \eta}+\eta_x u_{\eta \eta})\\
-	u_{yy}=\xi_{yy} u_\xi+\xi_y(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_{yy} u_\eta+\eta_y(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})
+	u_{yy}=\xi_{yy} u_\xi+\xi_y(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_{yy} u_\eta+\eta_y(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})\\
+	u_x=\xi_x u_\xi+\eta_x u_\eta\\
+	u_y=\xi_y u_\xi+\eta_y u_\eta
 		\end{eqnarray*}
 	Substituindo obtém-se
 		\begin{eqnarray*}
@@ -81,14 +93,14 @@
 		
 Assim a equação diferencial parcial se torna.
 
-\begin{eqnarray*}
-	x^2(\frac{12y}{x^5} u_\xi + \frac{9y^2}{x^8} u_{\xi\xi} - \frac{6y^2}{x^4} u_{\xi\eta} + y^2 u_{\eta\eta})+2xy(-\frac{3}{x^4} u_\xi + u_\eta - \frac{3y}{x^7} u_{\xi\xi} - \frac{2y}{x^3} u_{\xi\eta} + xy u_{\eta\eta})\\
+\begin{align*}
+	x^2(\frac{12y}{x^5} u_\xi + \frac{9y^2}{x^8} u_{\xi\xi} - \frac{6y^2}{x^4} u_{\xi\eta} + y^2 u_{\eta\eta})+2xy(-\frac{3}{x^4} u_\xi + u_\eta - \frac{3y}{x^7} u_{\xi\xi} - \frac{2y}{x^3} u_{\xi\eta} + xy u_{\eta\eta}) \\
 	-3y^2(\frac{1}{x^6} u_{\xi\xi} + \frac{2}{x^2} u_{\xi\eta} + x^2 u_{\eta\eta})-2x(-\frac{3y}{x^4} u_\xi + y u_\eta)+4y(\frac{1}{x^3} u_\xi + x u_\eta)+16x^4u \Rightarrow \\
-	\frac{12y}{x^3} u_\xi + \frac{9y^2}{x^6} u_{\xi\xi} - \frac{6y^2}{x^2} u_{\xi\eta} + 2x^2y^2 u_{\eta\eta}-\frac{6y}{x^3} u_\xi + 2xyu_\eta - \frac{6y^2}{x^6} u_{\xi\xi} - \frac{4y^2}{x^2} u_{\xi\eta} + x^2y^2 u_{\eta\eta}\\-\frac{3y^2}{x^6} u_{\xi\xi} - \frac{6y^2}{x^2} u_{\xi\eta} -3 y^2x^2 u_{\eta\eta}+\frac{6y}{x^3} u_\xi -2xy u_\eta+\frac{4y}{x^3} u_\xi + 4yx u_\eta+16x^4u=0
-\end{eqnarray*}
-\begin{eqnarray*}
-	(12\xi-6\xi+6\xi+4\xi)u_\xi+(9\xi^2-6\xi^2-3\xi^2)u_{\xi \xi}+(2\eta^2+\eta^2-3\eta^2)u_{\eta \eta}+(-6\xi \eta-4\xi \eta-6\xi \eta)u_{\xi \eta}+(2\eta -2\eta+4 \eta)u_{\eta}\\+16\frac{\eta}{\xi}u=0 \\
-\end{eqnarray*}
+	\frac{12y}{x^3} u_\xi + \frac{9y^2}{x^6} u_{\xi\xi} - \frac{6y^2}{x^2} u_{\xi\eta} + x^2y^2 u_{\eta\eta}-\frac{6y}{x^3} u_\xi + 2xyu_\eta - \frac{6y^2}{x^6} u_{\xi\xi} - \frac{4y^2}{x^2} u_{\xi\eta} + 2x^2y^2 u_{\eta\eta}\\-\frac{3y^2}{x^6} u_{\xi\xi} - \frac{6y^2}{x^2} u_{\xi\eta} -3 y^2x^2 u_{\eta\eta}+\frac{6y}{x^3} u_\xi -2xy u_\eta+\frac{4y}{x^3} u_\xi + 4yx u_\eta+16x^4u=0
+\end{align*}
+\begin{align*}
+	(12\xi-6\xi+6\xi+4\xi)u_\xi+(9\xi^2-6\xi^2-3\xi^2)u_{\xi \xi}+(2\eta^2+\eta^2-3\eta^2)u_{\eta \eta}+\\(-6\xi \eta-4\xi \eta -6\xi \eta)u_{\xi \eta}+(2\eta -2\eta+4 \eta)u_{\eta}+16\frac{\eta}{\xi}u=0 
+\end{align*}
 Simplificando temos que
 \begin{eqnarray*}
 	(16\xi)u_\xi+(-16\xi\eta)u_{\xi \eta}+(4 \eta)u_{\eta}+16\frac{\eta}{\xi}u=0 
@@ -96,36 +108,51 @@ Simplificando temos que
 	Então agora isolando o termo $u_{\xi\eta}$, para obtermos a forma canônica e 
 
 \begin{equation}
-	u_{\xi \eta}=\frac{1}{\xi \eta}u_\xi+\frac{1}{4\xi} u_\eta+\frac{1}{\xi^2}u 
+	u_{\xi \eta}=\frac{1}{\eta}u_\xi+\frac{1}{4\xi} u_\eta+\frac{1}{\xi^2}u 
 \end{equation}
 \end{proof}
 \newpage
 \begin{proof}[Item 2]
 	\begin{equation*}
-		2au_{xx}+2au_{xy}+2bu_{x}+2cu_{u}+u=0
+		2au_{xx}+2au_{xy}+au_{yy}+2bu_{x}+2cu_{y}+u=0
 	\end{equation*}
 
-Temos que $\Delta=a^2 \geq 0$
-Temos então que
+Temos que $\Delta=-a^2 \leq 0$ Então é elíptica.
+Realizando a seguinte transformação interna $u(x,y)=v(x,y) \exp(\alpha x+\beta y)$. Podemos encontrar novas variáveis que nos auxiliem.
 
-\begin{enumerate}
-	\item Curva $\xi$
-	
-	$\dv{y}{x}=\frac{a +a}{2a}=1/2 \Rightarrow y=\frac{x}{2}+\xi \Rightarrow \xi=y-\frac{x}{2}$
-	\item Curva $\eta$
-	
-	$\dv{y}{x}=\frac{a -a}{2a}=0 \Rightarrow y=\eta $
-\end{enumerate}
- Como qualquer derivada segunda nessas curvas resultarão zero teremos que 
- 
- \begin{eqnarray*}
- 	u_{xy}=\xi_x(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_x(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})\\
- 	u_{xx}=\xi_x(\xi_x u_{\xi \xi}+\eta_x u_{\xi \eta})+\eta_x(\xi_x u_{\xi \eta}+\eta_x u_{\eta \eta})\\
- 	u_{yy}=\xi_y(\xi_y u_{\xi \xi}+\eta_y u_{\xi \eta})+\eta_y(\xi_y u_{\xi \eta}+\eta_y u_{\eta \eta})
- \end{eqnarray*}
- 
-	
+Nessa transformação as derivadas ficam:
+
+\begin{eqnarray*}
+	u_x=(v_x +\alpha v) \exp(\alpha x+\beta y)\\
+	u_y=(v_y +\beta v )\exp(\alpha x+\beta y)\\
+	u_{xy}=(v_{xy} +\beta v_x+\alpha v_y+\alpha \beta v)\exp(\alpha x+\beta y)\\
+	u_{xx}=(v_{xx} +2\alpha v_x+\alpha ^2v)\exp(\alpha x+\beta y)\\
+	u_{yy}=(v_{yy} +2\beta v_y+\beta^2v)\exp(\alpha x+\beta y)
+\end{eqnarray*}
+
+Agora substituindo na EDP teremos
+
+\begin{align*}
+	2a(v_{xx}+2\alpha v_x+\alpha ^2v)+2a(v_{xy} +\beta v_x+\alpha v_y+\alpha \beta v)+a(v_{yy}+2\beta v_y+\beta^2v)+\\2b (v_x +\alpha v )+2c(v_y +\beta v )+v \Rightarrow\\
+	2av_{xx}+4a\alpha v_x+2a\alpha^2v+2av_{xy} +2a\beta v_x+2a\alpha v_y+2a\alpha \beta+av_{yy}+2a\beta v_y+a\beta^2v\\2bv_x +2b\alpha v+2cv_y +2c\beta  +v \Rightarrow\\
+	2av_{xx}+av_{yy}+2av_{xy}+(4a\alpha+2a\beta+2b )v_x+(2a \alpha+2c+2a\beta)v_y+(2a \alpha^2+ 2a\alpha \beta+2b \alpha+2c \beta+a\beta^2+1)v=0
+\end{align*}
+
+Agora escolhendo os $(\alpha,\beta)$ tal que os coeficientes de primeira ordem se anulem
+
+\begin{eqnarray*}
+	4a \alpha+2 a \beta+2b=0\\
+	2a \alpha+2a\beta+2c=0
+\end{eqnarray*}
+Temos que $\alpha=\frac{c-b}{a}$ e substituindo na segunda sabemos que $\beta=\frac{b-c}{a}=-\alpha$
+
+Portanto a equação resultante é
+\begin{eqnarray*}
+	2av_{xx}+2av_{xy}+av_{yy}+\gamma v=0
+\end{eqnarray*}
+Onde foi definido $\gamma=(2a \alpha^2+ 2a\alpha \beta+2b \alpha+2c \beta+a\beta^2+1)$
 \end{proof}
+\newpage
 
 \begin{problema}
 	2) (1.0) Com base no fenômeno físico, deduza a equação de difusão de partículas,
@@ -135,7 +162,41 @@ Temos então que
 \end{problema}
 
 \begin{proof}[Questão 2]
-	O fenômeno de difusão ocorre quando queremos descrever a passagem de partículas de um meio para outro meio
+	O fenômeno de difusão ocorre quando queremos descrever,por exemplo,  a passagem de partículas em um meio para outro, esse fenômeno é bem modelado quando temos alguma quantidade física variando em uma região do espaço e no tempo, então modelamos inicialmente o usando fluxo ao longo de uma região fechada, sabemos que um fluxo em uma superfície fechada é dada por:
+	
+	\begin{eqnarray*}
+		\Phi= \oint_S J \cdot \hat{n} \, dS= \int_V \div{J}\, dV
+	\end{eqnarray*}
+	Pela lei de Fick temos que $J =-D \grad{u}$, está informando que a densidade em uma região diminui ao longo que a quantidade sai de uma região determinada enquanto na outra aumenta. E mais, sabemos que $\phi=-\dv{q}{t}$. Onde $q$ é alguma quantidade física que está variando dentro na região. E que possui uma densidade associada que será justamente o que estamos chamando de $u$.
+	
+	\begin{eqnarray*}
+		\Phi=-\frac{dq}{dt}=-\int_V \pdv{u}{t} \, dV= \oint_S -D \grad{u} \cdot \hat{n} \, dS= -\int_V \div{(D \grad{u})}\, dV
+	\end{eqnarray*}
+	Logo, a equação diferencial que obtemos é
+	
+	\begin{eqnarray*}
+		\pdv{u}{t}=\div{(D \grad{u})}
+	\end{eqnarray*}
+	E se houvesse uma fonte dessa quantidade física , ela entraria nas contas linearmente e seria uma função de $u$ , que em linguagem matemática tornaria a nossa EDP não homogênea. Então, mais geralmente temos que.
+
+\begin{eqnarray*}
+	\pdv{u}{t}=\div{(D \grad{u})}+S(u)
+\end{eqnarray*}
+	Agora podemos comparar com a equação de condução do calor
+	\begin{eqnarray*}
+		u_t=a \laplacian{u}+f
+	\end{eqnarray*}
+	Então vemos que também é uma equação do mesmo tipo da difusão, vemos que embora saibamos que o calor não é matéria saindo de uma determinada região vemos que a modelagem é com base nisso. Vemos que ao escrever 
+	\begin{eqnarray*}
+		\pdv{u}{t}-\div{(D \grad{u})}=S(u)
+	\end{eqnarray*}
+	É evidente que ao caso, por exemplo em que $D$ for constante teremos uma matriz diagonal com autovalores $A=diag(0,-D,-D,-D)$. Como temos autovalores com ao menos um 0, i.e, o $\det{A}=0$, então é do tipo parabólica.
+	Agora analisando para o caso estacionário $\pdv{u}{t}=0$
+	
+	\begin{eqnarray*}
+		\laplacian{u}+S=0
+	\end{eqnarray*}
+	Como não depende mais do tempo teremos uma matriz diagonal $A=diag(-D,-D,-D)$ . Como todos os autovalores tem o mesmo sinal é do tipo elíptico, ou melhor $\det(A)<0$
 \end{proof}
 
 

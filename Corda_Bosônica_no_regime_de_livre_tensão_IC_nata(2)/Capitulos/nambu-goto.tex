@@ -1,0 +1,203 @@
+
+
+Agora tentando modelar a ação de uma corda. Na partícula tenhamos uma curva dita world-line, agora que possuímos um objeto a priori continuo de dimensão 1 teremos que o seu percurso no espaço tempo será uma variedade bidimensional. Então, construirmos agora ação de forma análoga, porém agora proporcional a sua área. 
+\begin{equation*}
+    S= T \int dA
+\end{equation*}
+Sendo que T é uma constante e será depois entendida como a tensão na corda
+A variedade agora arbitraria pode ter diversas formas, e isso quer dizer que em geral um tensor métrico arbitrário também, assim buscamos uma maneira de induzir esse tensor métrico por meio da parametrização da corda. Porém para generalizar diversos tópicos que serão citados, introduzirei heuristicamente sobre os objetos ditos formas diferenciais.
+
+
+Uma $2-$forma é definido como um tensor covariante $(0,2)$ totalmente antissimétrico, eles pertentem a um subespaço dos tensores covariantes que será denotado por $\Omega^2(\mathbb{K})$ (onde o $\mathbb{K}$ é um corpo, aqui estarei lidando somente com o corpo dos números reais). Eles podem ser construídos da seguinte forma. Seja $f$ e $g$ funções escalares, então seus diferenciais são:
+
+\begin{eqnarray*}
+    df=\pdv{f}{x}dx+\pdv{f}{y}dy \\
+    dg=\pdv{g}{x}dx+\pdv{g}{y}dy
+\end{eqnarray*}
+
+Agora como esses objetos são elementos do espaço dual, eles aplicam em vetores, e mais, como aplicam em um único vetor é obrigatoriamente simétrico e antissimétrico, então eles são 1-formas, e com base $\{dx^i\}$. Agora, com o produto tensorial irei construir um tensor de rank 2 tal que seja antissimétrico, isto é quero obter um tensor que para todo vetor tenhamos $\alpha(u,v)=-\alpha(v,u)$
+\newpage
+
+Então, sabendo que $(df \otimes dg)(u,v)=df(u)df(v)$. Como sabemos que o produto do corpo é comutativo é necessário definir um novo produto tal que garanta assimetria. Então definimos um produto na base dual, da seguinte forma:
+
+\begin{equation}
+    dx \wedge dy := dx \otimes dy - dx \otimes dy
+\end{equation}
+
+Vejamos se satisfaz
+
+\begin{eqnarray*}
+    (dx \wedge dy) (u,v)= (dx \otimes dy)(u,v) - (dx \otimes dy)(u,v)=dx(u)dy(v)-dx(u)dy(v) \\=-(dx(v)dy(u)-dx(v)dy(u))=- (dx \wedge dy) (v,u)
+\end{eqnarray*}
+
+É evidente também que ele é anticomutativo, distributivo e propriedades que gostaríamos.
+
+
+Podemos definir com isso uma uma forma diferencial de interesse no espaço que estamos querendo estudar, essa 2-forma é dito forma volume no espaço que estamos que para o caso do texto queremos estudar uma variedade bidimensional, precisamos então conhecer bem, como podemos definir de forma intrínseca. Seja $\Bar{x},\Bar{y}$ coordenadas e elas são função de x,y
+
+\begin{eqnarray*}
+    dA=d\Bar{x} \wedge d\Bar{y}=(\pdv{\Bar{x}}{x}dx+\pdv{\Bar{x}}{y}dy) \wedge (\pdv{\Bar{y}}{x}dx+\pdv{\Bar{y}}{y}dy)\\ 
+     =\pdv{\Bar{x}}{x}\pdv{\Bar{y}}{y} dx \wedge dy+\pdv{\Bar{x}}{y}\pdv{\Bar{y}}{x}dy \wedge dx \\= (\pdv{\Bar{x}}{x}\pdv{\Bar{y}}{y} -\pdv{\Bar{x}}{y}\pdv{\Bar{y}}{x})dx \wedge dy= (\det J )dx \wedge dy
+\end{eqnarray*}
+
+O Jacobiano é suficiente para definir essa noção em sistema de coordenadas em que sejam espaços que sejam de mesma dimensão, porém como aqui estou lidando com um espaço quadrimensional e estou realizando uma imersão de uma variedade bidimensional, a representação matricial do jacobiano não será uma matriz quadrada. Entretanto, como essa 2-forma depende somente do determinante, podemos construir a partir dele uma nova matriz que será sempre quadrada por $g:=J^tJ$ agora teremos que $\sqrt{|\det g| }= |\det J| $ e para o caso em que o determinante de J não faz sentido, como a matriz $g$ que é justamente a representação matricial do tensor métrico ela sempre será uma matriz quadrada e invertível. Então, conseguimos obter uma maneira de obter a área de uma variedade bidimensional arbitraria. Para estender para o volume basta $dV=\sqrt{|g|} dx^1 \wedge dx ^2 \wedge \dots \wedge dx^n$   essa forma é chamada de $n$-volume, onde $g\equiv \det g$
+
+Agora voltemos para ação de uma corda, então teremos que para o caso relativístico o método para encontrar a forma área nos retorna $\sqrt{|\det g|}$. E com as componentes do mapeamento $X^u(\sigma^0,\sigma)$, assim podemos definir os vetores tangentes as coordenadas. Assim o tensor métrico representado por sua matriz é
+\begin{equation}
+[g] =
+\begin{pmatrix}
+\dot{X} \cdot \dot{X} & \dot{X} \cdot X' \\
+\dot{X} \cdot X' & X' \cdot X'
+\end{pmatrix}
+\end{equation}
+Então a ação de Nambu-Goto será
+
+\begin{equation}
+    S[X]=T \int_{\mathcal{M}} d^2 \xi \sqrt{-g}=T \int_{\mathcal{M}} d^2 \sigma \sqrt{ -(\dot{X} \cdot X')^2+\dot{X}^2 X'^2}
+\end{equation}
+Onde $\xi=(\sigma,\tau)$
+
+\subsubsection{Simetrias e Equações de movimento}
+
+Agora podemos encontrar as equações de movimento por meio da condição $\delta S=0$. Sendo que a ação é dada por:
+
+\begin{eqnarray*}
+    S[X]=\int_{\mathcal{M}} d^2 \xi \mathcal{L}(X',\dot{X})
+\end{eqnarray*}
+Onde foi definido a lagrangiana $\mathcal{L}(X',\dot{X})=T\sqrt{-g}$
+
+
+\begin{align*}
+    \delta S[X]=\int_{\mathcal{M}} d^2 \xi \delta \mathcal{L}=T  \int_{\mathcal{M}} d^2 \sigma \delta \sqrt{-g}=
+\end{align*}
+
+Analisando somente o integrando temos então que 
+\begin{align}
+    \delta \sqrt{-g}=-\frac{1}{2\sqrt{-g}}\delta g
+\end{align}. 
+
+Agora basta conhecer agora a variação de $g$, para isso é necessário conhecer as variações do tensor métrico como um todo. \textcolor{blue}{O meu tensor geral da superficie não é em geral não curvo ? Não entendi o porque posso considerar para o caso plano}\textcolor{red}{em (31) voce tem duas coisas, as coordenadas $X^\mu$, $\mu=0,1,2,3$ e os parametros $\xi=(\xi^1=\sigma, \xi^0=\tau)$. Por isso $g^{\mu\nu}=\eta^{ab}\partial_a X^\mu \partial_b X^\nu$, as derivadas sao com respeito a $\partial_a$, nao $\partial_\mu$, como voce escreve na eq (35,37,38), por exemplo}
+
+Proposição: Seja $(M,g)$ uma variedade Pseudo-Riemanniana. com a variação $g_{\mu \nu} \to g_{\mu \nu} + \delta g_{\mu \nu}, g^{\mu \nu}$ muda conforme a seguir [Nakahara]:
+\begin{enumerate}
+    \item $\delta g^{\mu \nu}=-g^{\mu \kappa}g^{\lambda \nu}\delta g^{\kappa \lambda}$
+    \\
+    \item $\delta g=gg^{\mu \nu} \delta g_{\mu \nu}$
+\end{enumerate}
+
+
+dem: (a) $g_{\kappa \lambda} g^{\lambda \nu}= \delta_\kappa ^\nu  \iff \delta( g_{\kappa \lambda} g^{\lambda \nu})=0  \iff \delta g_{\kappa \lambda}g^{\lambda \nu}+g_{\kappa \lambda}\delta g^{\lambda \nu}$ E agora multiplicando tudo por $g^{\mu \kappa}$ Temos que  $g^{\mu \kappa} \delta g_{\kappa \lambda}g^{\lambda \nu}+g^{\mu \kappa}g_{\kappa \lambda}\delta g^{\lambda \nu}=g^{\mu \kappa} \delta g_{\kappa \lambda}g^{\lambda \nu}+\delta g^{\mu \nu} \iff \delta g^{\mu \nu} =-g^{\mu \kappa} \delta g_{\kappa \lambda}g^{\lambda \nu}$
+
+$(b)$ Temos que para o tensor métrico temos que $\ln(det g_{\mu \nu})=\Tr{\ln{g_{\mu \nu}}}$ Isso é verdade pois o tensor métrico é diagonalizável então sua igualdade é facilmente verificada. Variando então a equação temos então que $ \delta g g^{-1}=g^{\mu \nu} \delta g_{\mu \nu}$. Sendo que o lado direito somente é valido para tensores diagonais.
+\newpage
+
+
+Agora que foi demonstrado os resultados podemos voltar a atenção ao estudo do integrando da ação de Nambu-Goto. Temos então que a variação será dada por:
+
+
+\begin{align}
+    \delta \sqrt{-g}=-\frac{1}{2\sqrt{-g}}(gg^{\mu \nu}\delta g_{\mu \nu}=\\
+    \delta \sqrt{-g}=-\frac{1}{2\sqrt{-g}}(gg^{\mu \nu}\delta(\partial X \cdot \partial X)=\\
+    \delta \sqrt{-g}=-\frac{1}{\sqrt{-g}}gg^{\mu \nu}\partial_\mu X^m \partial_\nu (\delta X_m)\\
+\end{align}
+
+Agora voltando para a integral da ação de Nambu-Goto temos que
+
+
+\begin{align}
+    \delta S[X]=T  \int_{\mathcal{M}} d^2 \xi \sqrt{-g}g^{\mu \nu}\partial_\mu X_m \partial_\nu (\delta X^m)=\\T  \int_{\mathcal{M}} d^2 \xi \partial_v(\sqrt{-g}g^{\mu \nu}\partial_\mu X_m )\delta X^m+\sqrt{-g}g^{\mu \nu}\partial_\mu X_m \delta X^m|_\mathcal{M}
+\end{align}
+Impondo que as variações são nulas na variedade e que a variação da ação deve ser nula teremos que a equação de movimento é dada por:
+
+\begin{align}
+    \partial_v(\sqrt{-g}g^{\mu \nu}\partial_\mu X_m)=0
+\end{align}
+
+Para o caso bidimensional e definindo que esse termo é dado por $P^\nu_m$.
+
+\begin{align}
+    \partial_\tau P^\tau_m +\partial_\sigma P^\sigma_m=0
+\end{align}
+
+O momento conjugado é dado por $P_m=T\sqrt{-g}g^{\mu 0}\partial_\mu X_m$. Agora vendo a sua norma temos que:
+
+\begin{align}
+    P^2=P_m P^m=T^2\sqrt{-g}g^{\mu 0}\partial_\mu X_m\sqrt{-g}g^{\nu 0}\partial_\nu X^m=-g T^2 g^{\mu 0}g^{\nu 0}g_{\mu \nu}\\
+    -g T^2 g^{\mu 0}\delta^0_\mu=-g T^2 g^{0 0}
+\end{align}
+Ou seja temos a seguinte vínculo
+\begin{align}
+    P^2+T^2 g g^{00}=0
+\end{align}
+Como possuímos duas simetrias de calibre em Nambu-Goto buscamos ao menos mais um vínculo.
+
+\begin{align}
+    P_m \partial_\alpha X^m=T\sqrt{-g}g^{\mu 0}\partial_\mu X_m \partial_\alpha X^m=T\sqrt{-g}g^{\mu 0}g_{\mu \alpha}=T\sqrt{-g} \delta^0_\alpha
+\end{align}
+Para $\alpha=0$ Temos que $P_m\partial_\alpha X^m=T\sqrt{-g}$. Porém para $\alpha >0$ Teremos outro vínculo 
+\begin{align}
+    P_m \partial_\alpha X^m=0
+\end{align}
+
+Então para fins de esclarecimento como já foi mostrado que quando temos uma lagrangiana homogênea de primeira ordem nas velocidades temos que a sua hamiltoniana canônica é nula.
+
+\begin{align*}
+    H_{canon}=P_m \partial_0 X^m - T\sqrt{-g}=\\T\sqrt{-g}g^{\mu 0}\partial_\mu X_m\partial_0X^m- T\sqrt{-g} \impliesT\sqrt{-g}g^{\mu 0}g_{\mu 0}-T \sqrt{-g}=0
+\end{align*}
+
+Então teremos que a hamiltoniana total será dada por:
+
+\begin{align}
+    H=N^1(P^2+T^2 g g^{00})+N^2(P_m \partial_\alpha X^m)
+\end{align}
+
+Então ação do espaço de fase será dada por:
+
+\begin{align}
+    S^{PS}=\int_M d^2 \xi \qty{ P_m \dot{X}^m -N^1(P^2+T^2 g g^{00})-\rho^{\alpha}(P_m \partial_\alpha X^m)}
+\end{align}
+
+Fazendo $\fdv{S^{PS}}{P_m}=0$
+
+Temos que
+
+\begin{align}
+    \fdv{S^{PS}}{P_m}= \int_M d^2 \xi \qty{ \dot{X}^m -2N^1P^m-\rho^{\alpha}\partial_\alpha X^m)}\delta P_m=0
+\end{align}
+
+Logo, $P^m=\frac{1}{2N^1}\qty(\dot{X}^m-\rho^{\alpha} \partial_{\alpha} X^m)$. Substituindo o momento na ação do espaço de fase, transformamos a nossa ação para o espaço de configurações.
+
+Porém calculemos a 
+
+
+\begin{align*}
+P^2=P_mP^m=(\frac{1}{2N^1}\qty(\dot{X}_m-\rho^{\alpha} \partial_{\alpha} X_m))(\frac{1}{2N^1}\qty(\dot{X}^m-\rho^{\beta} \partial_{\beta} X^m))=\\
+\frac{1}{4(N^1)^2}\qty{\dot{X}_m\dot{X}^m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-\rho^\alpha\partial_\alpha X_m}
+\end{align*}
+
+
+\begin{align*}
+S^{PS}=\int_M d^2 \xi  \frac{1}{2N^1}\qty(\dot{X}_m-\rho^{\alpha} \partial_{\alpha} X_m) \dot{X}^m  -N^1(\frac{1}{4(N^1)^2} \qty{\dot{X}_m\dot{X}^m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-\dot{X}^m -2\rho^\alpha\partial_\alpha X_m}\\
++T^2 g g^{00})-\rho^{\alpha}((\frac{1}{2N^1}\qty(\dot{X}^m-\rho^{\alpha} \partial_{\alpha} X^m)) \partial_\alpha X^m)
+\\=
+\frac{1}{2N^1}\dot{X}_m\dot{X}^m-\frac{1}{2N^1}\rho^{\alpha} \partial_{\alpha} X_m \dot{X}^m  -\frac{1}{4(N^1)}\dot{X}_m\dot{X}^m-\frac{1}{4(N^1)}\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m\\+\frac{1}{2N^1}\rho^\alpha\partial_\alpha X_m
+-N^1 T^2 g g^{00}-\rho^{\alpha}\frac{1}{2N^1}\dot{X}^m\partial_\alpha X^m+\frac{1}{2N^1}\rho^{\alpha}\rho^{\beta} \partial_{\beta} X^m\partial_\alpha X^m
+\end{align*}
+
+Então simplficando termo a termo obtemos que o integrando é dado por:
+
+
+\begin{align*}
+    \frac{1}{4N^1}\{\dot{X}^m\dot{X}_m+\rho^\alpha \rho^\beta \partial X_m \partial X^m\}-\frac{1}{2N^1}\rho^\alpha \dot{X}^m \partial_\alpha X^m+\frac{1}{2N^1}\rho^\alpha \partial_\alpha X_m-N^1T^2 g g^{00} =\\
+    \frac{1}{4N^1}\{\dot{X}^m\dot{X}_m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-2\rho^\alpha \partial_\alpha X_m-4(N^1)^2T^2 g g^{00}\}
+\end{align*}
+Então temos que finalmente
+
+
+\begin{align*}
+    S^{CS}= \frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^m\dot{X}_m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-2\rho^\alpha \dot{X}^m \partial_\alpha X_m-4(N^1)^2T^2 g g^{00}\}=
+    \\
+    \frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^2(1+4(N^1)^2T^2)+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-2 \dot{X}^m\rho^\alpha \partial_\alpha X_m\}
+    \\
+    -\frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^2(-1-4(N^1)^2T^2)-\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m+2 \dot{X}^m\rho^\alpha \partial_\alpha X_m\}
+\end{align*}

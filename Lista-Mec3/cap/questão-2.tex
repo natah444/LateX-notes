@@ -6,9 +6,9 @@
 	\begin{equation}
 		L(\rho,\theta,z,\dot{\rho},\dot{\theta},\dot{z})=\frac{m}{2}g_{ij}q^{ij}-V(q)
 	\end{equation}
-	Como é tensor métrico em coordenadas cilíndricas, sabemos que a lagrangiana é da forma usual e já que $\vec{F}=-mg \hat{z}$, então o potencial é dado por $V(z)=mgz$. Portanto, tem-se que:
+	Como é conhecido o tensor métrico em coordenadas cilíndricas, sabemos que a lagrangiana é da forma usual e já que $\vec{F}=-mg \hat{z}$, então o potencial é dado por $V(z)=mgz$. Portanto, tem-se que:
 	\begin{eqnarray*}
-		\frac{m}{2}(\dot{\rho}^2+\rho^2\dot{\theta}^2+\dot{z}^2)-mgz
+	L=		\frac{m}{2}(\dot{\rho}^2+\rho^2\dot{\theta}^2+\dot{z}^2)-mgz
 	\end{eqnarray*}
 	
 	Agora, sabemos que $z=f(\rho)$, então
@@ -20,20 +20,20 @@
 	Como o $\theta$ é coordenada cíclica, temos que o momento angular é conservado e temos que
 	$\dot{\theta}=\frac{l}{m\rho^2}$. Substituindo na lagrangiana e simplificando obtemos  
 	\begin{eqnarray*}
-		L=\frac{1}{2}m(\dot{\rho}^2(1+\{f'(\rho)\}^2))-V_{eff}
+		L(\rho,\dot{\rho})=\frac{1}{2}m(\dot{\rho}^2(1+\{f'(\rho)\}^2))-V_{eff}
 	\end{eqnarray*}
-	Onde, $V_{eff}:=mgf(\rho)-\frac{l^2}{2m\rho^2}$
+	Onde, $V_{eff}:=mgf(\rho)+\frac{l^2}{2m\rho^2}$
 	
 	(i)	A condição para que esteja em orbita circular é tal que o potencial seja crítico. Ou seja, 
 \begin{eqnarray*}
-	\dv{V_{eff}}{\rho}|_{\rho=\rho_0}=0 \iff =mgf'(\rho_0)+\frac{l^2}{m\rho_0^3}=0 \iff f'(\rho_0)=-\frac{l^2}{m^2g\rho_0^3}
+	\dv{V_{eff}}{\rho}|_{\rho=\rho_0}=0 \iff =mgf'(\rho_0)-\frac{l^2}{m\rho_0^3}=0 \iff f'(\rho_0)=\frac{l^2}{m^2g\rho_0^3}
 \end{eqnarray*}
 
 
 (ii) Agora para encontrar as condições de estabilidade é necessário derivar novamente o potencial.
 
 \begin{eqnarray*}
-	mgf''(\rho_0)-\frac{3l^2}{m\rho_0^4} \Rightarrow mgf''(\rho_0)+\frac{3mgf'(\rho_0)}{\rho_0} \iff \frac{mg}{\rho_0}\qty(\rho_0f''(\rho_0)+3f'(\rho_0))
+	mgf''(\rho_0)+\frac{3l^2}{m\rho_0^4} \Rightarrow mgf''(\rho_0)+\frac{3mgf'(\rho_0)}{\rho_0} \iff \frac{mg}{\rho_0}\qty(\rho_0f''(\rho_0)+3f'(\rho_0))
 \end{eqnarray*}
 Onde foi usado que $\rho_0$ é um ponto de equilíbrio.
 
@@ -41,7 +41,6 @@ E o termo que determina o sinal dessa derivada, e portanto, a estabilidade do si
 \begin{eqnarray*}
 	\rho_0f''(\rho_0)+3f'(\rho_0)
 \end{eqnarray*}
-\newpage
 (iii) Agora basta expandir a Lagrangiana em segunda ordem para obtermos as equações para pequenas oscilações.
 
 \begin{eqnarray*}
@@ -49,7 +48,7 @@ E o termo que determina o sinal dessa derivada, e portanto, a estabilidade do si
 \end{eqnarray*} 
 
 E expandindo em torno do ponto $r=r_0+\eta$, como ja é conhecido a expansão do potencial já que foi feito anteriormente e por propósitos de simplificação defino
- $$k=-\frac{mg}{\rho_0}\qty(\rho_0f''(\rho_0)+3f'(\rho_0))> 0$$
+ $$k=\frac{mg}{\rho_0}\qty(\rho_0f''(\rho_0)+3f'(\rho_0))> 0$$
 
 A expansão do termo cinético se torna, 
 
@@ -60,7 +59,7 @@ A expansão do termo cinético se torna,
 Como apenas estou interessado em termos até a segunda ordem temos que a lagrangiana se torna
 
 \begin{eqnarray*}
-	L=\frac{1}{2}m\qty{\dot{\eta}^2(1+\qty[f'(\rho_0)]^2)}+\frac{1}{2}k\eta^2	
+	L=\frac{1}{2}m\qty{\dot{\eta}^2(1+\qty[f'(\rho_0)]^2)}-\frac{1}{2}k\eta^2	
 \end{eqnarray*}
 
 \begin{eqnarray*}
@@ -75,8 +74,8 @@ Então a equação de movimento é dada abaixo por:
 
 Onde, $\Omega$ foi definido como
 
- $$\Omega=\sqrt{\frac{k}{m(1+\qty[f'(\rho_0)]^2)}}=\sqrt{\frac{-\frac{g}{\rho_0}\qty(\rho_0f''(\rho_0)+3f'(\rho_0))}{(1+\qty[f'(\rho_0)]^2)}}$$
+ $$\Omega=\sqrt{\frac{k}{m(1+\qty[f'(\rho_0)]^2)}}=\sqrt{\frac{\frac{g}{\rho_0}\qty(\rho_0f''(\rho_0)+3f'(\rho_0))}{(1+\qty[f'(\rho_0)]^2)}}$$
  
- E como estamos considerando que o segundo termo do numerador é negativo, para casos de estabilidade, temos que $\Omega$ é uma frequência real. 
+ E como estamos considerando que o segundo termo do numerador é positivo, para casos de estabilidade, temos que $\Omega$ é uma frequência real. 
 
 \end{proof}

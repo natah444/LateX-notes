@@ -1,0 +1,144 @@
+
+Partindo do formalismo relativístico de um sistema físico, isto é, sistemas que possuem uma velocidade relativa próxima o suficiente ao da luz, tem-se que o comprimento de arco do espaço-tempo na relatividade é dado por:
+
+\begin{equation}
+    \Delta s ^2=-c^2\Delta t^2+\Delta x ^2+\Delta y ^2+\Delta z ^2
+\end{equation}
+
+Agora olhando no seguinte sentido, os vetores que pertencem a esse espaço são ditos de quadrivetores ou 4-vetores. Por construção esse espaço tem dimensão 4, seja então $x \in \mathrm{M}$ esse vetor possui componentes três componentes espaciais e uma temporal. O comprimento de arco também é dito de norma do vetor e então mudando um pouco a notação temos que a equação anterior pode ser também entendida como
+\begin{equation}
+    \norm{x}^2_M:= -c^2t^2+\sum_i (x^i)^2
+\end{equation}
+Os pontos do espaço-tempo são chamados de eventos e as equações acima são também chamadas de intervalo espaço-temporal. Antes de analisar essa "norma" eu irei definir uma semi-norma.
+
+\textbf{Definição}: Seja $\mathrm{M}$ um espaço vetorial e $x,y \in \mathrm{M}$, a função $\norm{\cdot}: M \to \mathbb{R}$ tal que, satisfaça as seguintes propriedades é chamada de semi-norma.
+
+\begin{enumerate}[label=\roman*)]
+    \item $\norm{x+y}\leq \norm{x}+\norm{y}, \quad \forall x,y \in \mathrm{M}$
+    \item $\norm{ax}=|a|\norm{x} , \quad \forall x \in \mathrm{M} , a \in \mathbb{R}$
+    \item $\norm{x} \geq 0, \quad \forall x \in \mathrm{M}$
+\end{enumerate}
+A diferença na definição dessa semi-norma é que podemos ter vetores que não são vetores nulos e que possuem uma norma nula, temos que a condição necessária e suficiente é 
+\begin{eqnarray}
+  \sum_i (x^i)^2=c^2t^2 \iff \norm{v}_2=c  
+\end{eqnarray}
+\newpage
+Então temos que vetores que possuem um intervalo espaço-temporal nulo, se e somente se, os objetos definidos no espaço físico possuírem uma velocidade relativa igual a velocidade da luz no vácuo. Porém, o único objeto que pode possuir essa velocidade é a própria luz, então vetores desse tipo são ditos vetores do tipo luz. Por isso, temos que essa "norma" é uma semi-norma, agora partirei para uma abordagem mais geral que conseguirei classificar mais dois tipos de vetores.
+
+
+Agora definindo o espaço o que será chamado de espaço dual, 
+\begin{equation*}
+V^*=\{f: V \to \mathbb{R}; \text{$f$ é linear}\}    
+\end{equation*}
+
+Seus elementos possuem diversos nomes: covetores, funcionais lineares, 1-formas, etc e possuem uma base $\{dx^\mu\}$. Dessa forma, definirei a seguir mais um objeto.
+Uma transformação multilinear, definida por $T: (V)^p \times (V^*)^q$ é dito um tensor tipo $(p,q)$. Temos as seguintes nomenclaturas.
+
+\begin{enumerate}[label=\roman*)]
+    \item Um tensor do tipo $(p,0)$ é dito um tensor contravariante
+    \item Um tensor do tipo $(0,q)$ é dito um tensor covariante
+    \item Um tensor do tipo $(p,q)$ não nulos é um tensor misto
+\end{enumerate}
+O espaço dos tensores $(p,q)$ é denotado por $\mathcal{T}^p_q$.
+
+
+Não irei entrar muito em detalhes em como obter o resultado a seguir entretanto, é visível que podemos encarar essa semi-norma quadrada como uma aplicação bilinear no mesmo $x$. Essa aplicação será uma generalização do produto interno e a função responsável será então um tensor $\eta: M \times M \to \mathbb{R}$ dito tensor métrico.
+
+\begin{equation}
+    x^2:=\norm{x} ^2=\eta(x,x):=\sum_{ij}\eta_{\mu \nu} x^\mu x^\nu 
+\end{equation}
+Adotando a convenção de einstein e notação covariante temos que $x^2=\eta_{\mu\nu}x^\mu x^\nu=x^\mu x_\mu$. Comparando temos que o tensor pode ser expresso como uma matriz $4x4$ diagonal.
+\begin{equation}
+    \eta_{\mu\nu} = \begin{pmatrix}
+-1 & 0 & 0 & 0 \\
+0 & 1 & 0 & 0 \\
+0 & 0 & 1 & 0 \\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\end{equation}
+Essa matriz esta diagonalizada e portanto seus autovalores são seus elementos da diagonal vemos que ela possui a assinatura $(-,+,+,+)$, essa assinatura que irei adotar nesse texto também pode construir a relatividade utilizando a assinatura $(+,-,-,-)$. Agora podemos ver que temos vetores que essa aplicação será positiva ou negativa, vetores do primeiro caso são ditos tipo tempo a respeito a métrica $\eta$ e no segundo caso são ditos tipo espaço a respeito a métrica $\eta$.
+\newpage
+
+Agora que foi definido alguns objetos relevantes, é de interesse finalmente definir a ação da partícula livre, o trajeto espaço-temporal somente pode possuir vetores tangentes do tipo tempo, pois assim é mantido a causalidade. E ressalto que dotarei os sistemas naturais de medida então $c=1$. A ação é definida como
+\begin{equation}
+    S=\alpha \int ds=\alpha \int \sqrt{-\eta(\dot{x},\dot{x})} d\tau
+\end{equation}
+Sendo que, $\tau$ é um parâmetro arbitrário e $\eta$ é o tensor métrico definido acima.
+    Temos que como objetivo por enquanto, obter essa constante que será escrevendo essa lagrangiana em termos da 3-velocidade e realizar uma aproximação para o caso não relativístico conhecido.
+
+    \begin{eqnarray}
+        S=\alpha \int (\dot{t}^2(1-v^2))^{1/2}d\tau=\int \alpha (1-v^2)^{1/2}dt
+    \end{eqnarray}
+
+    Então,
+    \begin{eqnarray}
+        L(x,\dot{x},t)_{rel}=\alpha (1-v^2)^{1/2} \approx \alpha(1-\frac{1}{2}v^2) \sim L_{cl}=\frac{1}{2}mv^2
+    \end{eqnarray}
+    Comparando os termos teremos que $\alpha=-m$, vemos que esse termo então é o termo massivo da ação. Então a lagrangiana relativística para uma partícula pontual livre é dada por:
+    \begin{equation}
+        L= -m\sqrt{-\eta(\dot{x},\dot{x})}=-m\sqrt{-\dot{x}^\mu \dot{x}_\mu}
+    \end{equation}
+    Dessa forma, com a nossa lagrangiana preparada estamos prontos para analisarmos alguns pontos, primeiro irei obter a sua hamiltoniana. Definida por $H=p_\mu \dot{x}^\mu -L$ e onde $p_\mu=\pdv{L}{\dot{x}^\mu}$. Então teremos que:
+Então o quadrimomento é dado por
+
+\begin{eqnarray*}
+    p_\mu=\frac{m\dot{x}_\mu}{\sqrt{-\dot{x}^2}}
+    \end{eqnarray*}
+Vejamos que se derivarmos em relação a $\dot{x}^\nu$ obtêm-se
+
+\begin{eqnarray*}
+    \pdv{p_\mu}{\dot{x}^\mu }=m \qty(\frac{\eta_{\mu \nu}}{(-\dot{x})^{\frac{1}{2}}}+\frac{\dot{x}_\mu\dot{x}_\nu}{(-\dot{x}^2)^{\frac{3}{2}}})=
+\end{eqnarray*}
+Essa equação é justamente a hessiana da lagrangiana, $W$, agora apliquemos ela em um vetor velocidade
+\begin{eqnarray*}
+    W\dot{x}=W_{\mu \nu}\dot{x}^\nu=m\qty(\frac{\dot{x}_\mu}{(-\dot{x})^{\frac{1}{2}}}  -\frac{\dot{x}_\mu (-\dot{x})^2}{(-\dot{x}^2)^{\frac{3}{2}}})=0 
+\end{eqnarray*}
+\newpage
+Então, a nossa Hessiana não é injetora, então vemos existe um subespaço no espaço de fase que possui imagem nula, e isso define uma subvariedade de dimensão igual ao núcleo. No nosso caso o núcleo possui dimensão 1 então teremos uma subvariedade associada, isto é, um vínculo, esse vínculo é chamado de vinculo primário. No nosso caso, esse vinculo é:
+    \begin{eqnarray}
+        p^2=p_\mu p^\mu=\frac{m^2\dot{x}^2}{-\dot{x}^2}=-m^2 \iff p^2+m^2 =0 \equiv G
+    \end{eqnarray}
+Então a nossa Hamiltoniana dita Hamiltoniana primária será então
+\begin{equation*}
+    H=H_{canon}+H_{constraints}
+\end{equation*}
+Tal que,
+    \begin{eqnarray*}
+        H_{canon}=\frac{mx^2}{\sqrt{-\dot{x}^2}}+m\sqrt{-\dot{x}^2}=0
+    \end{eqnarray*}
+
+\begin{equation}
+    H_{constraints}=\frac{e(\tau)}{2} G
+\end{equation} 
+    Sendo que o fator 2 foi inserido por conveniência, calculando os parenteses de Poisson obtém-se.
+
+    \begin{align}
+        \dot{x}^\mu=\poissonbracket{x^\mu}{H}=\pdv{H}{p_\mu}=\frac{e}{2}\pdv{G}{p_\mu}=\frac{e}{2} p^\mu \\
+        \dot{p}^\mu=\poissonbracket{p^\mu}{H}=\pdv{H}{x^\mu}=0 \iff p^\mu=const 
+    \end{align}
+
+    Essas duas equações geram a solução da partícula livre. Integrando a primeira delas e utilizando o fato que $p^\mu=const$ temos que
+    \begin{equation}
+        x^\mu(\tau)=x^\mu_0+e\tau\frac{p^\mu }{2}
+    \end{equation}
+    
+    Agora podemos realizar novamente uma transformada de Legendre e obter uma nova lagrangiana dependente do multiplicador de Lagrange.
+
+    \begin{eqnarray}
+        L(x^\mu,\dot{x}^\mu,e,\tau)=p_\mu \dot{x}^\mu-H=\frac{1}{2e}\dot{x}^2-e(\frac{x^2}{4e^2}+m^2)  \implies \\
+       L(x^\mu,\dot{x}^\mu,e,\tau) =\frac{1}{2}(\frac{\eta_{\mu \nu}}{e} \dot{x}^\mu \dot{x}^\nu +e m^2)
+    \end{eqnarray}
+    Essa lagrangiana é chamada de lagrangiana de Polyakov da partícula livre. 
+    Essa ação continua sendo invariante por Poincaré e por reparametrização.
+    \newpage 
+    Seja $x'^\mu=\Lambda^\mu_\nu x^v+a^\mu$ atuação do grupo de Poincaré nas coordenadas do espaço-tempo.
+    \begin{equation}
+    S[x',\dot{x}',\tau]=\int d\tau \sqrt{\eta_{\mu \nu} \Lambda^\mu_\alpha\Lambda^\nu_\beta \dot{x}^\alpha \dot{x}^\beta}=\int d\tau  \sqrt{\eta_{\alpha \beta}\dot{x}^\alpha \dot{x}^\beta}=S[x,\dot{x},\tau]        
+    \end{equation}
+\begin{equation}
+    S[x,\dot{x},\tau']=\int d\tau' \sqrt{\eta_{\mu \nu}\dot{x}^\alpha \dot{x}^\beta}=\int d\tau \dv{\tau'}{\tau} \dv{\tau}{\tau'}\sqrt{\eta_{\alpha \beta}\dv{x}{\tau}^\alpha \dv{x}{\tau}^\beta}=S[x,\dot{x},\tau]        
+    \end{equation}
+
+    Portanto, a Ação de Polyakov da partícula relativística possui simetria por Poincaré e também por reparametrização, essa última é uma simetria de calibre que está diretamente relacionado alguma redundância nas variáveis do sistema podemos dizer que temos variáveis que não são verdadeiramente físicas. A ação construída neste texto irão possuir essa invariância, porém é possível fixar o calibre e seu sistema deixará de pertencer ao grupo de simetria.
+
+\textcolor{red}{Indicar a bibliografia utilizada!} \textcolor{blue}{Pensei em por uma secção de referencias}

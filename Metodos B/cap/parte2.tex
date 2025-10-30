@@ -1,0 +1,392 @@
+\begin{problema}
+3)	(2.0) Considere pequenas oscilações de um bastão uniforme de comprimento L com
+	densidade volumétrica r, área transversal S e módulo de Young Y, seja perturbado por
+	um agente externo que deixa de atuar quando o movimento passa a ser observado. No
+	instante t=0, a perturbação e a velocidade de vibração do bastão são expressas pelas
+	funções $\phi(x)$ e $\psi(x)$ para qualquer posição $0 \leq x \leq L$. Admita que os dois extremos do bastão estejam elasticamente fixados por molas de constantes elásticas K1 e K2.
+	
+	a) (1.0) Formule matematicamente o problema, expressando a equação das
+	oscilações longitudinais, as condições iniciais e as condições de contorno. A equação
+	obtida é hiperbólica, parabólica ou elíptica? A equação e as condições complementares
+	são homogêneas ou nao homogêneas?
+	b) (1.0) Usando o método da separação de variáveis, encontre a equação que fornece
+	os autovalores do problema de Sturm Liouville neste caso e obtenha a solução da equação
+	em termos dos parâmetros dados, das funções $\phi(x)$ e $\psi(x)$  que representam as condições
+	iniciais e destes autovalores.
+\end{problema}
+\begin{proof}
+	\begin{enumerate}
+		
+		
+		\item Já que estamos lidando com o cenário de oscilações longitudinais unidimensionais temos que a equação que rege esse fenômeno é:
+		\begin{eqnarray*}
+			S\rho\pdv[2]{u}{t}=\frac{\partial}{\partial x}(Y S \pdv{u}{x})
+		\end{eqnarray*}
+		
+		Sabendo que, a tensão $T$ é proporcional à deformação ao longo da direção x, isto é, 
+		\begin{eqnarray*}
+			T(x,t)=Y\pdv{u}{x}
+		\end{eqnarray*}
+		Onde $Y$ é o módulo de Young, como foi dado que a tensão resultante é dada pela uma força elástica teremos que:
+		\begin{equation}
+			Y\pdv{u}{x}=-k_1u(0,t) \iff [Y\pdv{u}{x}+k_1u]_{(0,t)}=0
+		\end{equation}
+		e 
+		\begin{equation}
+	Y\pdv{u}{x}(L,t)=k_2u(L,t)		\iff [Y\pdv{u}{x}-k_2u]_{(L,t)}=0
+		\end{equation}
+	Sendo que no caso $x=0$ a tensão é negativa e para o caso $x=L$ a tensão é positiva ( devido orientação assumida).Dessa forma, vemos que as condições de contorno são homogêneas e as condições iniciais são dadas pelo enunciado sendo heterogêneas $u(x,0)=\phi(x), \quad \dot{u}(x,0)=\psi(x)$. 
+	
+	Agora, como esta sendo considerado que $S,Y$ são constantes temos que a equação diferencial se torna:
+	
+	\begin{eqnarray*}
+		\rho\pdv[2]{u}{t}=Y\pdv[2]{u}{x}
+	\end{eqnarray*}
+	
+	Deixando ela na forma canônica.
+	
+	\begin{eqnarray*}
+		\pdv[2]{u}{t}-c^2\pdv[2]{u}{x}=0
+	\end{eqnarray*}
+	Onde $c:=\sqrt{\frac{Y}{\rho}}$ Está bem definido, pois tanto qe $Y,\rho>0$.
+	
+	Vemos que a EDP pode ser vista como  $\sum_{i,j}^{2}a_{ij}u_{x_ix_j}$. Dessa forma, comparando termo a termo obtêm-se que:
+	
+	$a_{11}=1,a_{12}=0,a_{22}=-c^2$,teremos então que $\Delta:= a_{12}^2-a_{11}a_{22}=c^2>0$
+	
+	Então a nossa EDP é do tipo hiperbólica.
+	
+	\item Usando o Ansatz, $u(x,t)=X(x)T(t)$. A equação se torna:
+	
+	\begin{eqnarray*}
+		X \dv[2]{T}{t}-c^2T\dv[2]{X}{x}=0  \Rightarrow \\
+		\frac{1}{X}\dv[2]{X}{x}-\frac{1}{v^2}\frac{1}{T}\dv[2]{T}{t}=0 \\
+	\end{eqnarray*}
+	
+	Temos que 
+	
+	\begin{align*}
+		\frac{1}{X}\dv[2]{X}{x}=-\lambda \\
+		-\frac{1}{v^2}\frac{1}{T}\dv[2]{T}{t}=\lambda
+	\end{align*}
+	
+	Como esse problema é de Sturm-Liouville temos que os autovalores são necessariamente positivos, e ainda por cima podemos adotar $\lambda=k^2$ e as soluções se tornam:
+	
+	
+	\begin{eqnarray*}
+		X=A\cos(kx)+B\sin(kx) \\
+		T=C\cos(kvt)+B\sin(kvt)
+	\end{eqnarray*}
+	Temos que a derivada de $X'(x)=k(-A\sin(kx)+B\cos(kx))$ Então. $X'(0)=kB$ e $X'(L)=k(-A\sin(kL)+B\cos(kL))$.
+	Utilizando a primeira condição de contorno obtém-se
+	\begin{align*}
+		YkB+k_1A=0 \iff B=-\frac{k_1A}{Yk}
+	\end{align*}
+	
+	Usando a segunda temos que
+	\begin{align*}
+		-YkA(\sin(kL)+A\frac{k_1}{Yk}\cos(kL))-k_2(A\cos(kL)-\frac{k_1A}{Yk}\sin(kL))=0
+	\end{align*}	
+	
+	Simplificando tentando deixar o mais simples possível
+	
+	\begin{align*}
+		-\frac{Y^2k^2}{Yk}(\sin(kL)+\frac{k_1}{Yk}\cos(kL))-k_2(\cos(kL)\frac{Yk}{Yk}-\frac{k_1}{Yk}\sin(kL))=0\\
+		-Y^2k^2(\sin(kL)+Yk k_1\cos(kL))-k_2(\cos(kL)Yk-k_1\sin(kL))=0\\				
+		\sin(kL)\qty[Y^2k^2+k_1k_2]+\cos(kL)\qty[Yk (k_2-k_1]=0 \\
+		\tan(kL)\qty[Y^2k^2+k_1k_2]+\qty[Yk(k_2-k_1)]=0 \\
+		\end{align*}
+	Finalmente os $k_n$ que satisfazem essa equação são os nossos autovalores
+	
+	\begin{eqnarray*}
+		\tan(k_nL)=-\frac{\qty[Yk_n(k_2-k_1)]}{\qty[Y^2k_n^2+k_1k_2]} 
+	\end{eqnarray*}
+	E melhor ainda,
+	
+	\begin{eqnarray*}
+		k_n=\frac{1}{L}\arctan(\frac{\qty[Yk_n(k_1-k_2)]}{\qty[Y^2k_n^2+k_1k_2]}) 
+	\end{eqnarray*}
+	Embora  a equação que da os autovalores forem obtidos, irei ainda chamar-los de $k_n$. Então os nossos autovetores são
+	
+		\begin{eqnarray*}
+		X_n=\sin(k_nx)-\frac{Yk_n}{k_1}\cos(k_nx) \\
+		T_n=C_n\cos(k_nvt)+B_n\sin(k_nvt)
+	\end{eqnarray*}
+	
+	Então a nossa solução geral é dada por:
+	
+	\begin{align*}
+		u(x,t)=\sum_{n=1}^{\infty}A_n(\sin(k_nx)-\frac{Yk_n}{k_1}\cos(k_nx))(C_n\cos(\omega_nt)+B_n\sin(\omega_nt))
+	\end{align*}
+Onde foi definido a frequência $\omega_n=k_n v$. Usando as condições iniciais temos que
+\begin{align*}
+	u(x,0)=\phi(x)=\sum_{n=1}^{\infty}A_n(\sin(k_nx)-\frac{Yk_n}{k_1}\cos(k_nx))=\sum_{n=1}^{\infty}A_nX_n
+\end{align*}
+
+Os coeficientes de Fourier são dados por:
+\begin{eqnarray*}
+	A_n= \frac{1}{\norm{X_n}^2}\int_{0}^{L}\phi(x)X_n(x) \, dx
+\end{eqnarray*}
+
+E 
+
+\begin{eqnarray*}
+	u_t(x,0)=\psi(x)=\sum_{n=1}^{\infty}A_nk_n(\cos(k_nx)+\frac{Yk_n}{k_1}\sin(k_nx))=\sum_{n=1}^{\infty}B_nX_n
+\end{eqnarray*}
+Sendo que na última igualdade foi utilizado o Teorema de Steklov. Portanto, temos que os coeficientes de Fourier dessa expansão é :
+
+\begin{align*}
+	B_n=\frac{1}{\norm{X_n}^2}\int_{0}^{L}\psi(x)X_n(x)\, dx
+\end{align*}
+
+\end{enumerate}
+\end{proof}
+\newpage
+\begin{problema}
+	4) (2.5) O calor é gerado a uma taxa constante C por unidade de volume e de modo
+	uniforme através de uma chapa de densidade volumétrica r, calor específico c e
+	condutividade k, inicialmente a temperatura f(x) cujas faces x=0 e x=$\pi$ a temperatura
+	nula.
+	
+	
+	a) (1.0) Formule matematicamente o problema, escrevendo a forma da equação de
+	calor, as condições iniciais e as condições de contorno.
+	
+	
+	b) (0.5) A equação obtida é hiperbólica, parabólica ou elíptica? Explicite o caráter
+	homogêneo ou não-homogêneo da equação, das condições iniciais e de contorno.
+	
+	
+	c) (1.0) Usando o método da separação de variáveis, mostre que a temperatura u(x,t)
+	para posição x e tempo t é dada por: (foto) na prova:
+\end{problema}
+	\begin{proof}
+		
+	
+	\begin{enumerate}
+		\item A equação do calor é dada por:
+		
+		\begin{eqnarray*}
+			k\laplacian{u}+C= u_t \,
+		\end{eqnarray*}
+		\item 
+		
+		Com condições iniciais sendo $u(x,0)=f(x)$ e com condições de contorno $u(0,t)=0= u(L,t)$. 
+		As condições de contorno são do tipo $(\gamma_1u+\gamma_2u_x)_S=0$, com $\gamma_2=0$ temos então que são condições de contorno homogêneas e com condições de contorno não homogêneas, com uma equação não homogênea. Agora analisando seu tipo podemos ver que o único termo não nulo dos coeficientes quadráticos é $a_{11}$ então o $\Delta=0$. Portanto, ela é do tipo parabólica.
+		
+		\item 
+		Como estamos no caso unidimensional e querendo resolver para o caso transiente com o ansatz $u(x,t)=X(x)T(t)$ obtém-se que :
+		
+		\begin{eqnarray*}
+			X''+\lambda X=0\\
+			T'+\lambda k T=0
+		\end{eqnarray*}
+		
+		Temos que as soluções são:
+		\begin{eqnarray*}
+			X=A \cos(\sqrt{\lambda}x)+B \sin(\sqrt{\lambda}x)\\
+			T=\exp(-\lambda k t)
+		\end{eqnarray*}
+		
+		Utilizando as condições de contorno temos
+		
+		\begin{eqnarray*}
+			X(0)=0 \iff A=0 \\
+			X(\pi)=0 \iff \sin(\sqrt{\lambda \pi})=0 \iff \sqrt{\lambda}\pi=n\pi \iff \lambda_n={n^2}
+		\end{eqnarray*}	
+		
+		Então,
+		
+		\begin{eqnarray*}
+			u(x,t)=\sum_{}^{\infty}c_n u_n=\sum^{\infty}c_n \sin(nx)\exp(-n^2kt)
+		\end{eqnarray*}
+		
+		Com , $u_h(x,0)=\sum c_n \sin(\frac{n\pi}{\pi}x)$. Então temos que
+		
+		\begin{eqnarray*}
+			c_n=\frac{2}{\pi} \int_{0}^{\pi} f(x) \sin(nx)dx 
+		\end{eqnarray*}
+		
+		\newpage
+		Para o caso estacionário teremos que 
+		
+		\begin{eqnarray*}
+			\dv[2]{u_p}{x}=-\frac{C}{k} \iff u_p(x)=-\frac{Cx^2}{k2}+Ax+B
+		\end{eqnarray*}
+		$u_p(0)=0 \iff b=0$ e $u_p(\pi)=0 \iff -\frac{C\pi^2}{2k}+a \pi=0 \iff a=\frac{C\pi}{2k}$
+		Então,
+		
+		\begin{eqnarray*}
+			u_p(x)=\frac{C\pi}{2k}(\pi-x)
+		\end{eqnarray*}
+		
+		Então a solução geral é dada pela solução particular mais a solução homogênea
+		\begin{eqnarray*}
+			u(x,t)=u_p+u_h=\frac{C\pi}{2c}(\pi-x)+\sum_{n=1}^{\infty}c_n \sin(nx)\exp(-n^2kt)
+		\end{eqnarray*}
+		
+		Agora fazendo $f(x)=u(x,0)=\frac{C\pi}{2c}(\pi-x)+f(x))+\sum_{n=1}^{\infty}c_n \sin(nx)$
+		
+		Fazendo, $f(x)+\frac{C\pi}{2c}(x-\pi)=\sum_{n=1}^{\infty}c_n \sin(nx)$ Então realizando o produto interno pela autofunção obtemos.
+		
+		
+		\begin{eqnarray*}
+			c_n=\frac{2}{L}\int_{0}^{L}[\frac{C\pi}{2c}(x-\pi)+f(x)]\sin(nx)dx
+		\end{eqnarray*}
+	\end{enumerate}
+\end{proof}
+
+\newpage
+\begin{problema}
+	5) (1.5). Considere que a chapa da questão 4 é uma i placa quadrada com suas arestas $x=0$ e $x=\pi$ ambas isoladas, a aresta $y=0$ temperatura nula e outra aresta $y=\pi$ a temperatura dada
+	pela função $f(x)$. $u_0$ é uma constante.
+	
+	
+	a) (0.5) Obtenha a equação de calor para $u(x,y)$ neste caso e identifique seu tipo
+	quanto ao caráter hiperbólico, elíptico ou parabólico.
+	
+	
+	b) (1.0) Mostre que a temperatura estacionária é dada por (foto na prova) 
+	e examine a solução quando $f(x) = u_0$, sendo $u_0$ uma constante.
+\end{problema}
+\begin{proof}
+	
+	As condições de contorno são $u_x(0,t)=0=u_x(\pi,t)$
+	Agora temos a solução homogênea estacionaria é então:
+	\begin{eqnarray*}
+		\pdv[2]{u}{x}+\pdv[2]{u}{y}=0
+	\end{eqnarray*}
+Então o seu tipo é elíptica. De fato, $\Delta=0-1=-1 \leq 0$.  
+	\begin{eqnarray*}
+		\pdv[2]{X}{x}Y+\pdv[2]{Y}{y}X=0\\
+	\end{eqnarray*}
+	
+	Então,
+	\begin{eqnarray*}
+		\frac{1}{X}\dv[2]{X}{x}+\frac{1}{Y}\dv[2]{Y}{y}=0\\
+	\end{eqnarray*}
+	E definindo que
+	\begin{eqnarray*}
+		\frac{1}{X}\dv[2]{X}{x}=-k^2 \iff \dv[2]{X}{x}+\lambda X =0\\ 
+		\frac{1}{Y}\dv[2]{Y}{y}=k^2 \iff \dv[2]{Y}{y}-\lambda Y =0
+	\end{eqnarray*}
+	Para $k^2<0$
+	\begin{eqnarray*}
+		 \dv[2]{X}{x}+\lambda X =0 \iff X=ae^{kx}+be^{-kx}\\ 
+		 \dv[2]{Y}{y}-\lambda Y =0 \iff Y=ce^{iky}+de^{-iky}
+	\end{eqnarray*}
+	
+	Agora, levando em conta as condições de contorno para $X$, temos que:
+	
+	\begin{eqnarray*}
+		X'(0)=0 \iff X'(0)=ake^{0}-bke^{0}=a-b=0 \iff a=b
+	\end{eqnarray*}
+	Então, $X=a(e^{kx}+e^{-kx})=a\cosh(kx)$. Para $X'(\pi)=ak\sinh(k\pi)=0 \iff a=0$. Portanto, a solução é trivial, dessa forma $k^2 \geq 0$
+	
+	Para $k^2 >0$.
+	
+	
+	\begin{eqnarray*}
+		X_0=ax+b  \implies X'_0(0)=0 \implies a=0 \text{ e } X'_0(\pi)=0 \\
+		Y_0=cy+d \implies Y_0(0)=0 \implies d=0 \text{ e } Y_0(\pi)=const=c\pi\\
+	\end{eqnarray*}
+	Todas são validas e retornam soluções não triviais. Então $u_0(x,y)=X_0Y_0=y$
+	
+	Agora para $k^2>0$.
+	\begin{eqnarray*}
+		X=ae^{ikx}+be^{-ikx} \\
+		Y=c\exp(ky)+d\exp(-ky)
+	\end{eqnarray*}
+	
+	As condições iniciais para $Y(0)=0 \iff C+D=0  \iff C=-D$. A segunda condição para $Y$ nos leva em $Y(\pi)=const \iff C(\exp(k\pi)-\exp(-k\pi))=2C\sinh(k\pi)=const$. Portanto, é valida e não leva a solução trivial. Dessa forma, $Y_k(y)=\sinh(ky)$. Agora analisando para $X$
+	\begin{eqnarray*}
+		X'(0)=0 \implies iake^{ik0}+ibke^{-ik0} \implies a=b\\
+		X'(\pi)=0 \implies  iake^{ik\pi}+ibke^{-ik\pi}=2iak\cos(k\pi)=0 \iff k\pi=n\pi \iff k=n
+	\end{eqnarray*}
+	
+	Logo,  $X_n(x)=\cos(nx)$ e $Y_n(y)=\sinh(ny)$ então $u_n=X_nY_n=\sinh(ny)\cos(nx)$ para $n>1$
+Então a solução é dada por
+
+\begin{eqnarray*}
+u(x,y)=c_0y+\sum_{n=1}^{\infty}c_n \sinh(ny)\cos(nx)
+\end{eqnarray*}
+Agora com a condição $u(x,\pi)=f(x)$ e temos que os coeficientes de Fourier são dados por  $c_n=\frac{1}{\norm{X(x)}}^2 \int_{0}^{\pi} u(x,y)\cos(mx)$. Como é conhecido a função $f(x)$ Podemos encontrar os coeficientes de Fourier com base nela para isso é necessário primeiro encontrar a norma dos autovetores temos que:
+\begin{eqnarray*}
+	\norm{X(x)}^2=\int_{0}^{\pi} \cos[2](nx)dx\int_{0}^{\pi} [\frac{1-cos(2nx)}{2}]dx=\frac{2x-\sin(2nx)}{4}|^\pi_0=\frac{2\pi}{4}=\frac{\pi}{2}
+\end{eqnarray*}
+
+Então, agora podemos realizar os produtos internos e obter os coeficientes de Fourier de $f(x)$ 
+\begin{eqnarray*}
+a_n=\frac{2}{\pi}\int_{0}^{\pi}f(x)\cos(nx)dx=\frac{2}{\pi}\int_{0}^{\pi}[c_0\pi+\sum_{m=1}^{\infty}c_m \sinh(m\pi)\cos(mx)]\cos(nx)dx\\
+	\frac{2}{\pi}\int_{0}^{\pi}c_0\pi\cos(nx)dx+\frac{2}{\pi}\int_{0}^{\pi}\sum_{m=1}^{\infty}c_m \sinh(m\pi)\cos(mx)\cos(nx)dx\\	
+\end{eqnarray*}
+Para $n=0$ ,isto é, $a_0$ .Teremos que a segunda integral é nula. De fato,
+
+\begin{eqnarray*}
+	\frac{2}{\pi}\sum_{m=1}^{\infty}c_m \sinh(mx)\int_{0}^{\pi}cos(nx)=\frac{2}{\pi}\sum_{m=1}^{\infty}c_m \sinh(mx)\frac{\sin(mx)}{m}|^\pi_0=0
+\end{eqnarray*}
+E então sobrará somente,
+
+\begin{eqnarray*}
+	a_0=\frac{2}{\pi}\int_{0}^{\pi}c_0\pi dx =2\pi c_0 \iff c_0=\frac{a_0}{2\pi}
+\end{eqnarray*}
+
+Agora para determinar $a_n$ $n \geq 1$ 
+
+\begin{align*}
+a_n=	\frac{2}{\pi}\int_{0}^{\pi}[c_0\pi\cos(nx)dx+\frac{2}{\pi}\int_{0}^{\pi}\sum_{m=1}^{\infty}c_m \sinh(m\pi)\cos(nx)]\cos(mx)dx=\frac{2}{\pi}\sum_{m=1}^{\infty}c_m \sinh(m\pi)\int_{0}^{\pi}\cos(nx)\cos(mx)
+\end{align*}
+Isso é o produto interno dos autovetores que já foi mostrado que são ortogonais então isso resulta em
+
+\begin{align*}
+	a_n=\frac{2}{\pi}\sum_{m=1}^{\infty}c_m \sinh(m\pi)\delta_{nm}\frac{\pi}{2}=c_n \sinh(n\pi) \iff c_n=\frac{a_n}{\sinh(n\pi)}
+\end{align*}
+
+Então temos que a soluão geral com base nos coeficientes de Fourier da função $f(x)$ suposta conhecida é:
+\begin{eqnarray*}
+	u(x,y)=\frac{a_0}{2\pi}y+\sum_{n=1}^{\infty}a_n \frac{\sinh(ny)}{\sinh(n\pi)}\cos(nx)
+\end{eqnarray*}
+
+Agora analisando o caso em que $f(x)=u_0$ uma constante.
+
+\begin{align*}
+	a_0= \frac{2}{\pi} \int_{0}^{\pi} u_0 dx=2u_0\\
+	a_n=\frac{2}{\pi}\int_{0}^{\pi}u_0 \cos(nx)=0
+\end{align*}
+Logo, temos que a solução estacionaria é :
+
+\begin{eqnarray*}
+	u(x,y)=\frac{a_0}{2\pi}y=\frac{u_0y}{\pi}
+\end{eqnarray*}
+\end{proof}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,52 @@
+
+Seja uma teoria descrita pela ação.
+\begin{equation}
+    S[q^i]=\int \mathrm{d}t\;L(q^i,\frac{dq^i}{dt},t)
+\end{equation}
+E também iremos considerar que nosso sistema é regular, isto é, podemos inverter, a  relação $p^i(\dv{q^j}{t})$. Assim pode-se obter uma Hamiltoniana, podemos agora realizar uma reparametrização fazendo que $t=f(\tau)$
+e para garantir que a orientação não mude, impomos que $\dot{f} > 0$, onde $\dot{f}$ indica derivada em relação ao parâmetro $\tau$. Assim podemos realizar a mudança de variável.
+\begin{equation}
+    \mathrm{d}t = \frac{dt}{d\tau}\mathrm{d}\tau\equiv\dot{t}\mathrm{d}\tau,\qquad \frac{dq^i}{dt}=\frac{dq^i}{d\tau}\frac{d\tau}{dt}=\frac{\dot{q}^i}{\dot t}
+\end{equation}
+A ação então se torna
+\begin{equation}
+    S[q^i] = \int \mathrm{d}\tau\, \dot{t}L(q,\frac{\dot{q}}{\dot t},t)
+\end{equation}
+Podemos considerar o sistema com lagrangiana $\tilde{L}(q,\dot{q},t,\dot{t})=\dot{t}L(q,\frac{\dot{q}}{\dot{t}},t)$ que depende de variáveis $(q,\dot{q},t,\dot{t})$.Isto é, estendemos o espaço de configurações para considerar $t$ como uma nova variável. 
+\begin{equation}
+    S = \int \mathrm{d}\tau\,\tilde{L}(q^i,\dot{q}^i,t,\dot{t})
+\end{equation}
+Para calcular a Hamiltoniana, devemos calcular novos momentos conjugados
+\begin{eqnarray}
+    \Tilde{\pi}_i &\equiv & \frac{\partial \tilde{L}}{\partial \dot{q}^i}=\dot{t}\frac{1}{\dot{t}}\pdv{L}{(\frac{\dot{q}^i}{\dot{t}})}=\pi_i\\
+    \pi_0 &\equiv & \frac{\partial \tilde{L}}{\partial \dot{t}}=L-\dot{t}\frac{\dot{q}}{\dot{t}^2}\pi_i=-( \pi_i \dv{q^i}{t}-L)=-H
+\end{eqnarray}
+Então obtivemos o vínculo primário
+
+\begin{equation*}
+    \phi(q,p)=\pi_0+H \approx 0
+\end{equation*}.
+A Hamiltoniana canônica é
+\begin{equation}
+    H_{\mathrm{can}}=\pi_i \dot{q}^i + \pi_0 \dot{t} - \bar{L}=\dot{t}\pi_i\dv{q^i}{t}-H\dot{t}-\dot{t}L=0
+\end{equation}
+
+A Hamiltoniana canônica não fornece as equações de movimento corretas, neste caso, ela é nula. A Hamiltoniana total é definida como a Hamiltoniana canônica mais os vínculos primarias onde $\lambda^a$ representam parâmetros de Lagrange.
+
+\begin{equation}
+    H=H_c+\lambda^a\phi_a=\lambda \phi=\lambda(\pi_0+H_c)
+\end{equation}
+
+Então calculando o o parenteses de Poisson no espaço de configuração estendido.
+
+\begin{equation*}
+    \qty{F,G}_E:=\qty{F,G}+\pdv{F}{t}\pdv{G}{\pi_0}-\pdv{F}{\pi_0}\pdv{G}{t}
+\end{equation*}
+
+Temos que as equações de movimento são:
+\begin{eqnarray}
+    \quad\dot{q}^i=\qty{q^i,H}=\lambda(\qty{q^i,\pi_0}_E+\qty{q,H}_E)=\lambda(\pdv{q^i}{t}\pdv{\pi_0}{\pi_0}+ \dv{q^i}{t})=\lambda \dv{q^i}{t} \\
+    \dot{t}=\qty{t,H}=\lambda(\qty{t,\pi_0}_E+\qty{t,H_c}_E)=\lambda( 1)=\lambda  \quad \quad \quad  \quad \qquad \quad \quad \quad 
+    \end{eqnarray}
+
+E portanto, teremos que as soluções são as mesmas.

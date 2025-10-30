@@ -1,0 +1,56 @@
+\section{Quantização Canônica}
+	
+	A seguinte pergunta pode ser feita no presente momento: "Como o estado de um sistema quântico é formulado? Qual é a equação dinâmica do formalismo?". Dessa forma, pode-se, com base em experimentos, postular que:
+	\begin{enumerate}[label=\roman*]
+		\item Em um tempo fixo $t_0$, o estado de um sistema físico é definido conhecendo $\ket{\psi,t_0} \in \mathcal{E}$.
+		\item Toda quantidade física mensurável $\mathcal{Q}$ é descrita por um operador linear hermitiano e observável $A$ agindo no espaço de estados.
+		\item Os únicos possíveis resultados de uma medição de $\mathcal{Q}$ são os autovalores do operador linear $Q$.
+		\item Quando uma quantidade física é medida em um estado normalizado, a probabilidade de medir o autovalor, digamos $a_n$, será dada por:
+	\begin{equation*}
+	    \mathcal{P}(a_n)=\sum^{g_n}_i|\braket{u^i_n}{\psi}|^2
+	\end{equation*}
+	onde $g_n$ é a degenerescência do autovalor $a_n$.
+    \item  A equação que rege a dinâmica do formalismo é a Equação de Schrödinger dada por: 
+    \begin{equation*}
+        i\hbar \dv{t}\ket{\psi}=H\ket{\psi}
+    \end{equation*}
+
+    Onde $H$ é dito operador Hamiltoniano.
+    \end{enumerate}
+
+    
+    A quantização canônica consiste o seguinte: As variáveis dinâmicas $\mathcal{A}(q,p,t)$ são promovidas a operadores atuando em um espaço de Hilbert das funções de onda. Podemos agora, definir o valor esperado de um operador $\expval{A}:= \bra{\psi}A \ket{\psi}$ em busca de encontrar uma equação de evolução hamiltoniana.
+    E ao realizamos a derivada temporal, utilizando a equação de Schrödinger é obtido que
+    \begin{equation*}
+        \expval{A}= \frac{1}{i\hbar}\comm{A}{H}+\pdv{t}{A}
+    \end{equation*}
+    Onde foi é definido que
+
+    \begin{equation*}
+        \comm{A}{B}=AB-BA
+    \end{equation*}
+    Assim nos temos que a quantização canônica nos dá a seguinte relação
+
+    \begin{equation*}
+        \qty{A,B} \to \frac{1}{i\hbar}\comm{A}{B}
+    \end{equation*}
+    Assim sabendo que temos as relações canônicas de comutação na mecânica clássica
+    \begin{equation*}
+        \qty{q_i,p_j}=\delta_{ij}
+    \end{equation*}
+    Temos que pela quantização canônica é obtido que:
+
+    \begin{equation*}
+        \comm{q_i}{p_j}=i\hbar \delta_{ij}
+    \end{equation*}
+    E também temos que nossos objetos de interesse que descrevem as densidades de probabilidade são as funções de onda $\psi(\mathbf{r}) \in \mathcal{E}$, onde $\mathcal{E}$ é o espaço de estados. Esse é um espaço dotado do produto interno.
+	
+	\begin{equation*}
+	    (\psi,\phi):= \int_{\mathbb{R}^3}d^3r \,\psi^*\phi
+	\end{equation*}
+	E esse espaço equipado com esse produto interno será completo e, dessa forma, será dito um espaço de Hilbert. Como esse espaço é de dimensão infinita, podemos expressar nossas funções de onda como:
+	\begin{equation*}
+	    \psi(\mathbf{r})=\sum_i^{\infty} c_i u_i(r), \quad \text{tal que} \quad c_i=\braket{u_i}{\psi}
+	\end{equation*}
+	Sendo que o conjunto $\{u_i\}$ é um conjunto de vetores ortogonais e está indexado por um conjunto enumerável, que gera os vetores do espaço vetorial, sendo que esta última característica é chamada de completude. Assim, os conjuntos que respeitam essas propriedades irei conotá-los por bases discretas e os conjuntos não enumeráveis serão ditos bases contínua
+    \newpage

@@ -1,0 +1,36 @@
+\section{Operador Densidade}
+	
+	Até o momento, apenas analisei casos em que o estado era supostamente bem conhecido. Esses estados são ditos estados puros. Podemos ter estados com mistura de outros. A forma como abordamos matematicamente é com uma combinação convexa entre esses estados, i.e., os coeficientes possuem a seguinte relação $\sum p_k=1, \,p_k \geq0$.
+	
+	$$\ket{\psi,t}=\sum_k p_k \ket{\psi_k}$$
+	
+	Como podemos expressar cada $\psi_k$ em termos de uma base $u_k$, supomos que ela é discreta. Então:
+	
+	$$\ket{\psi_k(t)}=\sum_n c_n^{(k)}(t) \ket{u_n}$$
+	
+
+	
+	Sendo que todos os vetores de estado são normalizados. Se $A$ for um observável, com $\mel{u_n}{A}{u_p}$, temos que:
+	
+	$$\expected{A}_k(t)=\bra{\psi_k(t)}A\ket{\psi_k(t)}=\sum_{n,m} c_n^{(k)*}(t) c_m^{(k)}(t) \mel{u_n}{A}{u_m}$$
+	
+	Sendo que irei definir o seguinte objeto:
+	
+	$$\qty[\rho_k]_{mn}=c_n^{(k)*}(t)c_m^{(k)}(t)$$
+	
+	Dessa forma, obtemos, simplificando o seguinte:
+	
+	$$\sum_{n,m} \qty[\rho_k]_{mn}A_{nm}=\Tr \qty{\rho_k A}$$
+	
+	E definindo que o valor esperado do observável $A$ é a média ponderada do valor esperado $\expected{A}_k$:
+	
+	$$\expected{A}:=\sum_k p_k \Tr \qty{\rho_k A} = \Tr \qty{\rho A}$$
+	
+	Onde foi definido o seguinte operador, dito operador densidade:
+	
+	$$\rho=\sum_k p_k\dyad{\psi_k}$$
+	\newpage
+	Agora irei comentar sobre seu significado. Os coeficientes do operador densidade são, em geral, uma média ponderada das probabilidades de encontrar um determinado estado. Os termos mistos (índices distintos) são os termos de interferência. Quando os termos mistos são nulos, os estados são ditos incoerentes, e os termos da diagonal medem a probabilidade do estado ser medido se não houvesse interferência. Utilizando a derivação temporal de um operador, temos que, em geral, os coeficientes são dados por:
+	
+	$$\rho_{np}(t)=\rho_{np}(0)\exp \qty{- \frac{i}{\hbar}(E_n-E_p)t}$$
+    \newpage

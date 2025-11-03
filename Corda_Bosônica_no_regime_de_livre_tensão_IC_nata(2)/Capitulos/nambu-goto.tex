@@ -95,36 +95,37 @@ $(b)$ Temos que para o tensor métrico temos que $\ln(det g_{\mu \nu})=\Tr{\ln{g
 Agora que foi demonstrado os resultados podemos voltar a atenção ao estudo do integrando da ação de Nambu-Goto. Temos então que a variação será dada por:
 
 
-\begin{align}
-    \delta \sqrt{-g}=-\frac{1}{2\sqrt{-g}}(gg^{\mu \nu}\delta g_{\mu \nu}=\\
-    \delta \sqrt{-g}=-\frac{1}{2\sqrt{-g}}(gg^{\mu \nu}\delta(\partial X \cdot \partial X)=\\
-    \delta \sqrt{-g}=-\frac{1}{\sqrt{-g}}gg^{\mu \nu}\partial_\mu X^m \partial_\nu (\delta X_m)\\
-\end{align}
+\begin{align*}
+    \delta \sqrt{-g}&=-\frac{1}{2\sqrt{-g}}gg^{\mu \nu}\delta g_{\mu \nu}\\
+    				&=-\frac{1}{2\sqrt{-g}}gg^{\mu \nu}\delta(\partial X \cdot \partial X)\\
+    				&=-\frac{1}{\sqrt{-g}}gg^{\mu \nu}\partial_\mu X^m \partial_\nu (\delta X_m)
+\end{align*}
 
 Agora voltando para a integral da ação de Nambu-Goto temos que
 
 
 \begin{align}
-    \delta S[X]=T  \int_{\mathcal{M}} d^2 \xi \sqrt{-g}g^{\mu \nu}\partial_\mu X_m \partial_\nu (\delta X^m)=\\T  \int_{\mathcal{M}} d^2 \xi \partial_v(\sqrt{-g}g^{\mu \nu}\partial_\mu X_m )\delta X^m+\sqrt{-g}g^{\mu \nu}\partial_\mu X_m \delta X^m|_\mathcal{M}
+    \delta S[X]&=T  \int_{\mathcal{M}} d^2 \xi \sqrt{-g}g^{\mu \nu}\partial_\mu X_m \partial_\nu (\delta X^m)\\&=T  \int_{\mathcal{M}} d^2 \xi \partial_v(\sqrt{-g}g^{\mu \nu}\partial_\mu X_m )\delta X^m+\sqrt{-g}g^{\mu \nu}\partial_\mu X_m \delta X^m|_\mathcal{M}
 \end{align}
 Impondo que as variações são nulas na variedade e que a variação da ação deve ser nula teremos que a equação de movimento é dada por:
 
-\begin{align}
+\begin{equation}
     \partial_v(\sqrt{-g}g^{\mu \nu}\partial_\mu X_m)=0
-\end{align}
+\end{equation}
 
 Para o caso bidimensional e definindo que esse termo é dado por $P^\nu_m$.
 
-\begin{align}
+\begin{equation}
     \partial_\tau P^\tau_m +\partial_\sigma P^\sigma_m=0
-\end{align}
+\end{equation}
+
 
 O momento conjugado é dado por $P_m=T\sqrt{-g}g^{\mu 0}\partial_\mu X_m$. Agora vendo a sua norma temos que:
 
-\begin{align}
-    P^2=P_m P^m=T^2\sqrt{-g}g^{\mu 0}\partial_\mu X_m\sqrt{-g}g^{\nu 0}\partial_\nu X^m=-g T^2 g^{\mu 0}g^{\nu 0}g_{\mu \nu}\\
+\begin{align*}
+    P^2=P_m P^m&=T^2\sqrt{-g}g^{\mu 0}\partial_\mu X_m\sqrt{-g}g^{\nu 0}\partial_\nu X^m\\&=-g T^2 g^{\mu 0}g^{\nu 0}g_{\mu \nu}\\&=
     -g T^2 g^{\mu 0}\delta^0_\mu=-g T^2 g^{0 0}
-\end{align}
+\end{align*}
 Ou seja temos a seguinte vínculo
 \begin{align}
     P^2+T^2 g g^{00}=0
@@ -132,7 +133,7 @@ Ou seja temos a seguinte vínculo
 Como possuímos duas simetrias de calibre em Nambu-Goto buscamos ao menos mais um vínculo.
 
 \begin{align}
-    P_m \partial_\alpha X^m=T\sqrt{-g}g^{\mu 0}\partial_\mu X_m \partial_\alpha X^m=T\sqrt{-g}g^{\mu 0}g_{\mu \alpha}=T\sqrt{-g} \delta^0_\alpha
+    P_m \partial_\alpha X^m&=T\sqrt{-g}g^{\mu 0}\partial_\mu X_m \partial_\alpha X^m\\&=T\sqrt{-g}g^{\mu 0}g_{\mu \alpha}\\&=T\sqrt{-g} \delta^0_\alpha
 \end{align}
 Para $\alpha=0$ Temos que $P_m\partial_\alpha X^m=T\sqrt{-g}$. Porém para $\alpha >0$ Teremos outro vínculo 
 \begin{align}
@@ -142,32 +143,29 @@ Para $\alpha=0$ Temos que $P_m\partial_\alpha X^m=T\sqrt{-g}$. Porém para $\alp
 Então para fins de esclarecimento como já foi mostrado que quando temos uma lagrangiana homogênea de primeira ordem nas velocidades temos que a sua hamiltoniana canônica é nula.
 
 \begin{align*}
-    H_{canon}=P_m \partial_0 X^m - T\sqrt{-g}=\\T\sqrt{-g}g^{\mu 0}\partial_\mu X_m\partial_0X^m- T\sqrt{-g} \impliesT\sqrt{-g}g^{\mu 0}g_{\mu 0}-T \sqrt{-g}=0
+    H_{canon}&=P_m \partial_0 X^m - T\sqrt{-g}\\&=T\sqrt{-g}g^{\mu 0}\partial_\mu X_m\partial_0X^m- T\sqrt{-g}\\&=T\sqrt{-g}g^{\mu 0}g_{\mu 0}-T \sqrt{-g}\\&=0
 \end{align*}
 
 Então teremos que a hamiltoniana total será dada por:
 
-\begin{align}
+\begin{equation}
     H=N^1(P^2+T^2 g g^{00})+N^2(P_m \partial_\alpha X^m)
-\end{align}
+\end{equation}
 
 Então ação do espaço de fase será dada por:
 
-\begin{align}
+\begin{align}\label{ação espaço de fase}
     S^{PS}=\int_M d^2 \xi \qty{ P_m \dot{X}^m -N^1(P^2+T^2 g g^{00})-\rho^{\alpha}(P_m \partial_\alpha X^m)}
 \end{align}
 
-Fazendo $\fdv{S^{PS}}{P_m}=0$
-
-Temos que
+Fazendo $\fdv{S^{PS}}{P_m}=0$, temos que:
 
 \begin{align}
-    \fdv{S^{PS}}{P_m}= \int_M d^2 \xi \qty{ \dot{X}^m -2N^1P^m-\rho^{\alpha}\partial_\alpha X^m)}\delta P_m=0
+    \fdv{S^{PS}}{P_m}&= \int_M d^2 \xi \qty{ \dot{X}^m -2N^1P^m-\rho^{\alpha}\partial_\alpha X^m)}\delta P_m=0 \nonumber\\
+    & \Rightarrow P^m=\frac{1}{2N^1}\qty(\dot{X}^m-\rho^{\alpha} \partial_{\alpha} X^m)
 \end{align}
 
-Logo, $P^m=\frac{1}{2N^1}\qty(\dot{X}^m-\rho^{\alpha} \partial_{\alpha} X^m)$. Substituindo o momento na ação do espaço de fase, transformamos a nossa ação para o espaço de configurações.
-
-Porém calculemos a 
+Portanto, substituindo o momento na ação do espaço de fase, transformamos a nossa ação para o espaço de configurações. Porém, antes calculemos a norma do momento. 
 
 
 \begin{align*}
@@ -175,14 +173,14 @@ P^2=P_mP^m=(\frac{1}{2N^1}\qty(\dot{X}_m-\rho^{\alpha} \partial_{\alpha} X_m))(\
 \frac{1}{4(N^1)^2}\qty{\dot{X}_m\dot{X}^m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-\rho^\alpha\partial_\alpha X_m}
 \end{align*}
 
-
-\begin{align*}
-S^{PS}=\int_M d^2 \xi  \frac{1}{2N^1}\qty(\dot{X}_m-\rho^{\alpha} \partial_{\alpha} X_m) \dot{X}^m  -N^1(\frac{1}{4(N^1)^2} \qty{\dot{X}_m\dot{X}^m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-\dot{X}^m -2\rho^\alpha\partial_\alpha X_m}\\
+Substituindo em \ref{ação espaço de fase}
+\begin{multline}
+S^{PS}= \int_M d^2 \xi \frac{1}{2N^1}\qty(\dot{X}_m-\rho^{\alpha} \partial_{\alpha} X_m) \dot{X}^m -N^1(\frac{1}{4(N^1)^2} \{\dot{X}_m\dot{X}^m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-\dot{X}^m \\-2\rho^\alpha\partial_\alpha X_m\}
 +T^2 g g^{00})-\rho^{\alpha}((\frac{1}{2N^1}\qty(\dot{X}^m-\rho^{\alpha} \partial_{\alpha} X^m)) \partial_\alpha X^m)
-\\=
+\\&=
 \frac{1}{2N^1}\dot{X}_m\dot{X}^m-\frac{1}{2N^1}\rho^{\alpha} \partial_{\alpha} X_m \dot{X}^m  -\frac{1}{4(N^1)}\dot{X}_m\dot{X}^m-\frac{1}{4(N^1)}\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m\\+\frac{1}{2N^1}\rho^\alpha\partial_\alpha X_m
 -N^1 T^2 g g^{00}-\rho^{\alpha}\frac{1}{2N^1}\dot{X}^m\partial_\alpha X^m+\frac{1}{2N^1}\rho^{\alpha}\rho^{\beta} \partial_{\beta} X^m\partial_\alpha X^m
-\end{align*}
+\end{multline}
 
 Então simplficando termo a termo obtemos que o integrando é dado por:
 
@@ -195,9 +193,9 @@ Então temos que finalmente
 
 
 \begin{align*}
-    S^{CS}= \frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^m\dot{X}_m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-2\rho^\alpha \dot{X}^m \partial_\alpha X_m-4(N^1)^2T^2 g g^{00}\}=
+    S^{CS}&=\frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^m\dot{X}_m+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-2\rho^\alpha \dot{X}^m \partial_\alpha X_m-4(N^1)^2T^2 g g^{00}\}
     \\
-    \frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^2(1+4(N^1)^2T^2)+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-2 \dot{X}^m\rho^\alpha \partial_\alpha X_m\}
+    &=\frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^2(1+4(N^1)^2T^2)+\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m-2 \dot{X}^m\rho^\alpha \partial_\alpha X_m\}
     \\
-    -\frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^2(-1-4(N^1)^2T^2)-\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m+2 \dot{X}^m\rho^\alpha \partial_\alpha X_m\}
+    &=-\frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N^1}\{\dot{X}^2(-1-4(N^1)^2T^2)-\rho^\alpha \rho^\beta \partial_\alpha X_m \partial_\beta X^m+2 \dot{X}^m\rho^\alpha \partial_\alpha X_m\}
 \end{align*}

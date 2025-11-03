@@ -29,11 +29,11 @@
 		\end{eqnarray*}
 		Onde $Y$ é o módulo de Young, como foi dado que a tensão resultante é dada pela uma força elástica teremos que:
 		\begin{equation}
-			Y\pdv{u}{x}=-k_1u(0,t) \iff [Y\pdv{u}{x}+k_1u]_{(0,t)}=0
+			Y\pdv{u}{x}=k_1u(0,t) \iff [Y\pdv{u}{x}-k_1u]_{(0,t)}=0
 		\end{equation}
 		e 
 		\begin{equation}
-	Y\pdv{u}{x}(L,t)=k_2u(L,t)		\iff [Y\pdv{u}{x}-k_2u]_{(L,t)}=0
+	Y\pdv{u}{x}(L,t)=-k_2u(L,t)		\iff [Y\pdv{u}{x}+k_2u]_{(L,t)}=0
 		\end{equation}
 	Sendo que no caso $x=0$ a tensão é negativa e para o caso $x=L$ a tensão é positiva ( devido orientação assumida).Dessa forma, vemos que as condições de contorno são homogêneas e as condições iniciais são dadas pelo enunciado sendo heterogêneas $u(x,0)=\phi(x), \quad \dot{u}(x,0)=\psi(x)$. 
 	
@@ -80,12 +80,12 @@
 	Temos que a derivada de $X'(x)=k(-A\sin(kx)+B\cos(kx))$ Então. $X'(0)=kB$ e $X'(L)=k(-A\sin(kL)+B\cos(kL))$.
 	Utilizando a primeira condição de contorno obtém-se
 	\begin{align*}
-		YkB+k_1A=0 \iff B=-\frac{k_1A}{Yk}
+		YkB-k_1A=0 \iff B=\frac{k_1A}{Yk}
 	\end{align*}
 	
 	Usando a segunda temos que
 	\begin{align*}
-		-YkA(\sin(kL)+A\frac{k_1}{Yk}\cos(kL))-k_2(A\cos(kL)-\frac{k_1A}{Yk}\sin(kL))=0
+		-YkA(\sin(kL)-A\frac{k_1}{Yk}\cos(kL))-k_2(A\cos(kL)-\frac{k_1A}{Yk}\sin(kL))=0
 	\end{align*}	
 	
 	Simplificando tentando deixar o mais simples possível
@@ -104,7 +104,7 @@
 	E melhor ainda,
 	
 	\begin{eqnarray*}
-		k_n=\frac{1}{L}\arctan(\frac{\qty[Yk_n(k_1-k_2)]}{\qty[Y^2k_n^2+k_1k_2]}) 
+		k_n=\frac{1}{L}\arctan(\frac{\qty[Yk_n(k_1+k_2)]}{\qty[Y^2k_n^2+k_1k_2]}) 
 	\end{eqnarray*}
 	Embora  a equação que da os autovalores forem obtidos, irei ainda chamar-los de $k_n$. Então os nossos autovetores são
 	

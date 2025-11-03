@@ -1,0 +1,152 @@
+\ProvidesPackage{topzera}
+\usepackage{enumitem}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{authblk}
+\renewcommand\Affilfont{\itshape\small}
+\usepackage[breaklinks]{hyperref}
+\usepackage{booktabs}
+\usepackage{newtxtext,newtxmath}
+\usepackage{soul}
+\usepackage[colorinlistoftodos,textsize=footnotesize]{todonotes}
+\let\openbox\relax
+\usepackage{amsmath,amssymb,amsthm,mathbbol,mathrsfs}
+\usepackage{dsfont}
+\let\Re\relax
+\let\Im\relax
+\DeclareMathOperator{\Re}{Re}
+\DeclareMathOperator{\Im}{Im}
+
+\newcommand{\1}{\mathds{1}}                         % identity
+%    ------------------------------
+%   | "blackboard bold" font     |
+%    ------------------------------
+\newcommand{\NN}{\mathbb{N}}          % natural naumbers
+\newcommand{\ZZ}{\mathbb{Z}} %{\mathbbmss{Z}}     % Menge der ganzen Zahlen
+\newcommand{\RR}{\mathbb{R}}           % real  numbers
+\newcommand{\CC}{\mathbb{C}}           % complex numbers
+\newcommand{\M}{\mathbb{M}} 	     % Minkowski spacetime
+%---------------------------------------------------------------------------------------------------------
+
+%    ---------------------
+%   | Calligraphic font |
+%    ---------------------
+\newcommand{\Gcal}{\mathcal{G}}  % gauge group
+\newcommand{\Hcal}{\mathcal {H}}
+\newcommand{\Lcal}{\mathcal {L}}
+\newcommand{\Bcal}{\mathcal {B}}
+\newcommand{\Kcal}{\mathcal{K}}  
+\newcommand{\Ccal}{\mathcal{C}}
+\newcommand{\Dcal}{\mathcal{D}}
+\newcommand{\Acal}{\mathcal{A}}
+\newcommand{\Ecal}{\mathcal{E}} 
+\newcommand{\F}{\mathcal{F}}
+\newcommand{\Ical}{\mathcal{I}}
+\newcommand{\Ncal}{\mathcal{N}}
+\newcommand{\Mcal}{\mathcal{M}}
+\newcommand{\Ocal}{\mathcal{O}}
+\newcommand{\Scal}{\mathcal{S}}
+\newcommand{\Rcal}{\mathcal{R}}
+\newcommand{\Pcal}{\mathcal{P}}
+\newcommand{\Tcal}{\mathcal{T}}
+\newcommand{\Vcal}{\mathcal{V}}
+\newcommand{\Wcal}{\mathcal{W}}
+\newcommand{\Xcal}{\mathcal{X}}
+\newcommand{\Zcal}{\mathcal{Z}}
+\newcommand{\AF}{\mathcal{AF}}
+\newcommand{\Ci}{\mathcal{C}^\infty} % smooth functions
+
+
+
+\newcommand{\D}{\mathfrak{D}}
+\newcommand{\fH}{\mathfrak{H}}
+\newcommand{\fF}{\mathfrak{F}}
+%\newcommand{\Cc}{\mathfrak{C}}
+\newcommand{\fG}{\mathfrak{G}}
+\newcommand{\W}{\mathfrak{W}}
+\newcommand{\K}{\mathfrak{K}}
+\newcommand{\fk}{\mathfrak{k}}
+\newcommand{\N}{\mathfrak{N}}
+\newcommand{\BV}{\mathfrak{BV}}
+\newcommand{\Nm}{\mathfrak{Nm}}
+\newcommand{\BVn}{\BV_{\textrm{n}}}
+%\newcommand{\F}{\mathfrak{F}}
+\newcommand{\frakgc}{\mathfrak{g}_c}
+\newcommand{\frakg}{\mathfrak{g}}
+\newcommand{\X}{\mathfrak{X}}
+\newcommand{\Xc}{\mathfrak{X}_c}
+\newcommand{\Diffc}{\mathfrak{Diff}_c}
+\newcommand{\Diffloc}{\mathfrak{Diff}_\loc}
+\newcommand{\source}{\mathfrak{s}}
+\newcommand{\target}{\mathfrak{t}}
+
+\newcommand{\MM}{\mathbb{M}}
+\newcommand{\C}{\mathbb{C}}
+\newcommand{\BB}{{\mathcal{B}}}
+\newcommand{\FF}{{\mathfrak{F}}}
+\newcommand{\HH}{{\mathcal{H}}}
+
+\newcommand{\DD}{{\mathscr{D}}}
+
+\newcommand{\Mf}{{\mathfrak{M}}}
+\newcommand{\Nf}{{\mathfrak{N}}}
+
+\newcommand{\II}{{\mathbb{1}}}
+
+\newcommand{\kb}{{\boldsymbol{k}}}
+\newcommand{\xb}{{\boldsymbol{x}}}
+\newcommand{\yb}{{\boldsymbol{y}}}
+
+\newcommand{\Ac}{{\mathcal{A}}}
+\newcommand{\Cc}{{\mathcal{C}}}
+\newcommand{\Bc}{{\mathcal{B}}}
+\newcommand{\Fc}{{\mathcal{F}}}
+\newcommand{\Ic}{{\mathcal{I}}}
+\newcommand{\Jc}{{\mathcal{J}}}
+\newcommand{\Pc}{{\mathcal{P}}}
+\newcommand{\Uc}{{\mathcal{U}}}
+\newcommand{\Vc}{{\mathcal{V}}}
+\newcommand{\Tc}{{\mathcal{T}}}
+\newcommand{\Wc}{{\mathcal{W}}}
+
+\newcommand{\Ws}{{\mathsf{W}}}
+
+\newcommand{\id}{{\textrm{id}}}
+\newcommand{\ph}{\varphi}
+
+\newcommand{\dvol}{{\textrm{dvol}}}
+\newcommand{\nto}{\stackrel{\cdot}{\to}}
+
+\newcommand{\CoinX}[1]{C_0^\infty(#1)}
+
+\newcommand{\ip}[2]{\langle #1|#2\rangle}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle #1|}
+
+\newcommand{\be}{\begin{equation}}
+	\newcommand{\ee}{\end{equation}}
+
+\newtheorem{theorem}{Theorem}%[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem*{remark*}{Remark}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{exercise}[theorem]{Exercise}
+
+{\theoremstyle{definition}
+	\newtheorem{definition}[theorem]{Definition}
+	\newtheorem{df}[theorem]{Definition}}
+
+\newenvironment{acknowledgement}{\smallskip\small\noindent\emph{Acknowledgement}}{}
+
+%\newcommand{\tr}{\text{tr}}
+
+\DeclareMathOperator{\Ran}{Ran}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\ch}{ch}
+\DeclareMathOperator{\Prob}{Prob}
+\DeclareMathOperator{\supp}{supp}
+
+\DeclareMathOperator{\Sol}{Sol}

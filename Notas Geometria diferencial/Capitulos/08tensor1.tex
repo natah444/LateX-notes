@@ -53,10 +53,11 @@ Definição: Seja $K$ um corpo. Um $\text{K-espaço vetorial}$ é uma tripla $(V
 	
 	Definição: Seja V um espaço vetorial sobre um corpo $K$ . O espaço vetorial dual de V é
 	\begin{equation*}
-		V^*:= \Hom{V,k}
+		V^*:= \Hom{(V,K)}
 	\end{equation*}
 	\subsection{Tensores e Espaço tensorial}
-	Definição: Seja V e W espaços vetoriais sobre um corpo K, Um mapa $f: V \times W \to K$ é dito ser bilinear se
+	Definição
+		 Seja V e W espaços vetoriais sobre um corpo K, Um mapa $f: V \times W \to K$ é dito ser bilinear se
 	\begin{itemize}
 		\item $\forall \, w\in W:\forall \, v_1,v_2\in V: \forall \,\lambda \in K : f(\lambda v_1+v_2,w)=\lambda f(v_1,w)+f(v_2,w)$;
 		\item $\forall \, v\in V:\forall \, w_1,w_2\in W: \forall \,\lambda \in K : f(v,\lambda w_1+w_2)=\lambda f(v,w_1)+f(v,w_2)$;
@@ -73,7 +74,7 @@ Definição: Seja $K$ um corpo. Um $\text{K-espaço vetorial}$ é uma tripla $(V
 	\begin{equation*}
 		T^p_q V:= \underbrace{V^* \otimes  \dots \otimes V^*}_{p  \text{ cópias}} \otimes \underbrace{V \otimes \dots \otimes V }_{q \text{ cópias}}:=\qty{T \,| \, T \, (p,q)\text{-tensor em } V}
 	\end{equation*}
-	Definição: Um tensor tipo $(p,0)$ é dito tensor p-covariante, enquanto um tentor tipo $(0,q)$ é dito um tensor q-contravariante
+	Definição: Um tensor tipo $(p,0)$ é dito tensor $p$-covariante, enquanto um tentor tipo $(0,q)$ é dito um tensor q-contravariante
 	Nota: Por convenção  um tensor do tipo $(0,0)$ em V é simplesmente um elemento do corpo.
 	\newpage
 	O conjunto $T^p_qV$ pode ser equipado com um estrutura de espaço vetorial definindo
@@ -138,7 +139,7 @@ Definição: Seja $K$ um corpo. Um $\text{K-espaço vetorial}$ é uma tripla $(V
 	\begin{equation*}
 		T = \underbrace{\sum_{a_1=1}^{\dim V}\!\cdots\!\sum_{b_q=1}^{\dim V}}_{p+q \text{ vezes}} T^{a_1\ldots a_p}_{\phantom{a_1\ldots a_p}b_1\ldots b_q} e_{a_1}\otimes\cdots\otimes e_{a_p} \otimes f^{b_1}\otimes \cdots\otimes f^{b_q},
 	\end{equation*}
-	
+	$\cL$
 	\section{Determinantes}
 	
 		

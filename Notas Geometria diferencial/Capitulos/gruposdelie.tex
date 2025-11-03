@@ -2,15 +2,15 @@
 
 Definição: Um grupo de lie é um grupo $(G, \bullet)$ onde $G$ é uma variedade suave e os mapas
 
-\begin{eqnarray*}
-	\mu : G \times G \to G\\
-	(g_1, g_2) \mapsto g_1 \bullet g_2
-\end{eqnarray*}
+\begin{align*}
+	\mu :& G \times G \to G\\
+	&(g_1, g_2) \mapsto g_1 \bullet g_2
+\end{align*}
 E 
-\begin{eqnarray*}
-	i : G \to G\\
-	g \mapsto g^{-1}
-\end{eqnarray*}
+\begin{align*}
+	i :& G \to G\\
+	&g \mapsto g^{-1}
+\end{align*}
 São ambos contínuos e diferenciáveis (suaves). 
 
 A seguinte definição é feita: A dimensão do grupo de Lie é a dimensão de $G$ como uma variedade.
@@ -22,21 +22,21 @@ Um isomorfismo entre grupos de lie é dito se o homomorfismo for também um dife
 \subsection{Mapa de Translação esquerda}
 Definição: Seja $(G, \bullet)$um grupo de lie e seja $g \in G$. O mapa
 
-\begin{eqnarray*}
-	l_g : G \to G\\
-	h \mapsto l_g(h):= g \bullet h \equiv gh
-\end{eqnarray*}
+\begin{align*}
+	l_g :& G \to G\\
+	&h \mapsto l_g(h):= g \bullet h \equiv gh
+\end{align*}
 é dito uma translação pela direta por $g$
 Proposição: Seja $G$ um grupo de lie. Para qualquer $g \in G$ o mapa $l_g$ é um difeomorfismo.
 
 Como se tem que $l_g$ é um difeomorfismo, temos um mapa push-foward bem definido.
-\begin{eqnarray*}
-	(L_g)_*: \Gamma(TG) \to \Gamma(TG) \\
-	X \mapsto (L_g)_*(X) 
-\end{eqnarray*}
+\begin{align*}
+	(L_g)_*:& \Gamma(TG) \to \Gamma(TG) \\
+	&X \mapsto (L_g)_*(X) 
+\end{align*}
 
 Onde,
-\begin{eqnarray*}
-	(L_g)_*(X): G \to TG \\
-	h \mapsto (L_g)_*(X)(g):=(l_g)_* (X(g^{-1}h))
-\end{eqnarray*}
+\begin{align*}
+	(L_g)_*(X):& G \to TG \\
+	&h \mapsto (L_g)_*(X)(g):=(l_g)_* (X(g^{-1}h))
+\end{align*}

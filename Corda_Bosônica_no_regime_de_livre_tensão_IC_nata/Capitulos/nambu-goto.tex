@@ -1,0 +1,153 @@
+
+
+Agora tentando modelar a ação de uma corda. Na partícula tenhamos uma curva dita world-line, agora que possuímos um objeto a priori continuo de dimensão 1 teremos que o seu percurso no espaço tempo será uma variedade bidimensional. Então, construirmos agora ação de forma análoga, porém agora proporcional a sua área. 
+\begin{equation*}
+    S= T \int dA
+\end{equation*}
+Sendo que T é uma constante e será depois entendida como a tensão na corda
+A variedade agora arbitraria pode ter diversas formas, e isso quer dizer que em geral um tensor métrico arbitrário também, assim buscamos uma maneira de induzir esse tensor métrico por meio da parametrização da corda. Porém para generalizar diversos tópicos que serão citados, introduzirei heuristicamente sobre os objetos ditos formas diferenciais.
+
+
+Uma $2-$forma é definido como um tensor covariante $(0,2)$ totalmente antissimétrico, eles pertentem a um subespaço dos tensores covariantes que será denotado por $\Omega^2(\mathbb{K})$ (onde o $\mathbb{K}$ é um corpo, aqui estarei lidando somente com o corpo dos números reais). Eles podem ser construídos da seguinte forma. Seja $f$ e $g$ funções escalares, então seus diferenciais são:
+
+\begin{eqnarray*}
+    df=\pdv{f}{x}dx+\pdv{f}{y}dy \\
+    dg=\pdv{g}{x}dx+\pdv{g}{y}dy
+\end{eqnarray*}
+
+Agora como esses objetos são elementos do espaço dual, eles aplicam em vetores, e mais, como aplicam em um único vetor é obrigatoriamente simétrico e antissimétrico, então eles são 1-formas, e com base $\{dx^i\}$. Agora, com o produto tensorial irei construir um tensor de rank 2 tal que seja antissimétrico, isto é quero obter um tensor que para todo vetor tenhamos $\alpha(u,v)=-\alpha(v,u)$
+Então, sabendo que $(df \otimes dg)(u,v)=df(u)dg(v)$. Como sabemos que o produto do corpo é comutativo é necessário definir um novo produto tal que garanta assimetria. Então definimos um produto na base dual, da seguinte forma:
+
+\begin{equation}
+    dx \wedge dy := dx \otimes dy - dx \otimes dy
+\end{equation}
+\bse
+dx \wedge dy :=
+\ese
+Vejamos se satisfaz
+
+\begin{eqnarray*}
+    (dx \wedge dy) (u,v)= (dx \otimes dy)(u,v) - (dx \otimes dy)(u,v)=dx(u)dy(v)-dx(u)dy(v) \\=-(dx(v)dy(u)-dx(v)dy(u))=- (dx \wedge dy) (v,u)
+\end{eqnarray*}
+
+É evidente também que ele é anticomutativo, distributivo e propriedades que gostaríamos.
+
+
+Podemos definir com isso uma uma forma diferencial de interesse no espaço que estamos querendo estudar, essa 2-forma é dito forma volume no espaço que estamos que para o caso do texto queremos estudar uma variedade bidimensional, precisamos então conhecer bem, como podemos definir de forma intrínseca. Seja $\Bar{x},\Bar{y}$ coordenadas e elas são função de $x,y$
+
+\begin{eqnarray*}
+    dA=d\Bar{x} \wedge d\Bar{y}=(\pdv{\Bar{x}}{x}dx+\pdv{\Bar{x}}{y}dy) \wedge (\pdv{\Bar{y}}{x}dx+\pdv{\Bar{y}}{y}dy)\\ 
+     =\pdv{\Bar{x}}{x}\pdv{\Bar{y}}{y} dx \wedge dy+\pdv{\Bar{x}}{y}\pdv{\Bar{y}}{x}dy \wedge dx \\= (\pdv{\Bar{x}}{x}\pdv{\Bar{y}}{y} -\pdv{\Bar{x}}{y}\pdv{\Bar{y}}{x})dx \wedge dy= (\det J )dx \wedge dy
+\end{eqnarray*}
+
+O Jacobiano é suficiente para definir essa noção em sistema de coordenadas em que sejam espaços que sejam de mesma dimensão, porém como aqui estou lidando com um espaço quadrimensional e estou realizando uma imersão de uma variedade bidimensional, a representação matricial do jacobiano não será uma matriz quadrada. Entretanto, como essa 2-forma depende somente do determinante, podemos construir a partir dele uma nova matriz que será sempre quadrada por $g:=J^tJ$ agora teremos que $\sqrt{|\det g| }= |\det J| $ e para o caso em que o determinante de J não faz sentido, como a matriz $g$ que é justamente a representação matricial do tensor métrico ela sempre será uma matriz quadrada e invertível. Então, conseguimos obter uma maneira de obter a área de uma variedade bidimensional arbitraria. Para estender para o volume basta $dV=\sqrt{|g|} dx^1 \wedge dx ^2 \wedge \dots \wedge dx^n$   essa forma é chamada de $n$-volume, onde $g\equiv \det g$
+
+Agora voltemos para ação de uma corda, então teremos que para o caso relativístico o método para encontrar a forma área nos retorna $\sqrt{|\det g|}$. E com as componentes do mapeamento $X^\mu(\sigma^0,\sigma)$, assim podemos definir os vetores tangentes as coordenadas. Assim o tensor métrico representado por sua matriz é
+\begin{equation}
+[g] =
+\begin{pmatrix}
+\dot{X} \cdot \dot{X} & \dot{X} \cdot X' \\
+\dot{X} \cdot X' & X' \cdot X'
+\end{pmatrix}
+\end{equation}
+Então a ação de Nambu-Goto será
+
+\begin{equation}
+    S[X]=T \int_{\mathcal{M}} d^2 \xi \sqrt{-g}=T \int_{\mathcal{M}} d^2 \xi \sqrt{ -(\dot{X} \cdot X')^2+\dot{X}^2 X'^2}
+\end{equation}
+Onde $\xi=(\sigma,\tau)$
+
+\subsubsection{Simetrias e Equações de movimento}
+Agora analisamos as simetrias da ação, vemos que ela é simétrica pelo grupo de Poincaré $O(3,1)$ 
+Seja $\Tilde{X}=\Lambda X+A$ a atuação do grupo nos vetores,o tensor métrico transformado é dado por:
+$\Tilde{g}_{\mu \nu}=\Lambda^\alpha _\mu \Lambda^\beta_\nu g_{\alpha \beta}$.
+Em linguagem matricial isto se torna $\Tilde{G}=\Lambda^tG\Lambda$. Substituindo na ação temos
+\begin{align*}
+    S[\Tilde{X}]=T\int_\mathcal{M}d^2\xi \sqrt{-\det \Lambda^t  G \Lambda}=T\int_\mathcal{M}d^2\xi \sqrt{-g}=S[X]
+\end{align*}
+Logo, a ação é invariante pelo grupo de Poincaré, em particular, se estivermos lidando com uma corda de dimensão D, teríamos que ela seria invariante por transformação de Poincaré D dimensional, agora vejamos a invariância de reparametrização, seja a transformação $\xi \to \Tilde{\xi}$ então a $2$-forma se transforma como $d^2\title{\xi}=|\det J^{-1}|d^2\xi$. E  o tensor métrico por $\Tilde{g}=J^t gJ$. Então a ação se torna.
+\begin{align*}
+    S[X(\Tilde{\xi})]=T\int_\mathcal{M}d^2\Tilde{\xi}\sqrt{-\det J^t g J}=T\int_\mathcal{M}d^2\xi|\det J^{-1}||\det J|\sqrt{-g}=S[X(\xi)]
+\end{align*}
+
+Portanto, é invariante por reparametrização. Agora podemos encontrar as equações de movimento por meio da condição $\delta S=0$. Sendo que a ação é dada por:
+
+\begin{eqnarray*}
+    S[X]=\int_{\mathcal{M}} d^2 \xi \, \mathcal{L}(X',\dot{X})
+\end{eqnarray*}
+Onde foi definido a lagrangiana $\mathcal{L}(X',\dot{X})=T\sqrt{-g}$
+
+
+\begin{align*}
+    \delta S[X]=\int_{\mathcal{M}} d^2 \xi \delta \mathcal{L}=T  \int_{\mathcal{M}} d^2 \xi \delta \sqrt{-g}=
+\end{align*}
+
+Analisando somente o integrando temos então que 
+\begin{align}
+    \delta \sqrt{-g}=-\frac{1}{2\sqrt{-g}}\delta g
+\end{align}. 
+
+Agora basta conhecer agora a variação de $g$, para isso é necessário conhecer as variações do tensor métrico como um todo. 
+\begin{proposition}
+    Seja $(M,g)$ uma variedade Pseudo-Riemanniana. com a variação $g_{\mu \nu} \to g_{\mu \nu} + \delta g_{\mu \nu}, g^{\mu \nu}$ muda conforme a seguir [Nakahara]:
+\begin{enumerate}[label=\roman*)]
+    \item $\delta g^{\mu \nu}=-g^{\mu \kappa}g^{\lambda \nu}\delta g_{\kappa \lambda}$
+    \item $\delta g=gg^{\mu \nu} \delta g_{\mu \nu}$
+\end{enumerate}
+\end{proposition}
+\begin{proof}
+\begin{enumerate}[label=\roman*)]
+    \item 
+        $g_{\kappa \lambda} g^{\lambda \nu}= \delta_\kappa ^\nu  \iff \delta( g_{\kappa \lambda} g^{\lambda \nu})=0  \iff \delta g_{\kappa \lambda}g^{\lambda \nu}+g_{\kappa \lambda}\delta g^{\lambda \nu}$ E agora multiplicando tudo por $g^{\mu \kappa}$ Temos que  $g^{\mu \kappa} \delta g_{\kappa \lambda}g^{\lambda \nu}+g^{\mu \kappa}g_{\kappa \lambda}\delta g^{\lambda \nu}=g^{\mu \kappa} \delta g_{\kappa \lambda}g^{\lambda \nu}+\delta g^{\mu \nu} \iff \delta g^{\mu \nu} =-g^{\mu \kappa} \delta g_{\kappa \lambda}g^{\lambda \nu}$
+\item 
+    Temos que para o tensor métrico temos que $\ln(\det g_{\mu \nu})=\Tr{\ln{g_{\mu \nu}}}$ Isso é verdade pois o tensor métrico é diagonalizável então sua igualdade é facilmente verificada. Variando então a equação temos então que $ \delta g g^{-1}=g^{\mu \nu} \delta g_{\mu \nu}$. Sendo que o lado direito somente é valido para tensores diagonais.
+
+    \end{enumerate}
+    \end{proof}
+Agora que foi demonstrado os resultados podemos voltar a atenção ao estudo do integrando da ação de Nambu-Goto. Temos então que a variação será dada por:
+
+
+\begin{align*}
+    \delta \sqrt{-g}&=-\frac{1}{2\sqrt{-g}}gg^{a b}\delta g_{a b}\\
+    				&=-\frac{1}{2\sqrt{-g}}gg^{a b}\delta(\partial X \cdot \partial X)\\
+    				&=-\frac{1}{\sqrt{-g}}gg^{a b}\partial_a X^\mu \partial_b (\delta X_\mu)
+\end{align*}
+
+Agora voltando para a integral da ação de Nambu-Goto temos que
+
+
+\begin{multline*}
+    \delta S[X]=T  \int_{\mathcal{M}} d^2 \xi \sqrt{-g}g^{a b}\partial_a X_\mu \partial_b (\delta X^\mu)
+    =\int_{\mathcal{M}} d\tau d\sigma \{\sqrt{-g}g^{a \tau}\partial_a X_\mu \partial_\tau (\delta X^\mu)+\sqrt{-g}g^{a \sigma}\partial_a X_\mu \partial_\sigma (\delta X^\mu)\}
+\end{multline*}
+Integrando por partes obtemos o seguinte
+
+\begin{align*}
+    \delta S[X]=\int d\tau T\sqrt{-g}g^{a \tau}\partial_a X_\mu \delta X^\mu|_{\partial \sigma} -T\int_{\mathcal{M}}d^2\xi \partial_\tau(\sqrt{-g}g^{a \tau}\partial_a X_\mu ) (\delta X^\mu)+\\ \int d\sigma T\sqrt{-g}g^{a \sigma}\partial_a X_\mu  \delta X^\mu|_{\partial \tau} -T\int_{\mathcal{M}}d^2 \xi \partial_\tau(\sqrt{-g}g^{a \sigma}\partial_a X_\mu ) (\delta X^\mu)
+\end{align*}
+Agora juntando as equações temos que
+\begin{align*}
+    \delta S[X]=-T\int_{\mathcal{M}}d^2\xi \partial_b(\sqrt{-g}g^{a b}\partial_a X_\mu ) (\delta X^\mu)+\int d\sigma T\sqrt{-g}g^{a \sigma}\partial_a X_\mu  \delta X^\mu|_{\partial \tau}+\int d\tau T\sqrt{-g}g^{a \tau}\partial_a X_\mu \delta X^\mu|_{\partial \sigma}=0
+\end{align*}
+\newpage
+Impondo que $\delta X^\mu|_{\partial \tau}=0$ Vemos que segunda integral se torna nula, entretanto para a terceira integral podemos ter dois casos em que não aniquilem a dinâmica. E usando a notação $P^b_\mu =T\sqrt{-g}g^{a b}\partial_a X_\mu$
+
+\begin{enumerate}
+    \item Caso 1: Condições de Dirichlet:
+        $X^\mu(0,\tau)=x^\mu_0;X^\mu(\pi,\tau)x^\mu_1; \mu \neq 0$ $ \implies \delta X^\mu=0$
+    \item Caso 2 : Condições de Neumann:
+        $P^\sigma_\mu(0,\tau)=P^\sigma_\mu(l,\tau)=0$
+\end{enumerate}
+Agora uma parametrização de cordas abertas será dada por $\sigma \in \qty[0,\pi]$ e  por cordas fechadas será dada por $\sigma \in \qty[0,2\pi]$
+E para cordas fechadas as condições de contorno são dadas por uma imposição periódica $\delta X^\mu(\sigma,\tau)=\delta X^\mu(\sigma+2\pi,\tau)$
+
+Temos que juntamente com as condições de contorno a determinar do problema teremos que a equação de movimento será dada por :
+\begin{equation}
+    \partial_b(\sqrt{-g}g^{a b}\partial_a X_\mu)=0
+\end{equation}
+Ou utilizando a notação compacta
+\begin{equation}
+    \partial_\tau P^\tau_m +\partial_\sigma P^\sigma_m=0
+\end{equation}
+
+

@@ -1,0 +1,19 @@
+\subsection{Problemas}
+
+\subsubsection{Capitulo 1}
+\begin{problema}
+ Seja u ser uma função de temperaturas estacionárias com contorno $x=0$ e $x=c$. Monte o problema de valor de contorno e resolva.
+\end{problema}
+\begin{proof}
+	A equação do calor é $u_t=k\laplacian{u}$. Como d=1 e $u_t=0$ temos que
+\begin{equation*}
+u(x)=Ax+B
+\end{equation*}
+Agora impondo as condições de contorno teremos que $u(0)=0  \imp B=0$
+e $u(c)=u_0 \imp A=\frac{u_0}{c}$
+
+Então temos que $u(x)=\frac{u_0}{c}x$
+
+Para conseguirmos obter o fluxo de calor é necessário utilizar a lei de Fourier $q=-K \derivative{u}{x}$
+	
+\end{proof}

@@ -1,0 +1,124 @@
+É fácil de observar que o $\det W=0$, teremos vínculos primários associados ao sistema, nosso trabalho agora é encontrar-los, encontrar a hamiltoniana do sistema. O momento conjugado é dado por $P_\mu=T\sqrt{-g}g^{a 0}\partial_a X_\mu$. Obteremos sua norma:
+\begin{align*}
+    P^2=P_\mu P^\mu&=T^2\sqrt{-g}g^{a 0}\partial_a X_m\sqrt{-g}g^{b 0}\partial_b X^\mu \\&=-g T^2 g^{a 0}g^{b 0}g_{a b}\\&=
+    -g T^2 g^{a 0}\delta^0_b=-g T^2 g^{0 0}
+\end{align*}
+Ou seja temos a seguinte vínculo
+\begin{align}
+    P^2+T^2 g g^{00}=0
+\end{align}
+Como possuímos duas simetrias de calibre  em Nambu-Goto buscamos ao menos mais um vínculo.
+
+\begin{align*}
+    P_\mu \partial_b X^m&=T\sqrt{-g}g^{a 0}\partial_a X_m \partial_b X^m\\&=T\sqrt{-g}g^{a 0}g_{a b}\\&=T\sqrt{-g} \delta^0_b
+\end{align*}
+Para $b=0$ Temos que $P_\mu \partial_b X^\mu=T\sqrt{-g}$. Porém para $b \neq 0$ Teremos outro vínculo 
+\begin{align}
+    P_\mu \partial_b X^\mu=0
+\end{align}
+
+Então para fins de esclarecimento como já foi mostrado que quando temos uma lagrangiana homogênea de primeira ordem nas velocidades temos que a sua hamiltoniana canônica é nula.
+
+\begin{align*}
+    H_{canon}&=P_\mu \partial_0 X^\mu - T\sqrt{-g}\\&=T\sqrt{-g}g^{a 0}\partial_a X_\mu \partial_0 X^\mu- T\sqrt{-g}\\&=T\sqrt{-g}g^{a 0}g_{a 0}-T \sqrt{-g}\\&=0
+\end{align*}
+Então teremos que a hamiltoniana total será dada por:
+
+\begin{equation}
+    H=N(P^2+T^2 g g^{00})+\rho(P_\mu \partial_\sigma X^\mu)
+\end{equation}
+\newpage
+Então ação do espaço de fase será dada por:
+
+\begin{align}\label{ação espaço de fase}
+    S^{PS}=\int_M d^2 \xi \qty{ P_\mu \dot{X}^\mu -N(P^2+T^2 g g^{00})-\rho(P_\mu \partial_\sigma X^\mu)}
+\end{align}
+
+Fazendo $\fdv{S^{PS}}{P_\mu}=0$, temos que:
+
+\begin{align}
+    \fdv{S^{PS}}{P_\mu}&= \int_M d^2 \xi \qty{ \dot{X}^\mu -2NP^\mu-\rho\partial_\sigma X^\mu)}\delta P_\mu=0 \nonumber\\
+    & \Rightarrow P^\mu=\frac{1}{2N}\qty(\dot{X}^\mu-\rho \partial_{\sigma} X^\mu)
+\end{align}
+Obtendo então o momento com base nos multiplicadores de Lagrange
+.Portanto, substituindo o momento na ação do espaço de fase, transformamos a nossa ação para o espaço de configurações. Porém, antes calculemos a norma do momento. 
+
+
+\begin{align*}
+P_\mu P^\mu&=(\frac{1}{2N^1}\qty(\dot{X}_\mu-\rho \partial_{\sigma} X_\mu))(\frac{1}{2N}\qty(\dot{X}^\mu-\rho\partial_{\sigma} X^\mu))\\
+&=\frac{1}{4(N)^2}\qty{\dot{X}_\mu\dot{X}^\mu+\rho^2 \partial_\sigma X_\mu \partial_\sigma X^\mu-\rho\partial_\sigma X_\mu}
+\end{align*}
+
+Substituindo em \ref{ação espaço de fase}
+\begin{align*}
+S^{PS}&= \int_M d^2 \xi  \frac{1}{2N}\qty(\dot{X}_m-\rho \partial_{\sigma} X_m) \dot{X}^m  -N^1(\frac{1}{4N^2} \qty{\dot{X}_m\dot{X}^m+\rho^2 \partial_\sigma X_m \partial_\sigma X^m-\dot{X}^m -2\rho\partial_\sigma X_m}
+\\&+T^2 g g^{00})-\rho((\frac{1}{2N^1}\qty(\dot{X}^m-\rho \partial_{\sigma} X^m)) \partial_\sigma X^m)
+\end{align*}
+E agora agrupando e simplificando os termos temos que 
+\begin{align*}
+S^{PS}=&\int_M d^2 \xi \{\frac{1}{2N^1}\dot{X}_\mu \dot{X}^\mu-\frac{1}{2N}\rho\partial_{\sigma} X_\mu \dot{X}^\mu  -\frac{1}{4N}\dot{X}_\mu\dot{X}^\mu-\frac{1}{4(N^1)}\rho^2  \partial_\sigma X_\mu \partial_\sigma X^\mu\\&+\frac{1}{2N}\rho\partial_\sigma X_\mu
+-N^1 T^2 g g^{00}-\rho\frac{1}{2N^1}\dot{X}^\mu \partial_\sigma X^\mu+\frac{1}{2N^1}\rho^2 \partial_{\sigma} X^\mu \partial_\sigma X^\mu \}
+\end{align*}
+
+Então simplificando termo a termo obtemos que o integrando é dado por:
+
+
+\begin{align*}
+    &\frac{1}{4N^1}\{\dot{X}^\mu \dot{X}_\mu+\rho^2 \partial_\sigma X_\mu \partial_\sigma X^\mu\}-\frac{1}{2N^1}\rho \dot{X}^\mu \partial_\sigma X^\mu+\frac{1}{2N^1}\rho \partial_\sigma X_\mu-N^1T^2 g g^{00} =\\&
+    \frac{1}{4N^1}\{\dot{X}^\mu\dot{X}_\mu+\rho^2  \partial_\sigma X_\mu \partial_\sigma X^\mu-2\rho\partial_\sigma X_\mu-4(N^1)^2T^2 g g^{00}\}
+\end{align*}
+Então temos que finalmente
+
+
+\begin{align*}
+    S^{CS}&= \frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N}\{\dot{X}^m\dot{X}_m+\rho^2 \partial_\sigma X_m \partial_\sigma X^m-2\rho \dot{X}^m \partial_\sigma X_m-4N^2T^2 g g^{00}\}
+    \\
+    &=\frac{1}{2}\int_\mathcal{M} d^2\xi \frac{1}{2N}\{\dot{X}^2+\rho^2\partial_\sigma X_m \partial_\sigma X^m-2 \dot{X}^m\rho \partial_\sigma X_m-4N^2T^2 \partial_\sigma X^2\}
+    \\
+    &=-\frac{T}{2}\int_\mathcal{M} d^2\xi \frac{1}{2NT}\{-\dot{X}^2-\rho^2 X'_m X'^m+2 \dot{X}^m\rho X'_m+4N^2T^2 X'^2\}
+\end{align*}
+
+Podemos definir um tensor auxiliar $G^{a b}$ que contrai com $g_{ab}$ é visível que $G^{ab}$ será dado por:
+\begin{equation}
+    G_{a b} = 
+\begin{pmatrix}
+-1 & -\rho &  \\
+-\rho & -\rho^2+4N^2T^2 & \\
+\end{pmatrix}
+\end{equation}
+Então a ação se torna de forma compacta o que chamamos de ação de Polyakov
+\begin{equation}
+    S_{Pol}[X,G]=-\frac{T}{2}\int_\mathcal{M} d^2\xi \sqrt{-G}G^{ab}g_{ab}=-\frac{T}{2}\int_\mathcal{M} d^2\xi \sqrt{-G}\Tr{G^{-1}g}
+\end{equation}
+\newpage
+\subsection{Simetrias}
+Temos um tensor auxiliar $G_{ab}$ que pode ser integrado realizando:
+
+\begin{align*}
+    \fdv{S}{G^{cd}}&=-\frac{T}{2}\{\frac{G^{ab}g_{ab}}{2\sqrt{-G}}G G_{cd} \delta G^{cd}+ \sqrt{-G}g_{cd}\delta G^{cd}\}\\
+                &=-\frac{T}{2}\sqrt{-g}\{-\frac{G^{ab}g_{ab}}{2}G_{cd}+g_{cd}\}\delta G^{cd}\\   
+\end{align*}
+Podemos definir o termo entre colchetes como um tensor de índices $c,d$. Esse tensor é o tensor de momento-energia
+
+\begin{align*}
+    T_{cd}&=-\frac{2}{T}\frac{1}{\sqrt{-G}}\fdv{S}{G^{cd}}
+    \\&=-\frac{G^{ab}g_{ab}}{2}G_{cd}+g_{cd}
+\end{align*}
+Impondo que seja nulo, que seria a mesma coisa que resolver as equações de movimento para o tensor $G$. Teremos uma equação que podemos deixar encontrar o campo auxiliar. De fato,
+
+\begin{align*}
+-\frac{G^{ab}g_{ab}}{2}G_{cd}&+g_{cd}=0
+\\& \iff G_{cd}=\frac{2}{G^{ab}g_{ab}}g_{cd}=\Omega g_{cd}
+\end{align*}
+
+Isso evidência que as métricas são transformadas por um fator conforme, trazendo a tona  que ação de Polyakov possui simetria de Weyl. Ao substituir na ação obtevemos novamente a ação de Nambu-Goto, justamente o esperado por consistência. Essa ação também é invariante sob transformações do Grupo de Poincaré e também é invariante por reparametrizações. Irei demonstrar todas agora:
+
+\begin{enumerate}
+    \item Simetria por Poincaré
+    
+    \item Simetria por Weyl
+    \item SImetria por reparametrizações
+\end{enumerate}
+
+
+

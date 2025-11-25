@@ -19,7 +19,6 @@
     %bookmarksnumbered=true
 } % Para links clicáveis no PDF
 \usepackage{cleveref}
-
 \usepackage{enumitem}
 % Formatação de páginas e layout
 \usepackage[a4paper, total={15cm, 23cm}, left=2.5cm, top=2.5cm]{geometry}
@@ -28,7 +27,7 @@
 % Bibliografia com BibLaTeX
 \usepackage[style=numeric, backend=biber]{biblatex}
 \addbibresource{references.bib}
-
+ 
 % ====================
 % COMANDOS PERSONALIZADOS
 % ====================
@@ -41,6 +40,7 @@
 \newtheorem{definition}{Definição}[section]
 \theoremstyle{remark}
 \newtheorem{remark}{Nota}[section]
+\newtheorem{proposition}{Proposição}
 
 % ====================
 % LAYOUT DO DOCUMENTO
@@ -57,12 +57,9 @@
 \usepackage[brazilian]{babel}
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
-%\usepackage{mathpazo}
+%\usepackage{mathpazo} %Esse eh bom
 %\usepackage{mathptmx}
-%\usepackage{libertine}
-%\usepackage{bookman}
 \usepackage{lmodern}
-%\usepackage{mathastext}
 % ----- Configurações de Fontes -----
 % Requer a compilação com XeLaTeX ou LuaLaTeX.
 % A fonte 'Latin Modern Roman' é uma alternativa moderna à Computer Modern.

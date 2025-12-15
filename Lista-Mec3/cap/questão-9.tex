@@ -1,4 +1,4 @@
-\begin{problema}
+\begin{problema}[Questão 9]
 	Construa a Hamiltoniana  associada a Lagrangiana do problema 1.2. H é a energia total? H é constante de movimento?
 \end{problema}
 \begin{proof}
@@ -9,9 +9,9 @@
  Para calcularmos a hamiltoniana do sistema precisamos primeiro analisar a Hessiana da lagrangiana
  
  \begin{align*}
- 	\pdv[2]{L}{\dot{r}}=\pdv{p}{r}=\partial_r \left (m\dot{r} \right)=m>0
+ 	\pdv[2]{L}{\dot{r}}=\pdv{p}{\dot{r}}=\partial_{\dot{r}} \left(m\dot{r} \right)=m>0
  \end{align*}
- Logo, a Hessiana é positiva definida então pode ser invertível $\dot{r}=\frac{p}{m}$, então temos que a Hamiltoniana é definida como a Transformada de Legendre ( ou em algumas literaturas como menos a Transformada de Legendre isso depende de como é definida a transformada)
+ Logo, a Hessiana é positiva definida então existe a inversa $\dot{r}=\frac{p}{m}$, então temos que a Hamiltoniana é definida como a Transformada de Legendre ( ou em algumas literaturas pode ser definido como menos a Transformada de Legendre isso depende de como é definida a transformada)
  \begin{align*}
  	H& := \, p\dot{r}(p)-L(r,\dot{r}(p),t)\\
  	&=\frac{p^2}{m}-\frac{m}{2}\frac{p^2}{m^2}-\frac{m\omega^2 }{2}r^2+mgr \sin(\omega t)\\
@@ -32,5 +32,5 @@
  \begin{align*}
  	\dv{H}{t}=\pdv{H}{t}=\omega mgr\cos(\omega t) \neq 0
  \end{align*}
- Será nula se as frequências forem $\omega=(n+\frac{1}{2})\pi$. Como a questão não especificou essas frequências teremos que em geral é distinta de zero. Portanto, existe dependência explicitamente do tempo, temos então que não é uma constante de movimento do sistema.
+ Portanto, existe dependência explicitamente do tempo, temos então que não é uma constante de movimento do sistema.
 \end{proof}

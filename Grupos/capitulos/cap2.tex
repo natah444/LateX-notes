@@ -1,0 +1,74 @@
+Uma representação de um grupo $G$ em um espaço vetorial $V$ é um homomorfismo entre grupos, dado por: $\Pi : G \to GL(V)$, onde $GL(V)$ é o grupo dos operadores lineares invertíveis em $V$.
+Temos que a partir dessa definição podemos dar ênfase em três propriedades
+\begin{enumerate}
+	\item $\Pi(g)\Pi(h)=\Pi(gh) \,\forall g,h \in G$
+	\item $\Pi(e)=I$
+	\item $\Pi(g^{-1})=\Pi(g)^{-1} \, \forall g \in G$
+\end{enumerate}
+
+\begin{definicao}
+	Seja $G$ um grupo e $V_1,V_2$ espaços vetoriais sobre um mesmo corpo onde atuam duas representações $\Pi_1,\Pi_2$ respectivamente. Um operador $U : V_1 \to V_2$ é dito um intertwiner ou um operador de entrelaçamento se
+	\begin{equation*}
+		U\Pi_1(g)=\Pi_2(g)U \, ,\forall g \in G
+	\end{equation*}	
+\end{definicao}
+Com isso, podemos definir a seguinte relação de equivalência entre representações
+
+\begin{definicao}[Representações Equivalentes]
+	Duas representações de um mesmo grupo $G$ em dois espaços vetoriais $V_1,V_2$ são ditas equivalentes se existir um intertwiner invertível entre elas, ou seja, 
+	\begin{equation*}
+		U\Pi_1U^{-1}=\Pi_2
+	\end{equation*}
+\end{definicao}
+
+Seja $G$ um grupo $V$ um espaço vetorial, $\Pi$ uma representação do grupo nesse espaço. Um subespaço $W \subset V$ é dito invariante pela representação $\Pi$ se $ \forall w \in W,\forall g \in G; \Pi(g)w \in W$. Ou simplesmente, $\Pi_(G)W \subset W$.
+
+Toda representação possui ao menos dois subespaços invariantes, sendo eles o próprio espaço vetorial e o espaço vetorial nulo.
+
+\subsection{Representações Irredutíveis}
+
+\begin{definicao}
+	Uma representação é dita ser irredutível se os únicos subespaços invariantes são os subespaços triviais.
+\end{definicao}  
+
+Uma representação de um elemento do grupo em um espaço vetorial de dimensão finita possui a seguinte representação em blocos, \textcolor{blue}{eh um processo mostrar mas sai}
+
+\begin{equation*}	
+	\Pi(g)=	\begin{pmatrix}
+			\pi_1(g) & \phi(g)  \\
+			0 & \pi_2(g)
+		\end{pmatrix}
+\end{equation*}
+
+Uma representação é dita ser totalmente redutível se pode ser decomposta em uma soma direta dos subespaços invariantes da representação. E mais, é dita ser completamente redutível se cada um dos blocos forem irredutíveis
+\begin{lema}
+	Seja $V$ um espaço vetorial complexo equipado com produto interno e seja $\Pi$ uma representação de um grupo $G$ por operadores unitários (representação unitária). Se $W \subset V$ for um subespaço invariante da representação, então seu complemento ortogonal $w^\perp$ também é subespaço invariante. 
+\end{lema}
+
+\begin{proof}
+	Seja $w \in W, w' \in W^\perp$ temos que $(\Pi(g)w',w)=(w',\Pi(g)*w)=(w',\Pi(g^{-1})w)=0$. Logo o complemento ortogonal é invariante.
+\end{proof}
+
+Proposição: Seja $V$ um espaço vetorial complexo de dimensão finita com produto interno e uma representação unitária. Então ou a representação é irredutível ou é completamente redutível
+\begin{proof}
+	Se a representação for redutível e unitaria, então existe ao menos dois subespaos invariantes $W,W^\perp$. Então, pelo teorema de decomposição ortogonal, temos que essa representação é totalmente redutível, como os blocos também são blocos de representações unitarias dos espaços invariantes, então também pode-se aplicar o que foi feito para a primeira de forma recursiva ate fatalmente a representação ser completamente redutível, isso é garantido devido ao fato do espaço possuir dimensão finita.
+\end{proof}
+
+\begin{corollary}
+	Seja $V$ um espaço vetorial de Hilbert complexo, e seja uma representação unitária. Se $W$ é subespaço invariante então $\bar{W}$ também é.
+\end{corollary}
+\begin{definicao}
+	Uma representação é dita irredutível por operadores se os únicos operadores que satisfazem:
+	
+	\begin{equation*}
+		\Pi(g)A=A\Pi(g)
+	\end{equation*}
+	São dados por $A=\lambda I$
+\end{definicao}
+Seja $\Pi$ uma representação unitária irredutível por operadores em um espaço de Hilbert $\cH$ então $\Pi$ é uma representação irredutível
+
+\begin{proof}
+	Seja $P$ um projetor em $w$, então $x \in \cH$ pode ser escrito como $x= Px+(I-P)x$, suponha que $W$ seja invariante, então temos que $\Pi(g)Px=P\Pi(g)x$ 
+	E também vale $P\Pi(g)x=P\Pi(g)Px$, então juntamente ao fato de ser irredutível por operadores temos que juntamente ao fato de que $P^2=P$ temos que $\lambda(\lambda-1)=0$. Assim, para $\lambda=1$ temos o espaço todo e para $\lambda=0$ temos o espaço nulo. Como esses são os únicos subespaços invariantes temos que essa representação é irredutível.
+\end{proof}
+

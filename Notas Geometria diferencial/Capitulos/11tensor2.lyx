@@ -1,0 +1,242 @@
+#LyX file created by tex2lyx 2.4
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /home/nata/repo/LateX-notes/Notas Geometria diferencial/Capitulos/
+\textclass article
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref false
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Subsection
+Campos vetoriais
+\end_layout
+
+\begin_layout Standard
+Definição: Seja M uma variedade suave e seja 
+\begin_inset Formula $TM \xrightarrow{\pi} M$
+\end_inset
+
+ um fibrado tangente. Um campo vetorial em M é um seção suave do fibrado tangente i.e um mapa suave 
+\begin_inset Formula $\sigma : M \rightarrow TM$
+\end_inset
+
+ sendo que 
+\begin_inset Formula $\pi \circ \sigma=id_M$
+\end_inset
+
+. o conjunto dos campos vetoriais definidos em 
+\begin_inset Formula $TM$
+\end_inset
+
+ é
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	\Gamma (TM):=\{\sigma : M \to TM \, | \, \sigma \text{ é suave e } \pi \circ \sigma= id_M\}
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definição : Seja 
+\begin_inset Formula $\phi: M \to N$
+\end_inset
+
+ suave. O push-forward de 
+\begin_inset Formula $\phi_*$
+\end_inset
+
+ é definido como 
+\begin_inset Formula \begin{eqnarray*}
+	\phi_* : TM \to TN\\
+		X \mapsto (\phi_*)_{\pi(X)}(X)
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+De forma similar definimos o pull-back por
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	\phi^* : T^*N \to T^*M\\
+	\w \mapsto \w((\phi^*)_{\pi(X)}(X))
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para eu definir um push-foward para os campos vetoriais, existe um problema, seja 
+\begin_inset Formula $\Phi_*:\Gamma (TM)\to\Gamma (TN)$
+\end_inset
+
+ , porém existe problemas dado a continuidade da função 
+\begin_inset Formula $\Phi_*(\sigma)$
+\end_inset
+
+ ... (irei mostrar quando entender melhor ainda isso) para contornar isso tudo basta que 
+\begin_inset Formula $\phi$
+\end_inset
+
+ seja um diffeomorfismo. E define que 
+\begin_inset Formula \begin{equation*}
+	\Phi_*(\sigma):= \phi_* \circ \sigma \phi^{-1}
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E podemos então 
+\begin_inset Formula $\Phi_*(\sigma)=\tau= \phi_* \circ \sigma \phi^{-1}$
+\end_inset
+
+. Aplicando então dos dois lados da equação 
+\begin_inset Formula $\phi$
+\end_inset
+
+. Temos que 
+\begin_inset Formula $\tau \circ \phi= \phi_* \circ \sigma$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora podemos definir operações para fazer esse conjunto um 
+\begin_inset Formula $\mathcal{C}^\infty(M)$
+\end_inset
+
+-módulo, a operação 
+\begin_inset Formula $\oplus$
+\end_inset
+
+ será definida usualmente porém
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{align*}
+	\odot: C^{\infty}(M) \times \Gamma(TM)& \to \Gamma(TM)& \\
+		(f, \sigma)& \mapsto f \odot \sigma
+\end{align*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Onde, 
+\begin_inset Formula \begin{equation*}
+	(f \odot \sigma)(p):= f(p)\sigma(p)
+	\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Aneis e módulos sobre um anél
+\end_layout
+
+\begin_layout Standard
+Definição: Um anél é uma tripla 
+\begin_inset Formula $(R,+, \vdot)$
+\end_inset
+
+ em que 
+\begin_inset Formula $(R, +)$
+\end_inset
+
+ é um grupo abeliano e a segunda operação é associativa é distributiva com a operação soma.
+\end_layout
+
+\end_body
+\end_document

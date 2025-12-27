@@ -1,0 +1,757 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+Agora tentando modelar a ação de uma corda.
+ Na partícula tenhamos uma curva dita world-line,
+ agora que possuímos um objeto a priori continuo de dimensão 1 teremos que o seu percurso no espaço tempo será uma variedade bidimensional.
+ Então,
+ construirmos agora ação de forma análoga,
+ porém agora proporcional a sua área.
+ 
+\begin_inset Formula 
+\[
+S=T\int dA
+\]
+
+\end_inset
+
+Sendo que T é uma constante e será depois entendida como a tensão na corda A variedade agora arbitraria pode ter diversas formas,
+ e isso quer dizer que em geral um tensor métrico arbitrário também,
+ assim buscamos uma maneira de induzir esse tensor métrico por meio da parametrização da corda.
+ Porém para generalizar diversos tópicos que serão citados,
+ introduzirei heuristicamente sobre os objetos ditos formas diferenciais.
+\end_layout
+
+\begin_layout Standard
+Uma 
+\begin_inset Formula $2-$
+\end_inset
+
+forma é definido como um tensor covariante 
+\begin_inset Formula $(0,2)$
+\end_inset
+
+ totalmente antissimétrico,
+ eles pertentem a um subespaço dos tensores covariantes que será denotado por 
+\begin_inset Formula $\Omega^{2}(\mathbb{K})$
+\end_inset
+
+ (onde o 
+\begin_inset Formula $\mathbb{K}$
+\end_inset
+
+ é um corpo,
+ aqui estarei lidando somente com o corpo dos números reais).
+ Eles podem ser construídos da seguinte forma.
+ Seja 
+\begin_inset Formula $f$
+\end_inset
+
+ e 
+\begin_inset Formula $g$
+\end_inset
+
+ funções escalares,
+ então seus diferenciais são:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray*}
+df=\pdv{f}{x}dx+\pdv{f}{y}dy\\
+dg=\pdv{g}{x}dx+\pdv{g}{y}dy
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora como esses objetos são elementos do espaço dual,
+ eles aplicam em vetores,
+ e mais,
+ como aplicam em um único vetor é obrigatoriamente simétrico e antissimétrico,
+ então eles são 1-formas,
+ e com base 
+\begin_inset Formula $\{dx^{i}\}$
+\end_inset
+
+.
+ Agora,
+ com o produto tensorial irei construir um tensor de rank 2 tal que seja antissimétrico,
+ isto é quero obter um tensor que para todo vetor tenhamos 
+\begin_inset Formula $\alpha(u,v)=-\alpha(v,u)$
+\end_inset
+
+ Então,
+ sabendo que 
+\begin_inset Formula $(df\otimes dg)(u,v)=df(u)dg(v)$
+\end_inset
+
+.
+ Como sabemos que o produto do corpo é comutativo é necessário definir um novo produto tal que garanta assimetria.
+ Então definimos um produto na base dual,
+ da seguinte forma:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+dx\wedge dy:=dx\otimes dy-dx\otimes dy
+\end{equation}
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ dx 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+wedge
+\end_layout
+
+\end_inset
+
+ dy := 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ Vejamos se satisfaz
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray*}
+(dx\wedge dy)(u,v)=(dx\otimes dy)(u,v)-(dx\otimes dy)(u,v)=dx(u)dy(v)-dx(u)dy(v)\\
+=-(dx(v)dy(u)-dx(v)dy(u))=-(dx\wedge dy)(v,u)
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+É evidente também que ele é anticomutativo,
+ distributivo e propriedades que gostaríamos.
+\end_layout
+
+\begin_layout Standard
+Podemos definir com isso uma uma forma diferencial de interesse no espaço que estamos querendo estudar,
+ essa 2-forma é dito forma volume no espaço que estamos que para o caso do texto queremos estudar uma variedade bidimensional,
+ precisamos então conhecer bem,
+ como podemos definir de forma intrínseca.
+ Seja 
+\begin_inset Formula $\Bar{x},\Bar{y}$
+\end_inset
+
+ coordenadas e elas são função de 
+\begin_inset Formula $x,y$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray*}
+dA=d\Bar{x}\wedge d\Bar{y}=(\pdv{\Bar{x}}{x}dx+\pdv{\Bar{x}}{y}dy)\wedge(\pdv{\Bar{y}}{x}dx+\pdv{\Bar{y}}{y}dy)\\
+=\pdv{\Bar{x}}{x}\pdv{\Bar{y}}{y}dx\wedge dy+\pdv{\Bar{x}}{y}\pdv{\Bar{y}}{x}dy\wedge dx\\
+=(\pdv{\Bar{x}}{x}\pdv{\Bar{y}}{y}-\pdv{\Bar{x}}{y}\pdv{\Bar{y}}{x})dx\wedge dy=(\det J)dx\wedge dy
+\end{eqnarray*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+O Jacobiano é suficiente para definir essa noção em sistema de coordenadas em que sejam espaços que sejam de mesma dimensão,
+ porém como aqui estou lidando com um espaço quadrimensional e estou realizando uma imersão de uma variedade bidimensional,
+ a representação matricial do jacobiano não será uma matriz quadrada.
+ Entretanto,
+ como essa 2-forma depende somente do determinante,
+ podemos construir a partir dele uma nova matriz que será sempre quadrada por 
+\begin_inset Formula $g:=J^{t}J$
+\end_inset
+
+ agora teremos que 
+\begin_inset Formula $\sqrt{|\det g|}=|\det J|$
+\end_inset
+
+ e para o caso em que o determinante de J não faz sentido,
+ como a matriz 
+\begin_inset Formula $g$
+\end_inset
+
+ que é justamente a representação matricial do tensor métrico ela sempre será uma matriz quadrada e invertível.
+ Então,
+ conseguimos obter uma maneira de obter a área de uma variedade bidimensional arbitraria.
+ Para estender para o volume basta 
+\begin_inset Formula $dV=\sqrt{|g|}dx^{1}\wedge dx^{2}\wedge\dots\wedge dx^{n}$
+\end_inset
+
+ essa forma é chamada de 
+\begin_inset Formula $n$
+\end_inset
+
+-volume,
+ onde 
+\begin_inset Formula $g\equiv\det g$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora voltemos para ação de uma corda,
+ então teremos que para o caso relativístico o método para encontrar a forma área nos retorna 
+\begin_inset Formula $\sqrt{|\det g|}$
+\end_inset
+
+.
+ E com as componentes do mapeamento 
+\begin_inset Formula $X^{\mu}(\sigma^{0},\sigma)$
+\end_inset
+
+,
+ assim podemos definir os vetores tangentes as coordenadas.
+ Assim o tensor métrico representado por sua matriz é 
+\begin_inset Formula 
+\begin{equation}
+[g]=\begin{pmatrix}\dot{X}\cdot\dot{X} & \dot{X}\cdot X'\\
+\dot{X}\cdot X' & X'\cdot X'
+\end{pmatrix}
+\end{equation}
+
+\end_inset
+
+Então a ação de Nambu-Goto será
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+S[X]=T\int_{\mathcal{M}}d^{2}\xi\sqrt{-g}=T\int_{\mathcal{M}}d^{2}\xi\sqrt{-(\dot{X}\cdot X')^{2}+\dot{X}^{2}X'^{2}}
+\end{equation}
+
+\end_inset
+
+Onde 
+\begin_inset Formula $\xi=(\sigma,\tau)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsubsection
+Simetrias e Equações de movimento
+\end_layout
+
+\begin_layout Standard
+Agora analisamos as simetrias da ação,
+ vemos que ela é simétrica pelo grupo de Poincaré 
+\begin_inset Formula $O(3,1)$
+\end_inset
+
+ Seja 
+\begin_inset Formula $\Tilde{X}=\Lambda X+A$
+\end_inset
+
+ a atuação do grupo nos vetores,o tensor métrico transformado é dado por:
+ 
+\begin_inset Formula $\Tilde{g}_{\mu\nu}=\Lambda_{\mu}^{\alpha}\Lambda_{\nu}^{\beta}g_{\alpha\beta}$
+\end_inset
+
+.
+ Em linguagem matricial isto se torna 
+\begin_inset Formula $\Tilde{G}=\Lambda^{t}G\Lambda$
+\end_inset
+
+.
+ Substituindo na ação temos 
+\begin_inset Formula 
+\begin{align*}
+S[\Tilde{X}]=T\int_{\mathcal{M}}d^{2}\xi\sqrt{-\det\Lambda^{t}G\Lambda}=T\int_{\mathcal{M}}d^{2}\xi\sqrt{-g}=S[X]
+\end{align*}
+
+\end_inset
+
+Logo,
+ a ação é invariante pelo grupo de Poincaré,
+ em particular,
+ se estivermos lidando com uma corda de dimensão D,
+ teríamos que ela seria invariante por transformação de Poincaré D dimensional,
+ agora vejamos a invariância de reparametrização,
+ seja a transformação 
+\begin_inset Formula $\xi\to\Tilde{\xi}$
+\end_inset
+
+ então a 
+\begin_inset Formula $2$
+\end_inset
+
+-forma se transforma como 
+\begin_inset Formula $d^{2}\title{\xi}=|\det J^{-1}|d^{2}\xi$
+\end_inset
+
+.
+ E o tensor métrico por 
+\begin_inset Formula $\Tilde{g}=J^{t}gJ$
+\end_inset
+
+.
+ Então a ação se torna.
+ 
+\begin_inset Formula 
+\begin{align*}
+S[X(\Tilde{\xi})]=T\int_{\mathcal{M}}d^{2}\Tilde{\xi}\sqrt{-\det J^{t}gJ}=T\int_{\mathcal{M}}d^{2}\xi|\det J^{-1}||\det J|\sqrt{-g}=S[X(\xi)]
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Portanto,
+ é invariante por reparametrização.
+ Agora podemos encontrar as equações de movimento por meio da condição 
+\begin_inset Formula $\delta S=0$
+\end_inset
+
+.
+ Sendo que a ação é dada por:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray*}
+S[X]=\int_{\mathcal{M}}d^{2}\xi\,\mathcal{L}(X',\dot{X})
+\end{eqnarray*}
+
+\end_inset
+
+Onde foi definido a lagrangiana 
+\begin_inset Formula $\mathcal{L}(X',\dot{X})=T\sqrt{-g}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{align*}
+\delta S[X]=\int_{\mathcal{M}}d^{2}\xi\delta\mathcal{L}=T\int_{\mathcal{M}}d^{2}\xi\delta\sqrt{-g}=
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Analisando somente o integrando temos então que 
+\begin_inset Formula 
+\begin{align}
+\delta\sqrt{-g}=-\frac{1}{2\sqrt{-g}}\delta g
+\end{align}
+
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Agora basta conhecer agora a variação de 
+\begin_inset Formula $g$
+\end_inset
+
+,
+ para isso é necessário conhecer as variações do tensor métrico como um todo.
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{proposition}
+\end_layout
+
+\end_inset
+
+ Seja 
+\begin_inset Formula $(M,g)$
+\end_inset
+
+ uma variedade Pseudo-Riemanniana.
+ com a variação 
+\begin_inset Formula $g_{\mu\nu}\to g_{\mu\nu}+\delta g_{\mu\nu},g^{\mu\nu}$
+\end_inset
+
+ muda conforme a seguir [Nakahara]:
+ 
+\end_layout
+
+\begin_layout Standard
+[label=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+roman*
+\end_layout
+
+\end_inset
+
+)] 
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\delta g^{\mu\nu}=-g^{\mu\kappa}g^{\lambda\nu}\delta g_{\kappa\lambda}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\delta g=gg^{\mu\nu}\delta g_{\mu\nu}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{proposition}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{proof}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+[label=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+roman*
+\end_layout
+
+\end_inset
+
+)] 
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $g_{\kappa\lambda}g^{\lambda\nu}=\delta_{\kappa}^{\nu}\iff\delta(g_{\kappa\lambda}g^{\lambda\nu})=0\iff\delta g_{\kappa\lambda}g^{\lambda\nu}+g_{\kappa\lambda}\delta g^{\lambda\nu}$
+\end_inset
+
+ E agora multiplicando tudo por 
+\begin_inset Formula $g^{\mu\kappa}$
+\end_inset
+
+ Temos que 
+\begin_inset Formula $g^{\mu\kappa}\delta g_{\kappa\lambda}g^{\lambda\nu}+g^{\mu\kappa}g_{\kappa\lambda}\delta g^{\lambda\nu}=g^{\mu\kappa}\delta g_{\kappa\lambda}g^{\lambda\nu}+\delta g^{\mu\nu}\iff\delta g^{\mu\nu}=-g^{\mu\kappa}\delta g_{\kappa\lambda}g^{\lambda\nu}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Enumerate
+Temos que para o tensor métrico temos que 
+\begin_inset Formula $\ln(\det g_{\mu\nu})=\Tr{\ln{g_{\mu\nu}}}$
+\end_inset
+
+ Isso é verdade pois o tensor métrico é diagonalizável então sua igualdade é facilmente verificada.
+ Variando então a equação temos então que 
+\begin_inset Formula $\delta gg^{-1}=g^{\mu\nu}\delta g_{\mu\nu}$
+\end_inset
+
+.
+ Sendo que o lado direito somente é valido para tensores diagonais.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{proof}
+\end_layout
+
+\end_inset
+
+ Agora que foi demonstrado os resultados podemos voltar a atenção ao estudo do integrando da ação de Nambu-Goto.
+ Temos então que a variação será dada por:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{align*}
+\delta\sqrt{-g} & =-\frac{1}{2\sqrt{-g}}gg^{ab}\delta g_{ab}\\
+ & =-\frac{1}{2\sqrt{-g}}gg^{ab}\delta(\partial X\cdot\partial X)\\
+ & =-\frac{1}{\sqrt{-g}}gg^{ab}\partial_{a}X^{\mu}\partial_{b}(\delta X_{\mu})
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora voltando para a integral da ação de Nambu-Goto temos que
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{multline*}
+\delta S[X]=T\int_{\mathcal{M}}d^{2}\xi\sqrt{-g}g^{ab}\partial_{a}X_{\mu}\partial_{b}(\delta X^{\mu})=\int_{\mathcal{M}}d\tau d\sigma\{\sqrt{-g}g^{a\tau}\partial_{a}X_{\mu}\partial_{\tau}(\delta X^{\mu})+\sqrt{-g}g^{a\sigma}\partial_{a}X_{\mu}\partial_{\sigma}(\delta X^{\mu})\}
+\end{multline*}
+
+\end_inset
+
+Integrando por partes obtemos o seguinte
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{align*}
+\delta S[X]=\int d\tau T\sqrt{-g}g^{a\tau}\partial_{a}X_{\mu}\delta X^{\mu}|_{\partial\sigma}-T\int_{\mathcal{M}}d^{2}\xi\partial_{\tau}(\sqrt{-g}g^{a\tau}\partial_{a}X_{\mu})(\delta X^{\mu})+\\
+\int d\sigma T\sqrt{-g}g^{a\sigma}\partial_{a}X_{\mu}\delta X^{\mu}|_{\partial\tau}-T\int_{\mathcal{M}}d^{2}\xi\partial_{\tau}(\sqrt{-g}g^{a\sigma}\partial_{a}X_{\mu})(\delta X^{\mu})
+\end{align*}
+
+\end_inset
+
+Agora juntando as equações temos que 
+\begin_inset Formula 
+\begin{align*}
+\delta S[X]=-T\int_{\mathcal{M}}d^{2}\xi\partial_{b}(\sqrt{-g}g^{ab}\partial_{a}X_{\mu})(\delta X^{\mu})+\int d\sigma T\sqrt{-g}g^{a\sigma}\partial_{a}X_{\mu}\delta X^{\mu}|_{\partial\tau}+\int d\tau T\sqrt{-g}g^{a\tau}\partial_{a}X_{\mu}\delta X^{\mu}|_{\partial\sigma}=0
+\end{align*}
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+Impondo que 
+\begin_inset Formula $\delta X^{\mu}|_{\partial\tau}=0$
+\end_inset
+
+ Vemos que segunda integral se torna nula,
+ entretanto para a terceira integral podemos ter dois casos em que não aniquilem a dinâmica.
+ E usando a notação 
+\begin_inset Formula $P_{\mu}^{b}=T\sqrt{-g}g^{ab}\partial_{a}X_{\mu}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Enumerate
+Caso 1:
+ Condições de Dirichlet:
+ 
+\begin_inset Formula $X^{\mu}(0,\tau)=x_{0}^{\mu};X^{\mu}(\pi,\tau)x_{1}^{\mu};\mu\neq0$
+\end_inset
+
+ 
+\begin_inset Formula $\implies\delta X^{\mu}=0$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Enumerate
+Caso 2 :
+ Condições de Neumann:
+ 
+\begin_inset Formula $P_{\mu}^{\sigma}(0,\tau)=P_{\mu}^{\sigma}(l,\tau)=0$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Agora uma parametrização de cordas abertas será dada por 
+\begin_inset Formula $\sigma\in\qty[0,\pi]$
+\end_inset
+
+ e por cordas fechadas será dada por 
+\begin_inset Formula $\sigma\in\qty[0,2\pi]$
+\end_inset
+
+ E para cordas fechadas as condições de contorno são dadas por uma imposição periódica 
+\begin_inset Formula $\delta X^{\mu}(\sigma,\tau)=\delta X^{\mu}(\sigma+2\pi,\tau)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Temos que juntamente com as condições de contorno a determinar do problema teremos que a equação de movimento será dada por :
+ 
+\begin_inset Formula 
+\begin{equation}
+\partial_{b}(\sqrt{-g}g^{ab}\partial_{a}X_{\mu})=0
+\end{equation}
+
+\end_inset
+
+Ou utilizando a notação compacta 
+\begin_inset Formula 
+\begin{equation}
+\partial_{\tau}P_{m}^{\tau}+\partial_{\sigma}P_{m}^{\sigma}=0
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,703 @@
+#LyX file created by tex2lyx 2.4
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /home/nata/repo/LateX-notes/Notas Geometria diferencial/Capitulos/
+\textclass article
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref false
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Subsection
+Fibrados
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Definição.
+\series default
+ Sejam 
+\begin_inset Formula $F$
+\end_inset
+
+, 
+\begin_inset Formula $M$
+\end_inset
+
+, e 
+\begin_inset Formula $E$
+\end_inset
+
+ variedades 
+\begin_inset Formula $C^r$
+\end_inset
+
+ e seja 
+\begin_inset Formula $\pi: E \to M$
+\end_inset
+
+ uma aplicação 
+\begin_inset Formula $C^r$
+\end_inset
+
+. A quádrupla 
+\begin_inset Formula $(E, \pi, M, F)$
+\end_inset
+
+ é chamada de fibrado 
+\begin_inset Formula $C^r$
+\end_inset
+
+ (localmente trivial) se 
+\begin_inset Formula $\forall p \in M : \exists U \subset M: p \in U : $
+\end_inset
+
+ tal que 
+\begin_inset Formula $\phi: \pi^{-1}(U) \to U \times F$
+\end_inset
+
+ tal que
+\end_layout
+
+\begin_layout Standard
+Em geometria diferencial, a atenção é geralmente focada em fibrados 
+\begin_inset Formula $C^\infty$
+\end_inset
+
+ (fibrados suaves), mas o caso contínuo também é de interesse. Nós nos restringiremos ao caso suave. 
+\begin_inset VSpace 1cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Definição 6.2.
+\series default
+ Se 
+\begin_inset Formula $(E, \pi, M, F)$
+\end_inset
+
+ é um fibrado suave, então 
+\begin_inset Formula $E$
+\end_inset
+
+ é chamado o espaço total, 
+\begin_inset Formula $\pi$
+\end_inset
+
+ é chamado a projeção do fibrado, 
+\begin_inset Formula $M$
+\end_inset
+
+ é chamado o espaço base e 
+\begin_inset Formula $F$
+\end_inset
+
+ é chamado a fibra típica. Para cada 
+\begin_inset Formula $p \in M$
+\end_inset
+
+, o conjunto 
+\begin_inset Formula $F_p := \pi^{-1}(p)$
+\end_inset
+
+ é chamado a fibra sobre p.
+\end_layout
+
+\begin_layout Standard
+Como a notação de quádrupla é complicada, é comum denotar um fibrado por um único símbolo. Por exemplo, poderíamos escrever 
+\begin_inset Formula $\xi$
+\end_inset
+
+ (E, 
+\begin_inset Formula $\pi, M, F$
+\end_inset
+
+). Na literatura, é comum ver 
+\begin_inset Formula $E$
+\end_inset
+
+ referir-se tanto ao espaço total quanto ao próprio fibrado (um abuso de notação). O mapa 
+\begin_inset Formula $\pi$
+\end_inset
+
+ também é uma maneira comum de referenciar o fibrado.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset VSpace 1cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Definição 6.5 (Morfismo de fibrado (tipo I)).
+\series default
+ Sejam 
+\begin_inset Formula $\xi_1 = (E_1, \pi_1, M, F_1)$
+\end_inset
+
+ e 
+\begin_inset Formula $\xi_2 = (E_2, \pi_2, M, F_2)$
+\end_inset
+
+ fibrados lisos com o mesmo espaço base 
+\begin_inset Formula $M$
+\end_inset
+
+. Um **morfismo de fibrado (tipo I) sobre** 
+\begin_inset Formula $M$
+\end_inset
+
+ de 
+\begin_inset Formula $\xi_1$
+\end_inset
+
+ para 
+\begin_inset Formula $\xi_2$
+\end_inset
+
+ é uma aplicação lisa 
+\begin_inset Formula $h: E_1 \to E_2$
+\end_inset
+
+ tal que o seguinte diagrama comuta:
+\end_layout
+
+\begin_layout Standard
+Este tipo de morfismo também é chamado de M-morfismo. Se 
+\begin_inset Formula $h$
+\end_inset
+
+ também for um difeomorfismo, então 
+\begin_inset Formula $h$
+\end_inset
+
+ é chamado de isomorfismo de fibrado sobre M e, neste caso, os fibrados são ditos isomórficos sobre M ou equivalentes. Um isomorfismo de fibrado para si mesmo é chamado de automorfismo de fibrado.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset VSpace 1cm
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\series bold
+Definição 6.11.
+\series default
+ Seja 
+\begin_inset Formula $\xi = (E, \pi, M, F)$
+\end_inset
+
+ um fibrado e 
+\begin_inset Formula $G$
+\end_inset
+
+ um grupo de Lie. Suponha que temos uma ação esquerda efetiva 
+\begin_inset Formula $\lambda: G \times F \to F$
+\end_inset
+
+. Seja 
+\begin_inset Formula $\{ ( \phi_\alpha, U_\alpha )\}$
+\end_inset
+
+ um atlas de fibrado para 
+\begin_inset Formula $\xi$
+\end_inset
+
+. Suponha que para cada interseção não vazia 
+\begin_inset Formula $U_\alpha \cap U_\beta$
+\end_inset
+
+ exista uma aplicação lisa 
+\begin_inset Formula $g_{\alpha\beta}: U_\alpha \cap U_\beta \to G$
+\end_inset
+
+ tal que 
+\begin_inset Formula $\lambda(g_{\alpha\beta}(p), y) = \Phi_{\alpha \beta} |_p (y)$
+\end_inset
+
+ para todos 
+\begin_inset Formula $p \in U_\alpha \cap U_\beta$
+\end_inset
+
+ e 
+\begin_inset Formula $y \in F$
+\end_inset
+
+. Então o atlas 
+\begin_inset Formula $\{( \phi_\alpha, U_\alpha )\}$
+\end_inset
+
+ é chamado de atlas de fibrado 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+. Se a ação 
+\begin_inset Formula $\lambda$
+\end_inset
+
+ é compreendida ou padrão de alguma forma, também se fala de um atlas de fibrado 
+\begin_inset Formula $G$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\series bold
+Definição 6.13.
+\series default
+ Seja 
+\begin_inset Formula $\xi_1 = (E_1, \pi_1, M_1, F)$
+\end_inset
+
+ um 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrado com sua estrutura de 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrado determinada pela classe de equivalência estrita do atlas 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+ 
+\begin_inset Formula $\{(\varphi_\alpha, U_\alpha)\}_{\alpha \in A}$
+\end_inset
+
+. Seja 
+\begin_inset Formula $\xi_2 = (E_2, \pi_2, M_2, F)$
+\end_inset
+
+ um 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrado com sua estrutura de 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrado determinada pela classe de equivalência estrita do atlas 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+ 
+\begin_inset Formula $\{(\psi_\beta, V_\beta)\}_{\beta \in B}$
+\end_inset
+
+. Então um 
+\emph on
+morfismo tipo II de fibrado
+\emph default
+ 
+\begin_inset Formula $h : \xi_1 \rightarrow \xi_2$
+\end_inset
+
+ é chamado de um 
+\emph on
+morfismo de 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrados
+\emph default
+ ao longo de 
+\begin_inset Formula $h$
+\end_inset
+
+ se:
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Argument item:1
+status collapsed
+
+
+\begin_layout Standard
+(i)
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\hat{h}$
+\end_inset
+
+ transporta cada fibra de 
+\begin_inset Formula $E_1$
+\end_inset
+
+ difeomorficamente em uma fibra correspondente de 
+\begin_inset Formula $E_2$
+\end_inset
+
+;
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Argument item:1
+status collapsed
+
+
+\begin_layout Standard
+(ii)
+\end_layout
+
+\end_inset
+
+Sempre que 
+\begin_inset Formula $U_\alpha \cap h^{-1}(V_\beta)$
+\end_inset
+
+ não for vazio, existe uma aplicação suave 
+\begin_inset Formula $h_{\alpha\beta} : U_\alpha \cap h^{-1}(V_\beta) \rightarrow G$
+\end_inset
+
+ tal que, para cada 
+\begin_inset Formula $p \in U_\alpha \cap h^{-1}(V_\beta)$
+\end_inset
+
+, temos:
+\end_layout
+
+\begin_deeper
+\begin_layout Standard
+
+\begin_inset Formula \[
+		\tilde{t}_\beta \circ \hat{h} \circ t_\alpha^{-1}(p, y) = (h_{\alpha\beta}(p), \lambda(h_{\alpha\beta}(p), y))
+		\]
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+para todo 
+\begin_inset Formula $y \in F$
+\end_inset
+
+, onde, como de costume, 
+\begin_inset Formula $\varphi_\alpha = (\pi_1, t_\alpha)$
+\end_inset
+
+ e 
+\begin_inset Formula $\psi_\beta = (\pi_2, \tilde{t}_\beta)$
+\end_inset
+
+. 
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+Se 
+\begin_inset Formula $M_1 = M_2$
+\end_inset
+
+ e 
+\begin_inset Formula $h = \mathrm{id}_M$
+\end_inset
+
+, então chamamos 
+\begin_inset Formula $\hat{h}$
+\end_inset
+
+ uma 
+\emph on
+equivalência de 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrados
+\emph default
+ sobre 
+\begin_inset Formula $M$
+\end_inset
+
+. (Neste caso, 
+\begin_inset Formula $\hat{h}$
+\end_inset
+
+ é um difeomorfismo.) A condição (ii) simplesmente afirma que 
+\begin_inset Formula $\hat{h}$
+\end_inset
+
+ deve ser dada pela ação em cada fibra quando vista em cartas 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+. Para que essa definição seja válida, deve-se mostrar que é bem-definida. Ou seja, deve-se mostrar que a condição (ii) é independente da escolha dos representantes 
+\begin_inset Formula $\{(\varphi_\alpha, U_\alpha)\}_{\alpha \in A}$
+\end_inset
+
+ e 
+\begin_inset Formula $\{(\psi_\beta, V_\beta)\}_{\beta \in B}$
+\end_inset
+
+ das classes de equivalência estrita de atlas que definem as estruturas de 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrado.
+\end_layout
+
+\begin_layout Standard
+O fibrado produto 
+\begin_inset Formula $\mathrm{pr}_1 : M \times F \rightarrow M$
+\end_inset
+
+ tem uma estrutura trivial de 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrado para qualquer 
+\begin_inset Formula $G$
+\end_inset
+
+ atuando em 
+\begin_inset Formula $F$
+\end_inset
+
+. De fato, basta tomar a estrutura dada pelo único atlas 
+\begin_inset Formula $\{(\mathrm{id}_{M \times F}, M)\}$
+\end_inset
+
+, onde temos o cociclo de transição resultante 
+\begin_inset Formula $\{g_{11}\}$
+\end_inset
+
+, e onde 
+\begin_inset Formula $g_{11}(x) := e$
+\end_inset
+
+ para todo 
+\begin_inset Formula $x$
+\end_inset
+
+. De fato, se 
+\begin_inset Formula $\{U_\alpha\}$
+\end_inset
+
+ é qualquer cobertura aberta de 
+\begin_inset Formula $M$
+\end_inset
+
+, então 
+\begin_inset Formula $\{(\mathrm{id}_{U_\alpha \times F}, U_\alpha)\}_{\alpha \in A}$
+\end_inset
+
+ é um atlas 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+ estritamente equivalente a 
+\begin_inset Formula $\{(\mathrm{id}_{M \times F}, M)\}$
+\end_inset
+
+ e portanto define a mesma estrutura trivial de 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrado. Por fibrado trivial de 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+ sobre 
+\begin_inset Formula $M$
+\end_inset
+
+ entendemos ou este produto 
+\begin_inset Formula $(G, \lambda)$
+\end_inset
+
+-fibrado ou qualquer outro que seja equivalente a ele. 
+\end_layout
+
+\begin_layout Subsection
+Um grupo de lie agindo sobre uma variedade
+\end_layout
+
+\begin_layout Standard
+Um mapa suave 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+"
+\end_layout
+
+\end_inset
+
+
+\begin_inset Formula $\triangleright: G \times M \to M$
+\end_inset
+
+ é dito uma ação pela esquerda se
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\forall p \in M: e \triangleright p= p$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\forall g_1,g_2 \in G : \forall p \in M : (g_2 \bullet g_1) \triangleright p= g_1 |> (g_2 \triangleright  p).$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Representações de grupos de Lie são um caso especial de ações pela esquerda de um grupo, e assim pode-se pensar que ações de um grupo 
+\begin_inset Formula $G$
+\end_inset
+
+ são uma generalização de representações de 
+\begin_inset Formula $G$
+\end_inset
+
+ em uma variedade. a definição de uma ação pela direita é analoga.
+\end_layout
+
+\begin_layout Standard
+Nota: Relembrando que se possuirmos uma base 
+\begin_inset Formula $e_1, \dots, e_{dim M}$
+\end_inset
+
+ de 
+\begin_inset Formula $T_pM$
+\end_inset
+
+ e 
+\begin_inset Formula $X^1, \dots, X^{dim M}$
+\end_inset
+
+ são componentes de 
+\begin_inset Formula $X \in T_pM$
+\end_inset
+
+ nessa base, a mudança de base é dada por
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	\tilde{e}_a= A^b_{\phantom{b}a} e_b
+\end{equation*}
+\end_inset
+
+Enquanto as componentes se transformam como
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	\tilde{X}^a=(A^{-1})^a_{\phantom{a}b} X^b
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,217 @@
+#LyX file created by tex2lyx 2.4
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /home/nata/repo/LateX-notes/Corda_Bosônica_no_regime_de_livre_tensão_IC_nata/Capitulos/
+\textclass article
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+Seja uma teoria descrita pela ação. 
+\begin_inset Formula \begin{equation}
+    S[q^i]=\int \mathrm{d}t\;L(q^i,\frac{dq^i}{dt},t)
+\end{equation}
+\end_inset
+
+E também iremos considerar que nosso sistema é regular, isto é, podemos inverter, a relação 
+\begin_inset Formula $p^i(\dv{q^j}{t})$
+\end_inset
+
+. Assim pode-se obter uma Hamiltoniana, podemos agora realizar uma reparametrização fazendo que 
+\begin_inset Formula $t=f(\tau)$
+\end_inset
+
+ e para garantir que a orientação não mude, impomos que 
+\begin_inset Formula $\dot{f} > 0$
+\end_inset
+
+, onde 
+\begin_inset Formula $\dot{f}$
+\end_inset
+
+ indica derivada em relação ao parâmetro 
+\begin_inset Formula $\tau$
+\end_inset
+
+. Assim podemos realizar a mudança de variável. 
+\begin_inset Formula \begin{equation}
+    \mathrm{d}t = \frac{dt}{d\tau}\mathrm{d}\tau\equiv\dot{t}\mathrm{d}\tau,\qquad \frac{dq^i}{dt}=\frac{dq^i}{d\tau}\frac{d\tau}{dt}=\frac{\dot{q}^i}{\dot t}
+\end{equation}
+\end_inset
+
+A ação então se torna 
+\begin_inset Formula \begin{equation}
+    S[q^i] = \int \mathrm{d}\tau\, \dot{t}L(q,\frac{\dot{q}}{\dot t},t)
+\end{equation}
+\end_inset
+
+Podemos considerar o sistema com lagrangiana 
+\begin_inset Formula $\tilde{L}(q,\dot{q},t,\dot{t})=\dot{t}L(q,\frac{\dot{q}}{\dot{t}},t)$
+\end_inset
+
+ que depende de variáveis 
+\begin_inset Formula $(q,\dot{q},t,\dot{t})$
+\end_inset
+
+.Isto é, estendemos o espaço de configurações para considerar 
+\begin_inset Formula $t$
+\end_inset
+
+ como uma nova variável. 
+\begin_inset Formula \begin{equation}
+    S = \int \mathrm{d}\tau\,\tilde{L}(q^i,\dot{q}^i,t,\dot{t})
+\end{equation}
+\end_inset
+
+Para calcular a Hamiltoniana, devemos calcular novos momentos conjugados 
+\begin_inset Formula \begin{eqnarray}
+    \Tilde{\pi}_i &\equiv & \frac{\partial \tilde{L}}{\partial \dot{q}^i}=\dot{t}\frac{1}{\dot{t}}\pdv{L}{(\frac{\dot{q}^i}{\dot{t}})}=\pi_i\\
+    \pi_0 &\equiv & \frac{\partial \tilde{L}}{\partial \dot{t}}=L-\dot{t}\frac{\dot{q}}{\dot{t}^2}\pi_i=-( \pi_i \dv{q^i}{t}-L)=-H
+\end{eqnarray}
+\end_inset
+
+Então obtivemos o vínculo primário
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+    \phi(q,p)=\pi_0+H \approx 0
+\end{equation*}
+\end_inset
+
+. A Hamiltoniana canônica é 
+\begin_inset Formula \begin{equation}
+    H_{\mathrm{can}}=\pi_i \dot{q}^i + \pi_0 \dot{t} - \bar{L}=\dot{t}\pi_i\dv{q^i}{t}-H\dot{t}-\dot{t}L=0
+\end{equation}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A Hamiltoniana canônica não fornece as equações de movimento corretas, neste caso, ela é nula. A Hamiltoniana total é definida como a Hamiltoniana canônica mais os vínculos primarias onde 
+\begin_inset Formula $\lambda^a$
+\end_inset
+
+ representam parâmetros de Lagrange.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation}
+    H=H_c+\lambda^a\phi_a=\lambda \phi=\lambda(\pi_0+H_c)
+\end{equation}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Então calculando o o parenteses de Poisson no espaço de configuração estendido.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+    \qty{F,G}_E:=\qty{F,G}+\pdv{F}{t}\pdv{G}{\pi_0}-\pdv{F}{\pi_0}\pdv{G}{t}
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Temos que as equações de movimento são: 
+\begin_inset Formula \begin{eqnarray}
+    \quad\dot{q}^i=\qty{q^i,H}=\lambda(\qty{q^i,\pi_0}_E+\qty{q,H}_E)=\lambda(\pdv{q^i}{t}\pdv{\pi_0}{\pi_0}+ \dv{q^i}{t})=\lambda \dv{q^i}{t} \\
+    \dot{t}=\qty{t,H}=\lambda(\qty{t,\pi_0}_E+\qty{t,H_c}_E)=\lambda( 1)=\lambda  \quad \quad \quad  \quad \qquad \quad \quad \quad 
+    \end{eqnarray}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E portanto, teremos que as soluções são as mesmas.
+\end_layout
+
+\end_body
+\end_document

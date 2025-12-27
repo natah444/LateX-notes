@@ -1,0 +1,218 @@
+#LyX file created by tex2lyx 2.4
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /home/nata/repo/LateX-notes/Notas Geometria diferencial/Capitulos/
+\textclass article
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref false
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Subsection
+Grupos de Lie
+\end_layout
+
+\begin_layout Standard
+Definição: Um grupo de lie é um grupo 
+\begin_inset Formula $(G, \bullet)$
+\end_inset
+
+ onde 
+\begin_inset Formula $G$
+\end_inset
+
+ é uma variedade suave e os mapas
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{align*}
+	\mu :& G \times G \to G\\
+	&(g_1, g_2) \mapsto g_1 \bullet g_2
+\end{align*}
+\end_inset
+
+E 
+\begin_inset Formula \begin{align*}
+	i :& G \to G\\
+	&g \mapsto g^{-1}
+\end{align*}
+\end_inset
+
+São ambos contínuos e diferenciáveis (suaves).
+\end_layout
+
+\begin_layout Standard
+A seguinte definição é feita: A dimensão do grupo de Lie é a dimensão de 
+\begin_inset Formula $G$
+\end_inset
+
+ como uma variedade.
+\end_layout
+
+\begin_layout Standard
+Definição: Seja (
+\begin_inset Formula $G, \bullet$
+\end_inset
+
+) e 
+\begin_inset Formula $(H, \cdot)$
+\end_inset
+
+ grupos de lie. Um mapa 
+\begin_inset Formula $\phi$
+\end_inset
+
+ entre eles é dito um homomorfismo se for um homomorfismo de grupos e um mapa suave.
+\end_layout
+
+\begin_layout Standard
+Um isomorfismo entre grupos de lie é dito se o homomorfismo for também um difeomorfismo.
+\end_layout
+
+\begin_layout Subsection
+Mapa de Translação esquerda
+\end_layout
+
+\begin_layout Standard
+Definição: Seja 
+\begin_inset Formula $(G, \bullet)$
+\end_inset
+
+um grupo de lie e seja 
+\begin_inset Formula $g \in G$
+\end_inset
+
+. O mapa
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{align*}
+	l_g :& G \to G\\
+	&h \mapsto l_g(h):= g \bullet h \equiv gh
+\end{align*}
+\end_inset
+
+é dito uma translação pela direta por 
+\begin_inset Formula $g$
+\end_inset
+
+ Proposição: Seja 
+\begin_inset Formula $G$
+\end_inset
+
+ um grupo de lie. Para qualquer 
+\begin_inset Formula $g \in G$
+\end_inset
+
+ o mapa 
+\begin_inset Formula $l_g$
+\end_inset
+
+ é um difeomorfismo.
+\end_layout
+
+\begin_layout Standard
+Como se tem que 
+\begin_inset Formula $l_g$
+\end_inset
+
+ é um difeomorfismo, temos um mapa push-foward bem definido. 
+\begin_inset Formula \begin{align*}
+	(L_g)_*:& \Gamma(TG) \to \Gamma(TG) \\
+	&X \mapsto (L_g)_*(X) 
+\end{align*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Onde, 
+\begin_inset Formula \begin{align*}
+	(L_g)_*(X):& G \to TG \\
+	&h \mapsto (L_g)_*(X)(g):=(l_g)_* (X(g^{-1}h))
+\end{align*}
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

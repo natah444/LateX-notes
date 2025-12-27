@@ -8,7 +8,7 @@
 \maketitle
 
 \section{Hamiltoniana do Gás Ideal relativístico}
-Para uma única partícula de massa de $m$ e momento $\mathbf{p}$, a sua Hamiltoniana é dada por:
+Para uma única partícula de massa de $m$ e momento $p$, a sua Hamiltoniana é dada por:
 $$
 H = \sqrt{(p c)^2 + (m c^2)^2}
 $$
@@ -41,15 +41,14 @@ O volume de esfera m dimensional é dada por:
 \end{equation*}
 Então temos que
 \begin{align*}
-	\Omega &= \frac{V^N}{h^{3N} N!}\frac{\pi^\frac{3}{2}}{\Gamma(3N/2+1)}(E^2-m^2)^{3N/2} 
+	\Omega &= \frac{V^N}{h^{3N} N!}\frac{\pi^\frac{3}{2}}{\Gamma(3N/2+1)}(\frac{E^2-m^2}{c^2})^{3N/2} 
 \end{align*}
 
 A entropia microcanônica é dada por:
 $$
-S(E, V, N) = k_B \ln \Omega(E)=k_B \ln [\frac{V^N}{h^{3N} N!}\frac{\pi^\frac{3}{2}}{\Gamma(3N/2+1)}(E^2-m^2)^{3N/2}] ANALISAR MELHORA ESSA EQUACAO DIFICIL
+S(E, V, N) = k_B \ln \Omega(E)=k_B \ln [\frac{V^N}{h^{3N} N!}\frac{\pi^\frac{3}{2}}{\Gamma(3N/2+1)}(\frac{(E^2-m^2)}{c^2})^{3N/2}] 
 $$
 onde $k_B$ é a constante de Boltzmann.
-
 \section{Ensemble Canônwico}
 Neste ensemble, a energia e temperatura são mantidas constantes. A função de partição canônica $Z(T, V, N)$ é dada por:
 $$
@@ -78,9 +77,9 @@ Agora fazendo a mudança de variável $t=\cosh (\theta)$ teremos que
 	Z_1(T, V) &= \frac{4\pi V(mc^2)^3}{h^3c^3} \int_0^\infty e^{-z\cosh \theta}\cosh(\theta)\sinh(\theta)^2 d\theta	\\
 	&=\frac{4\pi V(mc^2)^3}{2h^3c^3} \int_0^\infty e^{-z\cosh \theta}\sinh(2\theta)\sinh(\theta) d\theta\\
 	&=\frac{4\pi V(mc^2)^3}{2h^3c^3} \int_0^\infty e^{-z\cosh \theta}(\cosh(3\theta)+\cosh(\theta)) d\theta\\
-	&=\frac{4\pi V(mc^2)^3}{h^3c^3} \frac{1}{2}(K_3(\beta mc^2)-K_1(\beta mc^2))\\
-	&= \frac{4\pi V(mc^2)^3}{h^3c^3} \frac{2}{\beta mc^2}K_2(\beta mc^2)\\
-	&=\frac{8\pi Vm^2c}{\beta h^3} K_2(\beta mc^2)
+	&=\frac{4\pi V(mc^2)^3}{h^3c^3} \frac{1}{2}(K_3(\beta mc^2)+K_1(\beta mc^2))\\
+	&= \frac{4\pi V(mc^2)^3}{h^3c^3} \frac{1}{\beta mc^2}K_2(\beta mc^2)\\
+	&=\frac{4\pi Vm^2c}{\beta h^3} K_2(\beta mc^2)
 \end{align*}
 
 Onde foi utilizado a seguinte representação integral da função de MacDonald
@@ -100,7 +99,7 @@ Então temos que
 
 \begin{align*}
 	F&=-\frac{1}{\beta} \ln(\frac{1}{N!}Z_1^N)=-\frac{1}{\beta} [N\ln(Z_1)-\ln(N!)]\\
-	&=-\frac{1}{\beta}[N \ln(\frac{8\pi Vm^2c}{\beta h^3} K_2(\beta mc^2))-\ln(N!)]
+	&=-\frac{1}{\beta}[N \ln(\frac{4\pi Vm^2c}{\beta h^3} K_2(\beta mc^2))-\ln(N!)]
 \end{align*}
 Realizando o limite termodinamico, precisamos utilizar a aproximação de Stirling.
 
@@ -108,37 +107,80 @@ Realizando o limite termodinamico, precisamos utilizar a aproximação de Stirli
 	F&=-\frac{1}{\beta} \ln(\frac{1}{N!}Z_1^N)=-k_BT [N\ln(Z_1)-N\ln(N)-N]\\
 	&=-\frac{N}{\beta} [\ln(Z_1)-\ln(N)+1]\\
 	&=-\frac{N}{\beta}[\ln(\frac{Z_1}{N})+1]\\
-	&=-\frac{N}{\beta}[\ln(\frac{8\pi Vm^2c}{N\beta h^3} K_2(\beta mc^2))+1]\\
-\end{align*}
+	&=-\frac{N}{\beta}[\ln(\frac{4\pi Vm^2c}{N\beta h^3} K_2(\beta mc^2))+1]\\
+2\end{align*}
 
 
-A pressão do sistema é dada por
-
-CONTA CONTA CONTA CONTA
-A energia média é dada por:
-\begin{align*}
-\langle E\rangle&= -\pdv{\ln(Z)}{\beta}=-\frac{\partial}{\partial \beta }[N \ln(\frac{8\pi Vm^2c}{\beta h^3} K_2(\beta mc^2))]\\&=-[\frac{\beta h^3}{8\pi V m^2c K_2(\beta mc^2)}\{-\frac{8\pi Vm^2c}{\beta^2 h^3} K_2(\beta mc^2)+\frac{8\pi Vm^2c}{\beta h^3} mc^2K'_2(\beta mc^2\}]	
-\end{align*}
-Agora usando a relação de recorrência das funções de McDonald
+A pressão do sistema é dada por uma das relações de Maxwell:
 
 \begin{equation*}
-	K'_\nu(z)=\frac{1}{2}(K_{\nu+1}+K_{\nu-1})
+	P=-\left(\pdv{F}{V}\right)_{T,N}
+\end{equation*}
+
+Realizando as contas obtemos que
+
+\begin{align*}
+	P=-\left(\pdv{F}{V}\right)_{T,N}&=+\frac{N}{\beta}\left[\frac{1}{V}\right] \iff PV=Nk_B T
+\end{align*}
+
+2A energia média é dada por:
+\begin{align*}
+\langle E\rangle&= -\pdv{\ln(Z)}{\beta}=-\frac{\partial}{\partial \beta }[N \ln(\frac{4\pi Vm^2c}{\beta h^3} K_2(\beta mc^2))]=-\partialderivative{}{\beta}\left[N \ln(\frac{AK_2(\beta mc^2)}{\beta})\right]\\&=-\partialderivative{}{\beta}\left[N \left\{ \ln(A)-\ln(\beta)+\ln(K_2(\beta mc^2))\right\}\right]\\&=\frac{N}{\beta}-\frac{Nmc^2 K'_2(\beta mc^2)}{K_2(\beta mc^2)}	
+\end{align*}
+Agora usando a relação de recorrência das funções de McDonald?
+
+\begin{equation*}
+	K'_\nu(z)=-K_{\nu+1}(z)+\frac{\nu}{z}K_{\nu}(z)
 \end{equation*}
 
 Teremos que ao simplificar tudo
 
 \begin{align*}
-	\langle E\rangle&=[\frac{1}{\beta}-m^2c \frac{1}{2K_2}(K_{3}+K_{1})]
+	\langle E\rangle&=\frac{3N}{\beta}+Nmc^2\frac{K_3(\beta mc^2)}{K_2(\beta mc^2)}
 \end{align*}
-\section{Ensemble Grande Canônico ($\mu$, V, T)}
 
-Neste ensemble, o potencial químico ($\mu$), o volume ($V$) e a temperatura ($T$) são mantidos constantes. O número de partículas ($N$) pode flutuar.
+Podemos agora discutir os casos limites do modelo. Primeiro vejamos o caso em que $\frac{k_BT}<< mc^2$ isto é estou considerando que $\beta mc^2$ é grande o suficiente, então realizamos aproximações para isso. principal termo será a função de bessel modificada e utilizando
+\begin{equation*}
+	K_v(z) \approx \sqrt{\frac{\pi}{2z}}e^{-z}
+\end{equation*} 
+
+Então teremos que a função de partição para uma única partícula no regime não relativístico será dada por:
+
+\begin{equation*}
+	Z_1(T,V)=\frac{4\pi V m^2c}{\beta h^3}(\frac{\pi}{2\beta mc^2})^{1/2}e^{-\beta mc^2}=\frac{V}{h^3}(\frac{2\pi m}{\beta})^{3/2}e^{-\beta mc^2}
+\end{equation*}
+Temos então que a sua energia média será dada por:
+
+\begin{align*}
+	\langle  E\rangle =& -\pdv{\ln( Z)}{\beta}=-N\frac{\partial}{\partial \beta }[ \ln(\frac{V}{N!h^3} (\frac{2\pi m}{\beta})^{3/2}e^{-\beta mc^2})]=-N \frac{\partial}{\partial \beta} \left[\ln(A)-\beta mc^2-\ln(\beta)\right]\\
+	&=Nmc^2+N\frac{1}{\beta}=Nk_BT+Nmc^2
+\end{align*}
+Então a energia média será dada por o termo usual mais um termo da energia de repouso das partículas, a energia por partícula $\frac{\langle  E\rangle}{N}=k_BT+mc^2$
+Podemos agora encarar o caso ultra-relativístico que é quando temos que $\beta mc^2 << 1$
+
+Então realizando o mesmo tratamento para a função de partição precisamos conhecer o comportamento assintotico das funções de McDonald, que são dadas por :
+\begin{equation*}
+	K_n(z) \approx \frac{(n-1)!}{2}(\frac{2}{z})^n
+\end{equation*}
+Então para $K_2(\beta mc^2)$ temos que a função de partição será:
+
+\begin{equation*}
+	Z_1(T,V)=\frac{4\pi Vm^2c}{\beta h^3} \frac{2}{\beta^2m^2c^4}=\frac{8 \pi V}{h^3\beta^3c^3}
+\end{equation*}
+
+Então, realizando as mesmas contas obtemos que a energia média é:
+\begin{equation*}
+	\langle  E\rangle=3Nk_BT
+\end{equation*}
+
+
+\section{Ensemble Grande Canônico ($\mu$, V, T)}
 
 A função de partição grande canônica $\mathcal{Z}(\mu, V, T)$ é uma soma sobre o número de partículas:
 $$
 \mathcal{Z}(\mu, V, T) = \sum_{N=0}^{\infty} e^{\beta \mu N} Z(T, V, N)
 $$
-Substituindo a expressão de $Z(T, V, N)$ para um gás ideal:
+Substituindo a expressão de $Z(T, V, N)$ para um gás ideal relativístico:
 $$
 \mathcal{Z}(\mu, V, T) = \sum_{N=0}^{\infty} e^{\beta \mu N} \frac{[Z_1(T, V)]^N}{N!} = \sum_{N=0}^{\infty} \frac{[e^{\beta \mu} Z_1(T, V)]^N}{N!}
 $$
@@ -146,18 +188,26 @@ Esta é a série de Taylor para a exponencial:
 $$
 \mathcal{Z}(\mu, V, T) = \exp \left( e^{\beta \mu} Z_1(T, V) \right)
 $$
-\textbf{Potencial Termodinâmico:} O Grande Potencial ($\Omega_G$) está relacionado à função de partição grande canônica por:
+O Grande Potencial está relacionado à função de partição grande canônica por:
 $$
-\Omega_G(\mu, V, T) = -k_B T \ln \mathcal{Z}(\mu, V, T)
+\Phi(\mu, V, T) = -k_B T \ln \mathcal{Z}(\mu, V, T)
 $$
-Substituindo a expressão de $\mathcal{Z}$:
-$$
-\Omega_G(\mu, V, T) = -k_B T \, e^{\beta \mu} Z_1(T, V)
-$$
-O Grande Potencial é também relacionado à Pressão ($P$) por:
-$$
-\Omega_G = -P V
-$$
+Substituindo a expressão de $\mathcal{Z}$ pelas definições anteriores temos que:
+
+\begin{equation*}
+	\Phi(\mu, V, T) = -e^{\beta \mu}\frac{4\pi Vm^2c}{\beta^2 h^3} K_2(\beta mc^2)
+\end{equation*}
+
+O número médio de partículas é:
+\begin{equation*}
+	\langle N \rangle= -(\pdv{\Phi}{\mu})_{(T,V)}=e^{\beta \mu}\frac{4\pi V m^2c K_2 (\beta m c^2)}{\beta h^3}=\e^{\beta \mu}Z_1
+\end{equation*}
+
+A relação com a pressão é $\Phi=-PV$ Então temos que
+
+\begin{equation*}
+	P=\frac{e^{\beta \mu}4\pi m^2c K_2(\beta mc^2)}{\beta^2h^3}=\frac{\langle N \rangle }{V\beta}=\frac{\langle N \rangle k_BT}{V}
+\end{equation*}
 
 REferenciais : https://dlmf.nist.gov/10.29
 \end{document}

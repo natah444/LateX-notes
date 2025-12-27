@@ -1,0 +1,427 @@
+#LyX file created by tex2lyx 2.4
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /home/nata/repo/LateX-notes/Notas Geometria diferencial/Capitulos/
+\textclass article
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref false
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Subsection
+Espaço cotangente e o diferencial
+\end_layout
+
+\begin_layout Standard
+Seja M uma variedade e 
+\begin_inset Formula $p \in M$
+\end_inset
+
+. O espaço cotangente em p é
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+ 	(T_pM)^*:=T^*_pM
+ \end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Como o espaço tangente possui dimensão finita, teremos que 
+\begin_inset Formula $T_pM \cong_{vec} T^*_pM$
+\end_inset
+
+, assim podemos definir a base dual desse espaço como sendo 
+\begin_inset Formula $\qty{(dx^a)_p}$
+\end_inset
+
+ definidas por
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	(dx^a)_p \qty\Big (\pdv{x^b})_p= \delta^a_b
+\end{equation*}
+\end_inset
+
+Agora podemos definir espaços tensoriais
+\end_layout
+
+\begin_layout Standard
+Definição: Seja M uma variedade e 
+\begin_inset Formula $p \in M$
+\end_inset
+
+. Um espaço tensorial é definido como
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	(T^r_s)_p M:=(T^r_s)_p T_pM= \underbrace{T_pM \otimes \dots \otimes T_pM }_{\text{r vezes}} \otimes \underbrace{T^*_pM \otimes  \dots \otimes T^*_pM}_{\text{s vezes}}
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definição: Seja M,N variedades e seja 
+\begin_inset Formula $\phi: M \to N$
+\end_inset
+
+ suave. A diferencial de 
+\begin_inset Formula $\phi$
+\end_inset
+
+ no ponto 
+\begin_inset Formula $p$
+\end_inset
+
+ é definida como
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	d_p\phi : T_pM \xrightarrow{\sim} T_{\phi(p)}M \\
+	X \mapsto d_p\phi(X)
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definida por
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	d_p \phi(X): \mathcal{C}^{\infty}(N) \to \mathbb{R}\\
+	g \mapsto X(g \circ \phi)
+\end{eqnarray*}
+\end_inset
+
+A representação em cartas deixa mais claro a sua interpretação da sua definição.
+\end_layout
+
+\begin_layout Standard
+Seja M uma variedade e 
+\begin_inset Formula $(U,x)$
+\end_inset
+
+ sua carta , N uma variedade e 
+\begin_inset Formula $(V,y)$
+\end_inset
+
+ sua carta teremos que a representação do operador derivada direcional no ponto 
+\begin_inset Formula $p \in M$
+\end_inset
+
+ é dado por 
+\begin_inset Formula $X_{\gamma,p}(f)=X^a\partial_a (f \circ x^{-1})(x(p))$
+\end_inset
+
+. E então 
+\begin_inset Formula $X(g \circ \phi)=X^a \partial_a (g \circ \phi \circ x^{-1})=X^a \partial_a (g \circ id_N\circ \phi  \circ x^{-1})(x(p))=X^a \partial_a (g \circ y^{-1} \circ y \circ \phi \circ  x^{-1})(x(p))$
+\end_inset
+
+. Agora precisamos entender o que cada função pode ser entendida, temos que a composição 
+\begin_inset Formula $y\phi x^{-1} \in y(V)$
+\end_inset
+
+, podemos então conhecendo o cálculo definir uma função projeção da i-ésima coordenada de 
+\begin_inset Formula $y^i(y(p'))=y^i \in \mathbb{R}/, p' \in V$
+\end_inset
+
+ e assim obtemos.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	d_p \phi(X)(g)=X(g \circ \phi)=X^a \pdv{y^b}{x^a} \partial_b(g \circ y^{-1})(y(p'))
+\end{equation*}
+\end_inset
+
+Onde 
+\begin_inset Formula $p'=\phi(p)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E agora trazendo para uma notação mais compacta quando não houver ambiguidades, podemos 
+\begin_inset Formula \begin{equation*}
+	d_p \phi(X)(g)=X(g \circ \phi)= \tilde{X}^b \partial_b( g \circ y^{-1})|_{y(\phi(p))}=\tilde{X}(g) \in T_{\phi(p)}N
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definição: Seja M uma variedade e 
+\begin_inset Formula $f: M \to \mathbb{R}$
+\end_inset
+
+ suave. 
+\begin_inset Formula $\text{O gradiente de } f \text{ em $p \in M$}$
+\end_inset
+
+ é definido como
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	d_pf : T_pM \xrightarrow{\sim} T_{f(p)}\mathbb{R} \cong_{vec} \mathbb{R}\\
+	X \mapsto d_pf(X):= X(id_\mathbb{R} \circ f)
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Falta mostrar a base do espaço dual cotangente
+\end_layout
+
+\begin_layout Subsection
+Push-Forward e Pull-back
+\end_layout
+
+\begin_layout Standard
+O push-foward de uma função suave entre variedades é outro nome para o mapa diferencial dessa função no ponto p a notação agora será 
+\begin_inset Formula $d_p \phi \equiv (\phi_*)_p$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definição Seja 
+\begin_inset Formula $\phi :M \to N$
+\end_inset
+
+ uma mapa suave entre variedades. O pull-back de 
+\begin_inset Formula $\phi$
+\end_inset
+
+ é dado por
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	(\phi^*)_p : T^*_{\phi(g)}N \to T^*_pM
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definido como
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	(\phi^*)_p(\w): T_pM \to \mathbb{R}\\
+	X \mapsto  (\phi^*)_p(\w):=\w((\phi_*)_p(X))
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Imersões e embebedamentos
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Fibrado Tangente
+\end_layout
+
+\begin_layout Standard
+Seria interessante, definir um campo vetorial suave a cada ponto da variedade, porém como cada um deles percentem a um espaço distinto, fica mais complicado de definir-lo suavemente, podemos então definir o que se diz fibrado tangente.
+\end_layout
+
+\begin_layout Standard
+Definição : Dado uma variedade suave, o fibrado tangente em M é a união disjunta dos espaços tangentes à M 
+\begin_inset Formula \begin{equation*}
+	TM:=\bigsqcup_{p \in M}T_pM=\bigcup_{p \in M}(p,X)
+\end{equation*}
+\end_inset
+
+Onde está equipado de uma projeção canônica 
+\begin_inset Formula $\pi$
+\end_inset
+
+ 
+\begin_inset Formula \begin{eqnarray*}
+	\pi : TM \to M\\
+		(p,X_p) \mapsto p		
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora seja 
+\begin_inset Formula $\mathcal{A}_M$
+\end_inset
+
+ um atlas suave em M com 
+\begin_inset Formula $(U,x) \in \mathcal{A}_M$
+\end_inset
+
+. Se 
+\begin_inset Formula $(X,p) \in preim_\pi(U) $
+\end_inset
+
+ então 
+\begin_inset Formula $X \in T_{\pi((p,X))}M$
+\end_inset
+
+. Posso definir um mapa tal que
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	\xi : preim_\pi(U) \to x(U) \times \mathbb{R}^{dim M} \cong_{set} \mathbb{R}^{2 dim M}\\
+	(p,X_p) \mapsto (x(p),X^1_p,X^2_p, \dots X^{dim M}_p)
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E isso forma um atlas do fibrado tangente
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	\mathcal{A}_{TM}:=\{(preim_\pi(U),\xi) \,| \,(U,x) \in \mathcal{A}_M\}
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+e de forma similar podemos definir o fibrado cotangente
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	T^*M:= \bigsqcup_{p \in M} T^*_pM
+\end{equation*}
+\end_inset
+
+E irei denotar o par ordenado 
+\begin_inset Formula $(p,X_p) \equiv X$
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

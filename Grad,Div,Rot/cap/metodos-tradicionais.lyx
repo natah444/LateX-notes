@@ -1,0 +1,560 @@
+#LyX file created by tex2lyx 2.4
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /home/nata/repo/LateX-notes/Grad,Div,Rot/cap/
+\textclass book
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 2
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 2
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+Eu agora irei trazer a noção do gradiente de uma função escalar 
+\begin_inset Formula $f: \mathbb{R}^3 \to \mathbb{R}$
+\end_inset
+
+. A derivada parcial se assume bem conhecida, agora busco definir uma derivada dita derivada direcional por:
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation}
+	\dv{f}{v}:= \lim_{\epsilon \to 0}\frac{f(x+\epsilon v)-f(x)}{\epsilon}
+\end{equation}
+\end_inset
+
+Fazendo uma expansão em Taylor 
+\begin_inset Formula $f(x+\epsilon v)=f(x)+\epsilon \sum_{i}^{3} v^i\pdv{f}{x^i}$
+\end_inset
+
+ é fácil de ver que
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation}
+	\dv{f}{v}= \nabla f \cdot v
+\end{equation}
+\end_inset
+
+onde 
+\begin_inset Formula $\nabla f= \pdv{f}{x^1}e_1+\pdv{f}{x^2}e_2+\pdv{f}{x^2}e_2+\pdv{f}{x^3}e_3$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Então é facil de ver que a nossa definição depende de gradiente depende de um sistema de coordenadas e também do produto interno definido no espaço. O diferencial de uma função em avaliada em um vetor e em um ponto é dada por
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation}
+	d_pf(v)=\sum_{i}^{}v^i \pdv{f}{x^i}(p)= \nabla f \cdot v (f(p))
+\end{equation}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Podemos reescrever 
+\begin_inset Formula $df$
+\end_inset
+
+ omitirei o ponto 
+\begin_inset Formula $p$
+\end_inset
+
+. 
+\begin_inset Formula $df= \sum \pdv{f}{x^i}dx^i$
+\end_inset
+
+, onde o 
+\begin_inset Formula $\{dx^i\}$
+\end_inset
+
+ é a base dual. E como isso é uma definição que não depende do produto interno ela depende somente dos sistemas de coordenadas ( muito útil a frente). E o operador gradiente é um operador que 
+\begin_inset Formula $\nabla_V : \mathcal{F} \to V$
+\end_inset
+
+. Que pega funções e retorna vetores, veja que o grad depende do espaço ( do produto interno)
+\end_layout
+
+\begin_layout Standard
+Agora podemos buscar em definir o divergente de uma função vetorial, a forma mais clássica é definir como o fluxo ao longo de um volume no limite indo a 0. Seja 
+\begin_inset Formula $F: R^3 \to R^3$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation}
+	\div{F}:= \frac{1}{V} \int_{ \partial V}{F \cdot dS}
+\end{equation}
+\end_inset
+
+Para o sistema cartesiano e considerando que o volume definido pelas bases ( cubo)
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula $F=F_1 e_1+F_2 e_2 +F_3 e_3$
+\end_inset
+
+ e o cubo esta com um dos vértices em 0 e tem lados 2a Então o volume infinitesimal do cubo é 
+\begin_inset Formula $V=6\Delta x\Delta y \Delta z $
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Lado 1: 
+\begin_inset Formula $\sigma_1(u,v)=(x+\Delta x,u,v) ;\sigma_u=(0,1,0); \sigma_v=(0,0,1);\sigma_u \wedge 
+\sigma_v=e_1$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Lado 2: 
+\begin_inset Formula $\sigma_2(u,v)=(x-\Delta x,v,u) ;\sigma_u=(0,0,1); \sigma_v=(0,1,0); \sigma_u \wedge \sigma_v=-e_1$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Lado 3: 
+\begin_inset Formula $\sigma_3(u,v)=(u,x +\Delta y,v) ;\sigma_u=(1,0,0); \sigma_v=(0,0,1);\sigma_u \wedge \sigma_v=e_2$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Lado 4: 
+\begin_inset Formula $\sigma_4(u,v)=(v,x-\Delta y,u) ;\sigma_u=(0,0,1); \sigma_v=(1,0,0);\sigma_u \wedge \sigma_v=-e_2$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Lado 5: 
+\begin_inset Formula $\sigma_5(u,v)=(u,v,x+\Delta z) ;\sigma_u=(1,0,0); \sigma_v=(0,1,0);\sigma_u \wedge \sigma_v=e_3$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Lado 6: 
+\begin_inset Formula $\sigma_6(u,v)=(v,u,x-\Delta z) ;\sigma_u=(0,1,0); \sigma_v=(1,0,0);\sigma_u \wedge \sigma_v=-e_3$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E a integral de superfície se torna
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation}
+	\sum_{i}^{6} \iint_{\sigma(A)} F \cdot \hat{n}_idA_i
+\end{equation}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+As integrais podem ser aproximadas
+\end_layout
+
+\begin_layout Standard
+1) 
+\begin_inset Formula $\iint F_1(x+\Delta x,y,z)=F_1(x,y,z)+\Delta x \pdv{F_1}{x}(x,y,z)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+2) 
+\begin_inset Formula $\iint F_1(x-\Delta x,y,z)=F_1(x,y,z)-\Delta x \pdv{F_1}{x}(x,y,z)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+3) 
+\begin_inset Formula $\iint F_2(x,y+\Delta y,z)=F_2(x,y,z)+\Delta y \pdv{F_2}{y}(x,y,z)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+4) 
+\begin_inset Formula $\iint F_2(x,y-\Delta y,z)=F_2(x,y,z)-\Delta y \pdv{F_2}{y}(x,y,z)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+5) 
+\begin_inset Formula $\iint F_3(x,y,z+\Delta z)=F_3(x,y,z)+\Delta z \pdv{F_3}{z}(x,y,z)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+6) 
+\begin_inset Formula $\iint F_3(x+h,y,z-\Delta z)=F_3(x,y,z)-\Delta z \pdv{F_3}{z}(x,y,z)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Porém os lados impar realizam um produto com +
+\begin_inset Formula $e_i$
+\end_inset
+
+ e os pares 
+\begin_inset Formula $-e_i$
+\end_inset
+
+. Dessa forma teremos
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+		F_1(x,y,z)+\Delta x \pdv{F_1}{x}(x,y,z) 2\Delta y 2\Delta z + 	-F_1(x,y,z)+\Delta x \pdv{F_1}{x}(x,y,z) 2\Delta y 2\Delta z+ 	F_2(x,y,z)+\Delta y \pdv{F_2}{2}(x,y,z) 2\Delta x 2\Delta z \\  	-F_2(x,y,z)+\Delta y \pdv{F_2}{y}(x,y,z) 2\Delta x 2\Delta z+  	F_3(x,y,z)+\Delta z \pdv{F_3}{z}(x,y,z) 2\Delta x 2\Delta y + 	-F_3(x,y,z)+\Delta z \pdv{F_3}{z}(x,y,z) 2\Delta x 2\Delta y\\= 2\Delta x \pdv{F_1}{x}(x,y,z) 2\Delta y 2\Delta z+ 2\Delta y \pdv{F_2}{y}(x,y,z) 2\Delta x 2\Delta z+ 2\Delta z \pdv{F_3}{z}(x,y,z) \Delta x \Delta y= (\pdv{F_1}{x}+\pdv{F_2}{y}+\pdv{F_3}{z}) 6\Delta x \Delta y \Delta z=(\pdv{F_1}{x}+\pdv{F_2}{y}+\pdv{F_3}{z}) V
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E agora voltando a definição de divergente temos então que
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	\div{F}= \pdv{F_1}{x}+\pdv{F_2}{y}+\pdv{F_3}{z}
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora temos por fim mais um operador diferencial que é o rotacional
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	\curl{F}\cdot \hat{n}= \lim_{A \to 0} \frac{1}{A}\oint_{\gamma} F \cdot d\gamma
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora irei focar apenas na integral 
+\begin_inset Formula \begin{eqnarray*}
+	\oint_\gamma F \cdot d\gamma=\sum_{i}\oint_{\gamma_i} F \cdot \gamma_i=\int F_1(x+h,y,z)dx-F_1(x-h,y,z)dx+\int F_2(x,y+h,z)dy-F_2(x,y-h,z)dy+ \\ \int   =\pdv{F_1}{x}2hdx+\pdv{F_2}{y}2hdy
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora substitui esse resultado na definição de rotacional
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	\curl{F} \cdot e_3:= (\curl{F})_3=\lim_{A \to 0} \frac{1}{4h^2}(\pdv{F_1}{y}4h^2-\pdv{F_2}{x}4h^2)= \pdv{F_1}{y}-\pdv{F_2}{x}
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora irei passar para o sistema de coordenadas cilindricas 
+\begin_inset Formula $(r,\phi,z)$
+\end_inset
+
+ sendo que as transformações são
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+		x= r \cos(\phi)\\
+		y=r \sin(\phi)\\
+		z=z \quad \quad \quad
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A temos que essa transformação faz nosso vetor posição se torne 
+\begin_inset Formula $\vec{X}=re_r+ze_z$
+\end_inset
+
+, podemos obter como o produto interno muda conforme os vetores tangentes a cada ponto
+\end_layout
+
+\begin_layout Standard
+Seja 
+\begin_inset Formula $X(r,\phi,z)=(r\cos(\phi),r\sin(\phi),z);$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Os versores são 
+\begin_inset Formula \begin{eqnarray*}
+ 	\tilde{e}_1:=X_r=\cos(\phi)e_1+\sin(\phi)e_2 \\
+ 	\tilde{e}_1:=X_\phi=-\sin(\phi)e_1+\cos(\phi)e_2 \\
+ 	\tilde{e}_3:=X_z=1e_3 
+ \end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Podemos induzir o produto interno nesse novo sistema conhecendo então como é o produto desses vetores da base por meio do sistema anterior e isso gera o uma aplicação linear simétrica positiva definida 
+\begin_inset Formula $g:T_pM \times T_pM \to \mathbb{R}$
+\end_inset
+
+ que varia ponto a ponto no espaço tangente dito tensor métrico riemanniano
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation}
+ 	g_{ij}:=X_i \cdot X_j
+ \end{equation}
+\end_inset
+
+E para esse sistema de coordenadas o tensor métrico é dado por: 
+\begin_inset Formula \begin{equation}
+		g= diag(1,r^2,1)
+	\end{equation}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E o produto interno será dado por:
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	g(X,Y)=g_{ij}X^iY^j
+\end{equation*}
+\end_inset
+
+Também podemos usando o tensor realizar um isomorfismo e passar de um vetor a um covetor( elemento do espaço dual) e então 
+\begin_inset Formula $g(X,-)=g_{ij}X^i dx^j$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora vejamos que como 
+\begin_inset Formula $df(v)$
+\end_inset
+
+ é a derivada ao longo de 
+\begin_inset Formula $v$
+\end_inset
+
+ a noção de gradiente fica em 
+\begin_inset Formula $df= \pdv{f}{x^i}dx^i$
+\end_inset
+
+. Assim encaramos que as componentes do operador gradiente são na realidade as componentes de um covetor ( assim como devia ser) e agora podemos realizar o isomorfismo e transforma-lo em vetor por meio de 
+\begin_inset Formula $g^{-1}(df,-)=g^{ij}(\nabla f)_i e_j=g^{ij}\partial_i f e_j$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+e dai obtemos que o operador gradiente também sua outra representação
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+	\nabla(f)= \sum_{ij} g^{ij}\partial_i(f) e_j
+\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora que obtemos o operador nabla em um sistema de coordenadas qualquer realizamos a definição com o produto interno no espaço
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	\div{F}=()
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E agora usando o tensor métrico das cilindricas temos então que:
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	\nabla f= g^{1 1}\partial_1 f e_1+g^{1 2}\partial_1 f e_2 +g^{1 3}\partial_1 f e_3+g^{2 1}\partial_2 f e_1+g^{2 2}\partial_2 f e_2+g^{2 3}\partial_2 f e_3+g^{3 1}\partial_3 f e_1+g^{3 2}\partial_3 f e_2+g^{3 3}\partial_3 f e_3
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation}
+	\nabla f =(\partial_1 f) e_1+\frac{1}{r^2}(\partial_2 f) e_2+(\partial_3 f) e_3
+\end{equation}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Para o caso do divergente temos que o produto interno do operador com outro vetor é o divergente. Mesmo não sendo exatamente isso podemos formular essa ideia trazendo como uma Derivação específica
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{eqnarray*}
+	\div{F}=(d\tilde{x}^i\tilde{\partial}_i)(F^k\tilde{e}_k)=d\tilde{x}^i(\tilde{e}_k)(\tilde{\partial}_iF^k)+d\tilde{x}^iF^k \tilde{\partial}_i(\tilde{e}_k)=\tilde{\partial}_i (g^{\lambda i}F_\lambda)+d\tilde{x}^i(\tilde{\partial}_i(\tilde{e}_k))g^{\lambda i}F_\lambda 
+\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+E com essa formula obtém-se para um sistema de coordenadas ortogonal
+\end_layout
+
+\end_body
+\end_document

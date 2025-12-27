@@ -1,0 +1,242 @@
+
+
+\section{Álgebra de Clifoord}
+ O par $(\mathcal{A},\gamma)$ é uma álgebra de Clifford para o espaço vetorial quadrático $(V,g)$ ( espaço vetorial dotado de um funcional bilinear simétrico). Se a álgebra  $\mathcal{A}$ for associativa com unidade $1_\mathcal{A}$ e que seja gerada por $\left\{\gamma(v);v \in V\right\}$ e $\left\{a 1_\mathcal{A};a \in \mathbb{R}\right\}$ E que $\gamma$ satisfaz
+ 
+ \begin{equation*}
+ 	\gamma(v)\gamma(u)+\gamma(u)\gamma(v)=2g(v,u)1_\mathcal{A}
+ \end{equation*}
+ 
+ Para todo $u,v \in V$
+ 
+ Para definirmos a álgebra de clifford para o espaço quadrático $(V^*, g^{-11})$ é totalmente análogo. Podemos ver que ao tivermos uma base ortonormal do espaço vetorial quadrático podemos ver que
+ 
+ \begin{align*}
+ 	\gamma(e_i)\gamma(e_j)+\gamma(e_j)\gamma(e_i)=0 ; \quad i\neq j
+ \end{align*}
+ 
+ A aplicação para o mesmo vetor tem-se que
+ 
+ \begin{align*}
+ 	Q(e_I)1_\mathcal{A}=\gamma(e_i)^2
+ \end{align*}
+ 
+ É evidente que a aplicação $\gamma$ tem uma propriedade de ser a "raiz quadrada" da forma quadrática isso é fundamental para correlacionarmos com equações da física que possuem esse tipo de intuição
+ 
+ Como a álgebra é gerada por o conjunto das aplicações de $\gamma$ temos que
+ 
+ \begin{align*}
+ 	\mathcal{A}=span \{\gamma(e_1)^{\mu_1}\gamma(e_2)^{\mu_2} \dots \gamma(e_n)^{\mu_n}; \mu_i=0,1\}
+ \end{align*}
+ O número de elementos desse conjunto é $2^n$ então a dimensão máxima da álgebra de clifford é essa, isso será interessante, pois será apenas as com dimensão máxima que terão maior atenção nessas notas.
+ 
+ Definição: Uma álgebra de Clifford $(\mathcal{A}, \gamma)$ para o espaço vetorial quadrático é dita ser uma \textbf{Álgebra de Clifford Universal} se para cada álgebra de clifford $(\mathcal{B},\rho)$ para $(V,g)$ existe um homomorfismos $\phi: \mathcal{A} \to \mathcal{B}$ tal que $\rho = \phi \circ \gamma$ . Denotaremos uma álgebra de clifford universal para o espaço vetorial quadrático por $\mathcal{C}\ell (V,g)$
+ 
+\begin{teorema}
+		Uma álgebra de clifford $\mathcal{A},\gamma)$ é universal quando a sua dimensão é $2^n$, com $n=\dim V$
+\end{teorema}
+\begin{proof}
+	Seja \(\mathcal{B} \) uma base ortonormal do espaço vetorial, e supondo que a dimensão da álgebra de Clifford é $2^n$. Então, considere essa álgebra de clifford $(\mathcal{A},\gamma)$. E seja $(\mathcal{D},\rho)$ uma álgebra de clifford qualquer. Temos que $\rho_i \rho_j+\rho_j \rho_i=0$. Pois a base é ortogonal. e $\rho_i^2=Q(e_i)1_\mathcal{D}$. Ao definir, $\phi: \mathcal{A} \to \mathcal{D}$ dado por: 
+	\begin{equation*}
+		\phi(\gamma(e_1)^{\mu_1}\gamma(e_2)^{\mu_2} \dots\gamma(e_n)^{\mu_n})= \rho(e_1)\rho(e_2) \dots \rho(e_n)^{\mu_n}
+	\end{equation*}
+	Como isso é claramente um homomorfismo e devido ao fato do conjunto ser uma base para a $(\mathcal{A},\gamma)$
+	É evidente que, essa álgebra será universal. Portanto, ao termos que a dimensão da álgebra for $2^n$ ela então será universal.
+\end{proof}
+
+No estudo das álgebras de clifford poupa-se saliva ao ter que mencionar que a álgebra especificamente é universal ou não, pois o objeto de maior interesse teórico é as álgebras universais. Então a partir desse momento do texto, ao denotar uma álgebra de clifford por $\mathcal{C}\ell(V,g)$ ou apenas por álgebra de clifford estaremos dizendo que ela será universal a não ser dito o contrario
+ 
+ \subsection*{Álgebra de Clifford como Quociente da Álgebra Tensorial}
+ Seja $(V,g))$ um espaço vetorial quadrático, $T(V)$ a álgebra tensorial desse espaço. Considere o ideal $I_C$ de $T$ gerado pelos elementos $v \otimes v -Q(v)I$. Para construirmos a álgebra quociente $T(V)\slash I_C$ por definição é uma relação de equivalência do tipo
+ 
+ \begin{align*}
+ 	A \sim B \iff A=B+x \quad x \in I_C
+ \end{align*}
+ 
+ E seja, $\left[A\right]:= \{a; A \sim a\}$ defina o produto entre as classes de equivalência dado por 
+ 
+ \begin{equation*}
+ 	\left[A\right] \diamond \left[B\right]=\left[A \otimes B\right]
+ \end{equation*}
+ 
+ Agora, iremos aos poucos, tomando o produto tensorial de dois vetores $u,v$. Podemos escrever como a soma impar e soma par.
+ 
+ \begin{align*}
+ 	v \otimes u=\frac{1}{2}(v \otimes u-u \otimes v)+\frac{1}{2}(v \otimes u+u \otimes v)
+ \end{align*}
+ Agora, vendo que $(v+u) \otimes (u+v)= v \otimes v+u \otimes u+ v \otimes u+ u\otimes v$.Podemos reescrever o segundo termo como
+ 
+ \begin{align*}
+ 	v \otimes u=\frac{1}{2}(v \otimes u-u \otimes v)+\frac{1}{2}((v+u) \otimes (u+v)- v \otimes v-u \otimes u)
+ \end{align*}
+ 
+ E também, como $Q(v)=g(v,v)$ temos que $g(u+v,u+v)=g(u,u)+g(v,v)+2g(v,u)$ e somar zero então 
+ 
+ \begin{align*}
+ 	v \otimes u=\frac{1}{2}(v \otimes u-u \otimes v)+g(v,u)+\frac{1}{2}((v+u) \otimes (u+v)- v \otimes v-u \otimes u -g(u+v.u+v)-g(u,u)-g(v,v))
+ \end{align*}
+ Então, agora está evidente que o ultimo termo pertence ao ideal, então temos que
+ 
+ \begin{equation*}
+ 	v \otimes u \sim \frac{1}{2}(v \otimes u-u \otimes v)+g(v,u)
+ \end{equation*}
+ 
+ Então o produto de clifford ou produto geometrico das classes de equivalencia de $u,v$ é dadas por
+ 
+ \begin{equation*}
+ 	v \diamond u \equiv \left[v\right] \diamond \left[u\right]=v \wedge u+g(v,u)
+ \end{equation*}
+ 
+ \newpage
+ Para generalizar, olhamos para um produto exterior com 3 vetores, ao escrevemos sua definição reduzida $v \wedge (u \wedge w)$. Podemos relacionar os dois ultimos termos com produto tensoriais e usando a relação obtida, podemos escrever
+ 
+ \begin{equation*}
+ 	v \diamond (u \wedge w)= v \wedge u \wedge w+v_\flat \neg (u \wedge  w)
+ \end{equation*}
+ 
+ Generalizando para
+ 
+ \begin{equation*}
+ 	v \diamond A_{[p]}2=v \wedge A_{[p]}+v_\flat \neg A_{[p]}
+ \end{equation*}
+ 
+ Essa álgebra é claramente uma álgebra de clifford com a aplicação $\gamma: V \to \mathcal{C}\ell(V)$ sendo que $\gamma=\pi \circ i$ onde $i$ é a inclusão, e $\pi(v)=[v]$. Essa álgebra de clifford é universal. De fato, seja $(\mathcal{B},\rho)$ seja uma álgebra de clifford sobre o espaço quadrático é seja $\mathcal{C}\ell(V), \gamma)$ a álgebra de clifford de clifford da álgebra quociente, para mostrar que ela é universal é necessário mostrar que existe um homomorfismo $\phi : \mathcal{C}\ell(V)\to  \mathcal{B}$. Seja, já que é uma algebra de clifford  temos que $\rho(v)^2=Q(v)$, definindo num mapa $\rho': T(V) \to \mathcal{B}$ dado da seguinte forma
+ 
+ \begin{equation*}
+ 	\rho'(v_1 \otimes v_2 \otimes \dots \otimes v_k)=\rho'(v_1)\rho'(v_2) \dots \rho(v_k)=\rho'(v_1)\rho(v_2) \dots\rho(v_k)
+ \end{equation*}
+ Podemos ver que isso é claramente um homomorfismo e que ao inserir um elemento que gera o ideal $I_C$ $\rho'(v \otimes v-Q(v))=\rho(v)^2-\rho(Q(v))=0$. Então, $I_C \subset \ker \rho'$. Assim podemos buscar o espaço quociente dado por $T(V)\slash \ker \rho'$ Definindo a projeção $\pi(x)=[x]$ que será a nossa aplicação de clifford e a aplicação $\phi: T(V)\slash \ker \rho' \to \mathcal{B}$ da seguinte forma:
+ 
+ \begin{equation*}
+ 	\phi([x])=\rho'(x)
+ \end{equation*}
+ 
+ Esse mapa é um homomorfismo, pois
+ 
+ \begin{align*}
+ 	\phi([x][y])=\phi([x \otimes y])=\rho'(x)\rho'(y)=\phi([x])\phi([y])
+ \end{align*}
+ 
+ Agora ao restringir o homomorfismo somente a álgebra de clifford temos que
+ 
+ $\phi \circ \gamma=\rho$. Então, de fato ela é universal
+ 
+ \subsection{Considerações}
+ 
+ Seja $\mathcal{B}=\{e_1 \dots e_n\}$ uma base ortonormal em $V$ temos que 
+ 
+ \begin{equation*}
+ 	e_ie_j=e_i=e_i \wedge e_j+ \delta_{ij}
+ \end{equation*}
+ Como é uma base e sabemos que a dimensão será dada novamente por $2^{\dim V}$ temos que a álgebra exterior ou a de Grassmann possuem um isomorfismo de espaços vetoriais com a álgebra de clifford $\mathcal{C}\ell(V,g)$
+ 
+ Definindo, $\projp{}{p}: \mathcal{C}\ell(V,g) \to \Wedge_p(V)$ usualmente
+ 
+ Seja $g$ uma forma bilinear simétrica em $\mathbb{R}^n$ com assinatura $(p,q)$, de modo que se temos uma base ortonormal para $v=v^ie_i$:
+ 
+ \begin{equation*}
+ 	g(v,v)=(v^1)^2+\dots +(v^p)^2-(v^{p+1})^2 \dots -(v^{n})^2=\sum_{i=1}^{p} (v^i)^2- \sum_{i=p+1}^{n} (v^i)^2
+ \end{equation*}
+ 
+ Denotando a álgebra de clifford desse espaço quadrático como sendo $\mathcal{C}\ell_{p,q}$. Podemos definir também o centro da álgebra dado por:
+ 
+ \begin{equation*}
+ 	Cen(\mathcal{C}\ell_{p,q})=\{A \in \mathcal{C}\ell_{p,q}; AB=BA, \forall B \in \mathcal{C}\ell_{p,q} \}
+ \end{equation*}
+ 
+ Agora vejamos os elementos que pertencem ao centro, seja $A= \sum_{p=1}^{n}\projp{A}{p}$. Como cada elemento $\projp{A}{p} \in \Wedge_p(V)$ e sabemos que 
+ \begin{equation*}
+ 	A_{[p]}=\frac{1}{p!}\sum_{i_1,i_2 \dots i_p=1}^{n} a^{i_1,i_2 \dots i_p}e_{i_1,i_2 \dots i_p}
+ \end{equation*}
+ 
+ Logo, um multivetor $A$ é dado por:
+ 
+ \begin{equation*}
+ 	A= \sum_{p=1}^{n}\frac{1}{p!}\sum_{i_1,i_2 \dots i_p=1}^{n}a^{i_1,i_2 \dots i_p}e_{i_1,i_2 \dots i_p}
+ \end{equation*}
+ 
+ Fazendo a restrição usual para não ser necessário o fatorial temos que
+ \begin{equation*}
+ 	A= \sum_{p=1}^{n}\sum_{i_1<i_2 <\dots <i_p=1}^{n}a^{i_1,i_2 \dots i_p}e_{i_1,i_2 \dots i_p}
+ \end{equation*}
+ Então, sendo um multivetor $B$ dado da mesma forma temos que
+ 
+ \begin{align*}
+ 	AB&=\sum_{p=1}^{n}\sum_{i_1<i_2 <\dots <i_p=1}^{n}a^{i_1,i_2 \dots i_p}e_{i_1,i_2 \dots i_q}\sum_{q=1}^{n}\sum_{j_1<j_2 <\dots <j_q=1}^{n}b^{j_1,j_2 \dots j_q}e_{j_1,j_2 \dots j_q8}\\&
+ 	=\sum_{p,q=1}^{n}\sum_{j_1<j_2 <\dots <j_p=1}^{n}\sum_{i_1<i_2 <\dots <i_p=1}^{n}a^{i_1,i_2 \dots i_p}b^{j_1,j_2 \dots j_q}e_{i_1,i_2 \dots i_p}e_{j_1,j_2 \dots j_q}
+ \end{align*}
+ A condição para com que eles comutem é que
+ 
+ \begin{equation*}
+e_{i_1,i_2 \dots i_p}e_{j_1,j_2 \dots j_q}=e_{j_1,j_2 \dots j_q} e_{i_1,i_2 \dots i_p}
+ \end{equation*}
+ 
+ Agora para isso analisamos o seguinte, caso nenhum dos índices coincida, isto é $J \cap I= \emptyset$ temos que precisamos realizar $q$ permutações então
+ \begin{equation*}
+ 	e_{i_1,i_2 \dots i_p}e_{j_1,j_2 \dots j_q}=(-1)^qe_{j_1,j_2 \dots j_q} e_{i_1,i_2 \dots i_p}
+ \end{equation*}
+ 
+ So vale se q for par ou 0 então os elementos da álgebra que sempre pertencem ao centro é os escalares. se q for par temos que os elementos de grau 2 sempre anticomutam pois, entramos no caso em que $i \in J$ assim precisamos realizar $q-1$ permutações 
+ 
+ 
+ \begin{equation*}
+ 	e_{i_1,i_2 \dots i_p}e_{j_1,j_2 \dots j_q}=(-1)^{q-1}e_{j_1,j_2 \dots j_q} e_{i_1,i_2 \dots i_p}
+ \end{equation*}
+ 
+ Então, para satisfazer é necessário que $q-1$ seja par então $q$ tem que ser impar temos ainda que os escalares satisfazem essa relação, pois eles não possuem índice então por vacuidade valem, agora os outros vemos que os pseudoescalares valem se $n=2k-1$ então temos que o Centro é composto apenas pelos escalares se o espaço possuir dimensão par, e será composto adicionando os pseudoescalares se a dimensão for impar.
+ 
+ 
+ Temos a involução graduada dada por 
+ \begin{equation*}
+ 	\hat{A}_{[p]}=(-1)^pA_{[p]}
+ \end{equation*}
+
+Para a reversão temos que
+
+
+\begin{equation*}
+	(A_{[p]} B_{[q]})\tilde .=\Tilde{B}_{[q]}\Tilde{A}_{[p]}
+\end{equation*}
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 

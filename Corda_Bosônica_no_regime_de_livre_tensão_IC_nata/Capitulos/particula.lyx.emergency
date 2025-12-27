@@ -1,0 +1,709 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass article
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+Partindo do formalismo relativístico de um sistema físico,
+ isto é,
+ o formalismo que descrevem suficientemente bem sistemas que possuem velocidades relativas próximas ao da luz,
+ tem-se que o comprimento de arco do espaço-tempo na relatividade é dado por:
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+\Delta s^{2}=-c^{2}\Delta t^{2}+\Delta x^{2}+\Delta y^{2}+\Delta z^{2}
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora olhando no seguinte sentido,
+ os vetores que pertencem a esse espaço são ditos de quadrivetores ou 4-vetores.
+ Por construção esse espaço tem dimensão 4,
+ seja então 
+\begin_inset Formula $x\in\mathrm{M}$
+\end_inset
+
+ esse vetor possui componentes três componentes espaciais e uma temporal.
+ O comprimento de arco também é dito de norma do vetor e então mudando um pouco a notação temos que a equação anterior pode ser também entendida como 
+\begin_inset Formula 
+\begin{equation}
+\norm{x}_{M}^{2}:=-c^{2}t^{2}+\sum_{i}(x^{i})^{2}
+\end{equation}
+
+\end_inset
+
+Os pontos do espaço-tempo são chamados de eventos e as equações acima são também chamadas de intervalo espaço-temporal.
+ Antes de analisar essa 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+"
+\end_layout
+
+\end_inset
+
+norma
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+"
+\end_layout
+
+\end_inset
+
+ eu irei definir uma semi-norma.
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+begin{definition}
+\end_layout
+
+\end_inset
+
+ Seja 
+\begin_inset Formula $\mathrm{M}$
+\end_inset
+
+ um espaço vetorial e 
+\begin_inset Formula $x,y\in\mathrm{M}$
+\end_inset
+
+,
+ a função 
+\begin_inset Formula $\norm{\cdot}:M\to\mathbb{R}$
+\end_inset
+
+ tal que,
+ satisfaça as seguintes propriedades é chamada de semi-norma.
+\end_layout
+
+\begin_layout Standard
+[label=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+roman*
+\end_layout
+
+\end_inset
+
+)] 
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\norm{x+y}\leq\norm{x}+\norm{y},\quad\forall x,y\in\mathrm{M}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\norm{ax}=|a|\norm{x},\quad\forall x\in\mathrm{M},a\in\mathbb{R}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Enumerate
+\begin_inset Formula $\norm{x}\geq0,\quad\forall x\in\mathrm{M}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+end{definition}
+\end_layout
+
+\end_inset
+
+ A diferença na definição dessa semi-norma é que podemos ter vetores que não são vetores nulos e que possuem uma norma nula,
+ temos que a condição necessária e suficiente é 
+\begin_inset Formula 
+\begin{eqnarray}
+\sum_{i}(x^{i})^{2}=c^{2}t^{2}\iff\norm{v}=c
+\end{eqnarray}
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+Então temos que vetores que possuem um intervalo espaço-temporal nulo,
+ se e somente se,
+ os objetos definidos no espaço físico possuírem uma velocidade relativa igual a velocidade da luz no vácuo.
+ Porém,
+ o único objeto que pode possuir essa velocidade é a própria luz,
+ então vetores desse tipo são ditos vetores do tipo luz.
+ Por isso,
+ temos que essa 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+"
+\end_layout
+
+\end_inset
+
+norma
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+"
+\end_layout
+
+\end_inset
+
+ é uma semi-norma,
+ agora partirei para uma abordagem mais geral que conseguirei classificar mais dois tipos de vetores.
+\end_layout
+
+\begin_layout Standard
+Agora definindo o espaço o que será chamado de espaço dual,
+ 
+\begin_inset Formula 
+\[
+V^{*}=\{f:V\to\mathbb{R};\text{\ensuremath{f} é linear}\}
+\]
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Seus elementos possuem diversos nomes:
+ covetores,
+ funcionais lineares,
+ 1-formas,
+ etc e possuem uma base 
+\begin_inset Formula $\{dx^{\mu}\}$
+\end_inset
+
+.
+ Dessa forma,
+ definirei a seguir mais um objeto.
+ Uma transformação multilinear,
+ definida por 
+\begin_inset Formula $T:(V)^{p}\times(V^{*})^{q}$
+\end_inset
+
+ é dito um tensor tipo 
+\begin_inset Formula $(p,q)$
+\end_inset
+
+.
+ Temos as seguintes nomenclaturas.
+\end_layout
+
+\begin_layout Standard
+[label=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+roman*
+\end_layout
+
+\end_inset
+
+)] 
+\end_layout
+
+\begin_layout Enumerate
+Um tensor do tipo 
+\begin_inset Formula $(p,0)$
+\end_inset
+
+ é dito um tensor contravariante 
+\end_layout
+
+\begin_layout Enumerate
+Um tensor do tipo 
+\begin_inset Formula $(0,q)$
+\end_inset
+
+ é dito um tensor covariante 
+\end_layout
+
+\begin_layout Enumerate
+Um tensor do tipo 
+\begin_inset Formula $(p,q)$
+\end_inset
+
+ não nulos é um tensor misto 
+\end_layout
+
+\begin_layout Standard
+O espaço dos tensores 
+\begin_inset Formula $(p,q)$
+\end_inset
+
+ é denotado por 
+\begin_inset Formula $\mathcal{T}_{q}^{p}$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Não irei entrar muito em detalhes em como obter o resultado a seguir entretanto,
+ é visível que podemos encarar essa semi-norma quadrada como uma aplicação bilinear no mesmo 
+\begin_inset Formula $x$
+\end_inset
+
+.
+ Essa aplicação será uma generalização do produto interno e a função responsável será então um tensor 
+\begin_inset Formula $\eta:M\times M\to\mathbb{R}$
+\end_inset
+
+ dito tensor métrico,
+ em particular,
+ tensor métrico de Minkowski
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{equation}
+x^{2}:=\norm{x}^{2}=\eta(x,x):=\sum_{ij}\eta_{\mu\nu}x^{\mu}x^{\nu}
+\end{equation}
+
+\end_inset
+
+Adotando a convenção de einstein e notação covariante temos que 
+\begin_inset Formula $x^{2}=\eta_{\mu\nu}x^{\mu}x^{\nu}=x^{\mu}x_{\mu}$
+\end_inset
+
+.
+ Aplicando os vetores da base canônica obtemos as componentes do tensor 
+\begin_inset Formula $\eta$
+\end_inset
+
+ e pode ser representado por uma matriz 
+\begin_inset Formula $4x4$
+\end_inset
+
+ diagonal.
+ 
+\begin_inset Formula 
+\begin{equation}
+\eta_{\mu\nu}=\begin{pmatrix}-1 & 0 & 0 & 0\\
+0 & 1 & 0 & 0\\
+0 & 0 & 1 & 0\\
+0 & 0 & 0 & 1
+\end{pmatrix}
+\end{equation}
+
+\end_inset
+
+Essa matriz está diagonalizada e portanto seus autovalores são seus elementos da diagonal vemos que ela possui a assinatura 
+\begin_inset Formula $(-,+,+,+)$
+\end_inset
+
+ essa assinatura que irei adotar nesse texto também pode construir a relatividade utilizando a assinatura 
+\begin_inset Formula $(+,-,-,-)$
+\end_inset
+
+.
+ Agora podemos ver que temos vetores que essa aplicação será positiva ou negativa,
+ vetores do primeiro caso são ditos tipo tempo a respeito a métrica 
+\begin_inset Formula $\eta$
+\end_inset
+
+ e no segundo caso são ditos tipo espaço a respeito a métrica 
+\begin_inset Formula $\eta$
+\end_inset
+
+.
+ 
+\begin_inset Newpage newpage
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora que foi definido alguns objetos relevantes,
+ é de interesse finalmente definir a ação da partícula livre,
+ o trajeto espaço-temporal somente pode possuir vetores tangentes do tipo tempo,
+ pois assim é mantido a causalidade.
+ E ressalto que dotarei os sistemas naturais de medida então 
+\begin_inset Formula $c=1$
+\end_inset
+
+.
+ A ação é definida como 
+\begin_inset Formula 
+\begin{equation}
+S=\alpha\int ds=\alpha\int\sqrt{-\eta(\dot{x},\dot{x})}d\tau
+\end{equation}
+
+\end_inset
+
+Sendo que,
+ 
+\begin_inset Formula $\tau$
+\end_inset
+
+ é um parâmetro arbitrário e 
+\begin_inset Formula $\alpha$
+\end_inset
+
+ uma constante a definir.
+ Temos que como objetivo por enquanto,
+ obter essa constante que será escrevendo essa lagrangiana em termos da 3-velocidade e realizar uma aproximação para o caso não relativístico conhecido.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+S=\alpha\int(\dot{t}^{2}(1-v^{2}))^{1/2}d\tau=\int\alpha(1-v^{2})^{1/2}dt
+\end{eqnarray}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Então,
+ 
+\begin_inset Formula 
+\begin{eqnarray}
+L(x,\dot{x},t)_{pp}=\alpha(1-v^{2})^{1/2}\approx\alpha(1-\frac{1}{2}v^{2})\sim-\frac{\alpha v^{2}}{2}=L=\frac{1}{2}mv^{2}
+\end{eqnarray}
+
+\end_inset
+
+Onde o simbolo 
+\begin_inset Formula $\sim$
+\end_inset
+
+ denota a equivalência entre as Lagrangianas.
+\end_layout
+
+\begin_layout Standard
+Comparando os termos teremos que 
+\begin_inset Formula $\alpha=-m$
+\end_inset
+
+,
+ vemos que esse termo então é o termo massivo da ação.
+ Então a lagrangiana relativística para uma partícula pontual livre é dada por:
+ 
+\begin_inset Formula 
+\begin{equation}
+L=-m\sqrt{-\eta(\dot{x},\dot{x})}=-m\sqrt{-\dot{x}^{\mu}\dot{x}_{\mu}}
+\end{equation}
+
+\end_inset
+
+Dessa forma,
+ com a nossa lagrangiana preparada estamos prontos para analisarmos alguns pontos,
+ primeiro irei obter a sua hamiltoniana.
+ Definida por 
+\begin_inset Formula $H=p_{\mu}\dot{x}^{\mu}-L$
+\end_inset
+
+ e onde 
+\begin_inset Formula $p_{\mu}=\pdv{L}{\dot{x}^{\mu}}$
+\end_inset
+
+.
+ Então teremos que:
+ Então o quadrimomento é dado por
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray*}
+p_{\mu}=\frac{m\dot{x}_{\mu}}{\sqrt{-\dot{x}^{2}}}
+\end{eqnarray*}
+
+\end_inset
+
+Vejamos que se derivarmos em relação a 
+\begin_inset Formula $\dot{x}^{\nu}$
+\end_inset
+
+ obtêm-se
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray*}
+\pdv{p_{\mu}}{\dot{x}^{\nu}}=m\qty(\frac{\eta_{\mu\nu}}{(-\dot{x})^{\frac{1}{2}}}+\frac{\dot{x}_{\mu}\dot{x}_{\nu}}{(-\dot{x}^{2})^{\frac{3}{2}}})=
+\end{eqnarray*}
+
+\end_inset
+
+Essa equação é justamente a hessiana da lagrangiana,
+ 
+\begin_inset Formula $W$
+\end_inset
+
+,
+ agora apliquemos ela em um vetor velocidade para vermos se possui 
+\begin_inset Formula $\det W=0$
+\end_inset
+
+.
+ Irei mostrar que seu núcleo é não vazio 
+\begin_inset Formula 
+\begin{eqnarray*}
+W\dot{x}=W_{\mu\nu}\dot{x}^{\nu}=m\qty(\frac{\dot{x}_{\mu}}{(-\dot{x})^{\frac{1}{2}}}-\frac{\dot{x}_{\mu}(-\dot{x})^{2}}{(-\dot{x}^{2})^{\frac{3}{2}}})=0
+\end{eqnarray*}
+
+\end_inset
+
+
+\begin_inset Newpage newpage
+\end_inset
+
+Então,
+ a nossa Hessiana não é injetora,
+ então vemos existe um subespaço no espaço de fase que possui imagem nula,
+ e isso define uma subvariedade de dimensão igual ao núcleo.
+ No nosso caso o núcleo possui dimensão 1 então teremos uma subvariedade associada,
+ isto é,
+ um vínculo,
+ esse vínculo é chamado de vinculo primário.
+ No nosso caso,
+ esse vinculo é:
+ 
+\begin_inset Formula 
+\begin{eqnarray}
+p^{2}=p_{\mu}p^{\mu}=\frac{m^{2}\dot{x}^{2}}{-\dot{x}^{2}}=-m^{2}\iff p^{2}+m^{2}=0\equiv\phi
+\end{eqnarray}
+
+\end_inset
+
+Então a nossa Hamiltoniana dita Hamiltoniana total será então 
+\begin_inset Formula 
+\[
+H=H_{canon}+H_{\phi}
+\]
+
+\end_inset
+
+Sendo que,
+ 
+\begin_inset Formula 
+\begin{align}
+H_{canon} & =\frac{mx^{2}}{\sqrt{-\dot{x}^{2}}}+m\sqrt{-\dot{x}^{2}}=0\nonumber \\
+H_{\phi} & =\frac{e(\tau)}{2}\phi
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Sendo que o fator 2 foi inserido por conveniência,
+ calculando os parenteses de Poisson obtém-se.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{align}
+\dot{x}^{\mu}=\poissonbracket{x^{\mu}}{H}=\pdv{H}{p_{\mu}}=\frac{e}{2}\pdv{G}{p_{\mu}}=\frac{e}{2}p^{\mu}\\
+\dot{p}^{\mu}=\poissonbracket{p^{\mu}}{H}=\pdv{H}{x^{\mu}}=0\iff p^{\mu}=const
+\end{align}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Essas duas equações geram a solução da partícula livre.
+ Integrando a primeira delas e utilizando o fato que 
+\begin_inset Formula $p^{\mu}=const$
+\end_inset
+
+ temos que 
+\begin_inset Formula 
+\begin{equation}
+x^{\mu}(\tau)=\frac{p^{\mu}}{2}\int e(\tau)d\tau
+\end{equation}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Agora podemos realizar novamente uma transformada de Legendre e obter uma nova lagrangiana dependente do multiplicador de Lagrange.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Formula 
+\begin{eqnarray}
+L(x^{\mu},\dot{x}^{\mu},e,\tau)=p_{\mu}\dot{x}^{\mu}-H=\frac{1}{2e}\dot{x}^{2}-e(\frac{x^{2}}{4e^{2}}+m^{2})\implies\\
+L(x^{\mu},\dot{x}^{\mu},e,\tau)=\frac{1}{2e}(\eta_{\mu\nu}\dot{x}^{\mu}\dot{x}^{\nu}+e^{2}m^{2})
+\end{eqnarray}
+
+\end_inset
+
+Essa lagrangiana é chamada de lagrangiana de Polyakov da partícula livre.
+ Essa ação continua sendo invariante por Poincaré e por reparametrização.
+ Seja 
+\begin_inset Formula $x'^{\mu}=\Lambda_{\nu}^{\mu}x^{v}+a^{\mu}$
+\end_inset
+
+ atuação do grupo de Poincaré nas coordenadas do espaço-tempo.
+ 
+\begin_inset Formula 
+\begin{align*}
+S[x'] & =\int d\tau\sqrt{\eta_{\mu\nu}\Lambda_{\alpha}^{\mu}\Lambda_{\beta}^{\nu}\dot{x}^{\alpha}\dot{x}^{\beta}}=\int d\tau\sqrt{\eta_{\alpha\beta}\dot{x}^{\alpha}\dot{x}^{\beta}}=S[x]\\
+S[x] & =\int d\tau'\sqrt{\eta_{\mu\nu}\dot{x}^{\alpha}\dot{x}^{\beta}}=\int d\tau\dv{\tau'}{\tau}\dv{\tau}{\tau'}\sqrt{\eta_{\alpha\beta}\dv{x}{\tau}^{\alpha}\dv{x}{\tau}^{\beta}}=S[x]
+\end{align*}
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Portanto,
+ a Ação de Polyakov da partícula relativística possui simetria por Poincaré e também por reparametrização,
+ essa última é uma simetria de calibre que está diretamente relacionado alguma redundância nas variáveis do sistema podemos dizer que temos variáveis que não são verdadeiramente físicas.
+ As ações construídas neste texto irão possuir essa invariância,
+ porém é possível fixar o calibre e seu sistema deixará de pertencer ao grupo de simetria.
+\end_layout
+
+\begin_layout Standard
+
+\color red
+Indicar a bibliografia utilizada!
+
+\color inherit
+ 
+\color blue
+Pensei em por uma secção de referencias
+\color inherit
+ 
+\end_layout
+
+\end_body
+\end_document

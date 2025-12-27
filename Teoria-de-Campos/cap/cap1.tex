@@ -1,0 +1,94 @@
+No espaço de Minkowski $\mathcal{M}=\mathbb{R}^{1.3}$, podemos definir o funcional ação da seguinte forma:
+
+\begin{equation*}
+	S[x]=\int_{\tau_1}^{\tau_2} d\tau L(x,\dot{x},\tau)
+\end{equation*}
+
+Mas podemos, definir que a própria lagrangiana é um funcional dependente de um kernel dito densidade de lagrangiana ,$\cL(\phi,\p_\mu \phi,\p_{\mu_1} \p_{\mu_2} \phi \dots,\p_{\mu_1} \p_{\mu_2} \dots \p_{\mu_n} \phi )$ Assim, a ação $S$ agora é um funcional que depende diretamente dessas funções que dependem das coordenadas do espaço-tempo, essas funções são ditas campos. Então a nossa ação se torna. 
+
+\begin{equation*}
+	S[\phi]=\int_\Omega d^4 x \cL(\phi,\p_\mu \phi,\p_{\mu_1} \p_{\mu_2} \phi \dots,\p_{\mu_1} \p_{\mu_2} \dots \p_{\mu_n} \phi )
+\end{equation*}
+Onde, $\Omega$ é o domínio da integração
+Para que a integral seja convergente é necessário que a densidade de lagrangiana no limite pro infinito seja nula. Entretanto, na maioria dos casos basta que os campos sejam nulos no infinito, ou quando o domínio é todo o espaço é necessário que os campos decaiam em tempos muito longos.
+
+Seja então, uma transformação nesses campos dada por $\phi'=f(\phi)$ expandindo em Taylor temos que $\phi'=\phi+\p f (\phi)$ E podemos denotar essa diferença sendo $\delta \phi$. Essa transformação é dita a transformação interna infinitesimal dos campos. Estamos interessados em buscar como o funcional $S$ varia com respeito a mudanças nos campos. Então, defini-se a derivada funcional, podendo ser vista como uma definição ala Frechet, como sendo.
+
+\begin{equation*}
+	 \lim_{\epsilon \to 0}\frac{||S[\phi+\delta \phi]-S[\phi]-\epsilon\mathcal{D}\phi||}{\epsilon} =0
+\end{equation*}
+
+Essa condição é devida a Frechet e é comum na definição formal de derivadas em espaços de Banach, como estamos lidando com um espaço de funções a priori um espaço de Hilbert parece ser necessário ter esse tipo de cautela. Entretanto, essa condição de diferenciabilidade é muito forte e temos que a definição da derivada de Gateux, sendo dada de forma similar, entretanto, não depende da norma do espaço. Essa é variação do funcional que será usada.
+
+\begin{equation*}
+	\delta S_{\delta \phi}[\phi]=\lim_{\epsilon \to 0} \frac{S[\phi+\delta \phi]-S[\phi]}{\epsilon}
+\end{equation*}
+
+Vemos que ao fazer isso, podemos ter de forma genérica o seguinte,
+
+\begin{equation*}
+	\delta_{\delta \phi} S[\phi]=\int_\Omega d^4x \fd{S}{\phi}\delta \phi
+\end{equation*}
+
+Essas variações são arbitrárias e a condição para que a variação da ação seja nula basta que o integrando seja nulo. Uma condição usual para o cálculo das variações. Agora, considerando uma densidade de lagrangiana que depende ate a primeira derivada dos campos. E impondo as seguintes condições de fronteira,  $\phi(x)|_{\sigma_1}=\phi_1;\phi(x)|_{\sigma_2}=\phi_2$. Impomos que as variações dos campos sejam nulas no contorno, para isso elas são nulas no infinito. Agora irei mostrar a primeira variação do funcional com respeito a uma variação do campo $\delta_{\delta \phi}S\equiv \delta S$.
+
+\begin{align*}
+	\delta S[\phi]&=\int_\Omega d^4x \{\pdv{\cL}{\phi} \delta \phi+ \pdv{\cL}{(\p_\mu \phi)}\p_\mu \phi\}
+	\\=&\int_\Omega d^4x [\pdv{\cL}{\phi} -\p_\mu \pdv{\cL}{(\p_\mu \phi)}]\delta \phi+ \int_{\p \Omega} d\sigma_\mu \pdv{\cL}{(\p_\mu \phi)}\delta \phi
+	\\&=\int_\Omega d^4x [\pdv{\cL}{\phi} -\p_\mu \pdv{\cL}{(\p_\mu \phi)}]\delta \phi
+\end{align*} 
+
+Então, teremos que
+
+\begin{equation*}
+	\fd{S}{\phi}=\pdv{\cL}{\phi} -\p_\mu \pdv{\cL}{(\p_\mu \phi)}=0
+\end{equation*}
+
+\subsection{Simetrias Globais}
+Seja as transformações infinitesimais tanto do espaço-tempo, quanto dos campos, uma transformação é dita de \underline{simetria} se possui a seguinte característica.
+\begin{equation*}
+	S[\phi]=S'[\phi']
+\end{equation*}
+Definimos que a variação total dos campos será dada por uma transformação interna ( transformações no campo) e uma transformação externa (coordenadas do espaço tempo). Lidarei explicitamente com um campo com componentes.
+
+\begin{align*}
+	\phi'^i(x+\delta x)&=\phi'^i(x)+\p_\mu \phi'^i(x)\delta x^\mu
+	\\&=\phi(x)+\delta \phi^i+\p_\mu(\phi^i(x)+\delta \phi^i)\delta x^\mu
+	\\&=\phi(x)+\delta \phi^i+(\p_\mu \phi^i )\delta)x^\mu
+\end{align*}
+
+Então, agora podemos definir a variação total por:
+
+\begin{align*}
+	\Delta \phi:=\phi'^i(x')-\phi(x)=Y^i_I \xi^I
+	+\p_\mu \phi^i(x)X^\mu_I \xi^I 
+\end{align*}
+
+\subsection{Teorema de Noether}
+
+\begin{theorem}
+	N parâmetros contínuos de uma simetria correspondem a N invariantes dinâmicos
+\end{theorem}
+	O leitor demonstra facilmente, lembre se de usar a aproximação do determinante com o traço e basta
+	
+As conclusões são que  ao denotar $\delta x^\mu=X^\mu_I \xi^I;\delta \phi^\mu=Y^\mu_I \xi^I$
+Teremos que a seguinte quantidade respeita uma lei de conservação
+
+\begin{equation*}
+	j^\mu_I=\pdv{\cL}{(\p_\mu \phi^i)}Y^i_I+\cL X^\mu_I
+\end{equation*}
+
+$X,Y$ são os geradores das transformações, também podemos relacionar essa estrutura com álgebras de lie e portanto um Grupo de Lie,
+
+Uma quase-simetria é semelhante a simetria, e é mais fraca que a simetria e é definida como a seguir.
+
+o Argumento, por de tras das variações serem dadas dessa maneira é muito razoável. 
+
+\begin{equation*}
+	\delta S[\phi]=\int d^4x \p_\mu K^\mu
+\end{equation*}
+Simplesmente entra um termo adicional na corrente
+
+\begin{equation*}
+		j^\mu_I=\pdv{\cL}{(\p_\mu \phi^i)}Y^i_I+\cL X^\mu_I-K^\mu
+\end{equation*}

@@ -1,0 +1,76 @@
+\begin{definicao}[Grupo]
+	Seja $G$ um conjunto, e a justaposição uma relação entre dois elementos do conjunto, esse par é dito um grupo se satisfazer as seguintes propriedades
+	\begin{enumerate}
+		\item $\forall g_1,g_2,g_3 \in G ; g_1g_2=g_3$
+		\item $\exists e \in G ;\forall g \in G, eg=ge=g $
+		\item $\forall g \in G,\exists g^{-1} ; gg^{-1}=e=g^{-1}g$	
+		\item $\forall g,h,l \in G; (gh)l=g(hl)$
+	\end{enumerate}
+\end{definicao}
+
+Temos alguns exercícios que vale demonstrar que são:
+\begin{enumerate}
+	\item Mostrar que a identidade do grupo é única.
+	\item Mostrar que a inversa dos elementos é única.
+	\item Mostrar que ao redefinir o axioma 3 e 4 por: Existe uma identidade a direita( esquerda)e existe uma inversa a direita(esquerda) a definição de grupo é equivalente ao dada no texto.
+\end{enumerate}
+\begin{definicao}
+	Seja $G,G'$ dois grupos, o mapa $\phi \to G \to G'$ é dito um homomorfismo se $\forall g,h \in G,\ \phi(gh)=\phi(g)\phi(h)$
+\end{definicao}
+Onde que a justaposição na última igualdade é o produto no grupo $G'$
+\begin{definicao}
+	Seja $G,G'$ dois grupos, o mapa $\phi: G \to G'$ é dito um isomorfismo entre grupos se ele é um homomorfismo e aplicação bijetora
+\end{definicao}
+
+Grupos que existem um isomorfismo entre si é dito que eles são isomorfos. 
+\begin{definicao}
+	Seja $G$ um grupo, o mapa $\phi: G \to G$ é dito um automorfismo entre grupo se ele é um homomorfismo e aplicação bijetora
+\end{definicao}
+
+\begin{definicao}[Subgrupo]
+	Um conjunto $H \subset G$ de um grupo é dito um subgrupo de $G$ se $\forall h_1,h_2 \in H ; h_1h_2 \in H$ sendo que a jusposição é a operação do grupo $G$ restrita ao conjunto $H$
+\end{definicao}
+
+\begin{definicao}
+	O produto cartesiano $G,G'$ com as operações $(g_1,g'_1) \cdot (g_2,g'_2):=(g_1g_2,g'_1g'_2)$ é um grupo e esse produto é dito produto direto entre o grupo $G$ e $G'$
+\end{definicao}
+
+Se $H$ for um subconjunto próprio de $G$ então ele é dito um subgrupo próprio do grupo $G$
+
+A cardinalidade de um grupo é dada pela quantidade de elementos que o constituem e é denotado por $|G|$.
+
+\subsection{Cosets}
+Seja $G$ um grupo e $H$ um subgrupo de $G$, podemos definir uma relação de equivalência em $G$ dada por $x \sim y \iff g^{-1}g_2=h \in H$. Com essa relação de equivalência podemos tomar o conjunto e todas as classes de equivalência de G por essa relação sendo denotado por $(G\slash H)_l$. Esse conjunto é denominado left coset de $G$ por $H$. Podemos definir uma aplicação sobrejetora dos elementos ao seu coset, como é bem sabido esse conjunto é o conjunto quociente. Podemos identificar uma classe de equivalência $[g]_l=gH:=\{gh; h \in H\}$. De fato, como um elemento pertence a classe de equivalência de $g$ se e somente se $g^{-1}g'=h \iff g'=gh$ . Como isso é uma equivalência, temos que esses conjuntos são os mesmos.
+
+Pode-se definir analogamente um coset a direita .
+\begin{teorema}[Teorema de Lagrange]
+	Um grupo finito de ordem N $G$ possui um subgrupo de ordem $m$ então $N=km$ onde k é um numero inteiro
+\end{teorema}
+\begin{proof}
+	Seja $H$ um subgrupo de ordem $m$ sabemos que se operar $gh \notin H$, pois se fosse teriamos que $g \in H$ que não valeria, então ao tomar o coset a esquerda e como é sabido que $[g] \cap [g']= \emptyset$ para $g \neq g'$ e que não sejam equivalentes, temos que podemos realizar o coset com todos os elementos do grupo $G$ ja que são finitos e existem N deles temos que ao unir todos os cossets temos que será o grupo todo então
+	$|G|=km$
+\end{proof}
+\newpage
+\subsection{Subgrupos Normais e o Grupo Quociente}
+Seja $G$ um grupo. Um subgrupo $N$ é dito ser um subgrupo normal se $gng^{-1} \in N; \forall g \in G, \forall n \in N$. Todo grupo possui ao menos dois subgrupos normais que são os triviais um grupo que possui subgrupos normais sejam apenas os triviais são ditos \underline{grupos simples}
+
+
+\subsection{Centro e Centralizador}
+\begin{definicao}
+Seja um $G$ um grupo. O conjunto dos elementos de $G$ que tem a propriedade de comutarem com \underline{todos} os elementos de $G$ é denominado como sendo o \underline{centro} do grupo $G$ e é denotado por $Cen(G)$ ou por $\mathbf{Z}(G)$. Em simbolos temos que
+
+\begin{equation}
+	Cen(G):=\{h \in G | hg=gh \forall g \in G\}
+\end{equation}
+
+\end{definicao}
+
+O centro de um grupo é um subgrupo normal. O grupo quociente dado por $P(G):= G\slash Cen(G)$
+é dito o grupo projetivo associado a $G$.
+
+\subsection{Produto Direto e o Produto Semidireto de Grupos}
+
+Se $G,H$ são dois grupos, podemos definir o produto cartesiano dos dois conjuntos e definir o produto dos pares ordenados de forma pontual, 
+Então, $ z_1,z_2 \in (G \times H, \cdot) \implies z_1 \cdot z_2:=(g_1g_2,h_1h_2)$ 
+
+Esse produto é denominado produto direto de $G$ e $H$ também é dito ser a soma direta e denotado pelo simbolo $G \oplus H$

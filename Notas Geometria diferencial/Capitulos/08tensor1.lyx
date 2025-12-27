@@ -1,0 +1,717 @@
+#LyX file created by tex2lyx 2.4
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /home/nata/repo/LateX-notes/Notas Geometria diferencial/Capitulos/
+\textclass article
+\use_default_options false
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding default
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref false
+\papersize a4
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 0
+\use_package cancel 0
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date true
+\justification true
+\use_refstyle 0
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Subsection
+Espaços vetoriais
+\end_layout
+
+\begin_layout Standard
+Definição: Um corpo algébrico é uma tripla 
+\begin_inset Formula $(K,+, \vdot)$
+\end_inset
+
+, onde 
+\begin_inset Formula $K$
+\end_inset
+
+ é um conjunto 
+\begin_inset Formula $+,\vdot$
+\end_inset
+
+ são operações binárias, tal que 
+\begin_inset Formula $(K,+)$
+\end_inset
+
+ é um grupo abeliano e que a tripla 
+\begin_inset Formula $(K / \qty{0}, \cdot)$
+\end_inset
+
+ seja um grupo abeliano. E os mapas são distributivos.
+\end_layout
+
+\begin_layout Standard
+Definição: Seja 
+\begin_inset Formula $K$
+\end_inset
+
+ um corpo. Um 
+\begin_inset Formula $\text{K-espaço vetorial}$
+\end_inset
+
+ é uma tripla 
+\begin_inset Formula $(V,\oplus,\odot)$
+\end_inset
+
+ onde V é um conjunto e 
+\begin_inset Formula \begin{align*}
+	\oplus : V \times V \to V \\ 
+	\odot  : K \times V \to V 
+\end{align*}
+\end_inset
+
+Tal que, 
+\begin_inset Formula $(V,\oplus)$
+\end_inset
+
+ é um grupo abeliano e o mapa 
+\begin_inset Formula $\odot$
+\end_inset
+
+ é a acção do corpo sobre o grupo abeliano. 
+\end_layout
+
+\begin_deeper
+\begin_layout Standard
+[label=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+roman*
+\end_layout
+
+\end_inset
+
+)] 
+\end_layout
+
+\end_deeper
+\begin_layout Enumerate
+
+\begin_inset Formula $\forall \, \lambda \in K : \forall \, v,w \in V : \lambda\odot(v\oplus w)=(\lambda\odot v)\oplus (\lambda\odot w)$
+\end_inset
+
+; 
+\end_layout
+
+\begin_layout Enumerate
+
+\begin_inset Formula $\forall \, \lambda,\mu \in K : \forall \, v \in V : (\lambda+\mu)\odot v= (\lambda \odot v) \oplus (\mu \odot v)$
+\end_inset
+
+; 
+\end_layout
+
+\begin_layout Enumerate
+
+\begin_inset Formula $\forall \, \lambda,\mu \in K : \forall \, v \in V : (\lambda\cdot\mu)\odot v= \lambda \odot (\mu \odot v)$
+\end_inset
+
+; 
+\end_layout
+
+\begin_layout Enumerate
+
+\begin_inset Formula $\forall \, v \in V : 1\odot v = v$
+\end_inset
+
+. 
+\end_layout
+
+\begin_layout Standard
+Definição: Seja 
+\begin_inset Formula $(V, \oplus,\odot)$
+\end_inset
+
+ um espaço vetorial sobre 
+\begin_inset Formula $K$
+\end_inset
+
+ e seja 
+\begin_inset Formula $U \subseteq V$
+\end_inset
+
+ não vazio. Então é dito que 
+\begin_inset Formula $(U, \oplus_{U \times U},\odot_{K \times U})$
+\end_inset
+
+ é dito um subespaço de 
+\begin_inset Formula $(V, \oplus,\odot)$
+\end_inset
+
+ se: 
+\end_layout
+
+\begin_deeper
+\begin_layout Standard
+[label=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+roman*
+\end_layout
+
+\end_inset
+
+)] 
+\end_layout
+
+\end_deeper
+\begin_layout Enumerate
+
+\begin_inset Formula $ \forall \,u_1,u_2 \in U : u_1 \oplus u_2 \in U $
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Enumerate
+
+\begin_inset Formula $ \forall \lambda \in K :v \in U :  \lambda \odot v \in U$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Também é importante ressaltar que se possuirmos 
+\begin_inset Formula $n$
+\end_inset
+
+ espaços vetoriais sobre 
+\begin_inset Formula $K$
+\end_inset
+
+, podemos formar novos espaços vetoriais por um produto cartesiano dos seus conjuntos e definindo operações por suas componentes.
+\end_layout
+
+\begin_layout Standard
+Definição: Seja 
+\begin_inset Formula $(V, \oplus,\odot)$
+\end_inset
+
+ , 
+\begin_inset Formula $(W, \boxplus,\boxdot)$
+\end_inset
+
+ espaços vetoriais sobre um mesmo corpo 
+\begin_inset Formula $K$
+\end_inset
+
+ e seja 
+\begin_inset Formula $f: V \to W$
+\end_inset
+
+ um mapa, é dito que 
+\begin_inset Formula $f$
+\end_inset
+
+ é uma aplicação linear se para todo, 
+\begin_inset Formula $v_1,v_2 \in V $
+\end_inset
+
+ e para todo 
+\begin_inset Formula $\lambda \in K$
+\end_inset
+
+ 
+\begin_inset Formula \begin{equation*}
+ 		f((\lambda \odot v_1) \oplus v_2)= (\lambda \boxdot f(v_1)) \boxplus f(v_2)
+ 	\end{equation*}
+\end_inset
+
+E agora deixando de lado a notação rigorosa a respeito das operações do espaço vetorial, podemos escrever a equação de forma mais leve como 
+\begin_inset Formula $f( \lambda v_1 +v_2)=\lambda f(v_1)+f(v_2)$
+\end_inset
+
+ Definição: Uma aplicação linear bijetiva é chamada de isomorfismo linear entre espaços vetoriais. Dois espaços vetoriais são ditos isomorfos se existe um isomorfismo linear entre eles, escrevemos então 
+\begin_inset Formula $ V \cong_{vec} W$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definição: Seja V e W espaços vetoriais sobre um mesmo corpo 
+\begin_inset Formula $K$
+\end_inset
+
+ e defina o conjunto 
+\begin_inset Formula \begin{equation*}
+		\mathrm{Hom}(V,W):=\{ f| f:V\xrightarrow{\sim}W\}
+	\end{equation*}
+\end_inset
+
+Onde a seta com o til em cima significa que f é uma aplicação linear de V em W. E esse conjunto chamado de hom-set pode ser feito dele um espaço vetorial sobre um corpo 
+\begin_inset Formula $K$
+\end_inset
+
+ definindo: 
+\begin_inset Formula \begin{equation*}
+		\diamondplus: \mathrm{Hom}(V,W) \times \mathrm{Hom}(V,W) \to \mathrm{Hom}(V,W)
+	\end{equation*}
+\end_inset
+
+Onde, 
+\begin_inset Formula \begin{eqnarray*}
+		f \diamondplus g:V\to W \\		
+	\end{eqnarray*}
+\end_inset
+
+
+\begin_inset Formula \begin{equation*}
+		v \mapsto (f \diamondplus g)(v) := f(v)+g(v)
+	\end{equation*}
+\end_inset
+
+E o 
+\begin_inset Formula $\diamonddot$
+\end_inset
+
+ definido também usualmente.
+\end_layout
+
+\begin_layout Standard
+Definição : Seja 
+\begin_inset Formula $(V, \oplus,\odot)$
+\end_inset
+
+ um espaço vetorial, um endomorfismo de 
+\begin_inset Formula $V$
+\end_inset
+
+ é uma transformação linear 
+\begin_inset Formula $V \to V$
+\end_inset
+
+ Escrevemos que 
+\begin_inset Formula $\mathrm{End}(V):=\mathrm{Hom}(V,V)$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definição : Seja V um espaço vetorial, um automorfismo de V é um isomorfismo linear 
+\begin_inset Formula $V \to V$
+\end_inset
+
+. Escrevemos que 
+\begin_inset Formula $\mathrm{Aut}(V):= \qty{ f \in \mathrm{End}(V) \, | \, f \text{ é um isomorfismo}}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definição: Seja V um espaço vetorial sobre um corpo 
+\begin_inset Formula $K$
+\end_inset
+
+ . O espaço vetorial dual de V é 
+\begin_inset Formula \begin{equation*}
+		V^*:= \Hom{(V,K)}
+	\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Subsection
+Tensores e Espaço tensorial
+\end_layout
+
+\begin_layout Standard
+Definição Seja V e W espaços vetoriais sobre um corpo K, Um mapa 
+\begin_inset Formula $f: V \times W \to K$
+\end_inset
+
+ é dito ser bilinear se 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\forall \, w\in W:\forall \, v_1,v_2\in V: \forall \,\lambda \in K : f(\lambda v_1+v_2,w)=\lambda f(v_1,w)+f(v_2,w)$
+\end_inset
+
+; 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\forall \, v\in V:\forall \, w_1,w_2\in W: \forall \,\lambda \in K : f(v,\lambda w_1+w_2)=\lambda f(v,w_1)+f(v,w_2)$
+\end_inset
+
+; 
+\end_layout
+
+\begin_layout Standard
+Definição : Seja 
+\begin_inset Formula $V$
+\end_inset
+
+ um espaço vetorial sobre K. Um 
+\begin_inset Formula $(p,q)$
+\end_inset
+
+-tensor 
+\begin_inset Formula $T$
+\end_inset
+
+ é um mapa multilinear 
+\begin_inset Formula \begin{equation*}
+		T : \underbrace{V^* \times  \dots \times V^*}_{p  \text{ cópias}} \times \underbrace{V \times \dots \times V }_{q \text{ cópias}}\to K
+	\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Dizemos que
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+		T^p_q V:= \underbrace{V^* \otimes  \dots \otimes V^*}_{p  \text{ cópias}} \otimes \underbrace{V \otimes \dots \otimes V }_{q \text{ cópias}}:=\qty{T \,| \, T \, (p,q)\text{-tensor em } V}
+	\end{equation*}
+\end_inset
+
+Definição: Um tensor tipo 
+\begin_inset Formula $(p,0)$
+\end_inset
+
+ é dito tensor 
+\begin_inset Formula $p$
+\end_inset
+
+-covariante, enquanto um tentor tipo 
+\begin_inset Formula $(0,q)$
+\end_inset
+
+ é dito um tensor q-contravariante Nota: Por convenção um tensor do tipo 
+\begin_inset Formula $(0,0)$
+\end_inset
+
+ em V é simplesmente um elemento do corpo. 
+\begin_inset Newpage newpage
+\end_inset
+
+O conjunto 
+\begin_inset Formula $T^p_qV$
+\end_inset
+
+ pode ser equipado com um estrutura de espaço vetorial definindo 
+\begin_inset Formula \begin{eqnarray*}
+		\oplus : T^p_qV \times T^p_qV \to T^p_qV \\
+		 (T,S) \mapsto T \oplus S
+	\end{eqnarray*}
+\end_inset
+
+e 
+\begin_inset Formula \begin{eqnarray*}
+		\odot: K \times T^p_q V \to T^p_qV\\
+		(\lambda,T) \mapsto \lambda \odot T
+	\end{eqnarray*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Onde as operações são definidos no ponto.
+\end_layout
+
+\begin_layout Standard
+Definição: Seja 
+\begin_inset Formula $T \in T^p_qV$
+\end_inset
+
+ e 
+\begin_inset Formula $S \in T^r_sV$
+\end_inset
+
+. O produto tensorial entre 
+\begin_inset Formula $T$
+\end_inset
+
+ e 
+\begin_inset Formula $S$
+\end_inset
+
+ é o tensor 
+\begin_inset Formula $T \otimes S \in T^{p+r}_{q+s}V$
+\end_inset
+
+ definido por:
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{align*}
+		T \otimes S (\w_1, \dots, \w_p,\w_{p+1},\w_{p+r},v_1,\dots,v_q,v_{q+1},\dots,v_{q+s})& \\
+		:=T(\w_1, \dots, \w_p,v_1,\dots,v_q)S(\w_{p+1},\w_{p+r},v_{q+1},\dots,v_{q+s})
+	\end{align*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Com 
+\begin_inset Formula $\w_i \in V^*$
+\end_inset
+
+ e 
+\begin_inset Formula $v_i \in V$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Definição: Seja 
+\begin_inset Formula $(V,+,\vdot)$
+\end_inset
+
+ um espaço vetorial sobre 
+\begin_inset Formula $K$
+\end_inset
+
+. Um subconjunto 
+\begin_inset Formula $\mathcal{B} \subseteq V$
+\end_inset
+
+ é dita Base de Hamel para 
+\begin_inset Formula $V$
+\end_inset
+
+ se
+\end_layout
+
+\begin_layout Itemize
+Todo subconjunto finito de 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ é linearmente independente i.e 
+\begin_inset Formula \begin{equation*}
+			\sum_{i=1}^{N} \lambda^i b_i=0 \implies \lambda^i=0 \forall i
+		\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ é dito gerador do conjunto 
+\begin_inset Formula $V$
+\end_inset
+
+ i.e
+\end_layout
+
+\begin_deeper
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+			\forall v \in V: \exists v^1, \dots, v^M \in K : \exists b_1, \dots b_M : v= \sum_{i=1}^{M} v^ib_i
+		\end{equation*}
+\end_inset
+
+
+\end_layout
+
+\end_deeper
+\begin_layout Standard
+Podemos definir a segunda condição de forma mais simples, definindo o conjunto spannado por 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+		span_K(\mathcal{B}):= \{ \sum_{i=1}^{n} \lambda^ib_i| \lambda^i \in K  \wedge b_i \in \mathcal{B} \wedge n \geq 1\}=V
+	\end{equation*}
+\end_inset
+
+Proposição: Seja V um espaço vetorial e 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ uma base de Hamel. Então 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ é o span mínimo e o conjunto linearmente independente máximo de V.
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\lspan_K(S)=V \Rightarrow |S| \geq |\mathcal{B}|$
+\end_inset
+
+
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $S \text{ é linearmente independente} \Rightarrow |S| \leq |B| $
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Definição: Seja V um espaço vetorial de dimensão finita com base 
+\begin_inset Formula $\mathcal{B}=\qty{e_1,\dots, e_{dim V}}$
+\end_inset
+
+. A base dual da base 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ é uma única base 
+\begin_inset Formula $\mathcal{B'}=\qty{f^1, \dots, f^{dim V}}$
+\end_inset
+
+ de 
+\begin_inset Formula $V^*$
+\end_inset
+
+ tal que 
+\begin_inset Formula \begin{equation*}
+				f^i(e_j)=\delta^i_j
+			\end{equation*}
+\end_inset
+
+Definição : Seja V um espaço de dimensão finita sobre um corpo K com base 
+\begin_inset Formula $\mathcal{B}=\qty{e_1,\dots,e_{dim V}}$
+\end_inset
+
+ e seja 
+\begin_inset Formula $T \in T^p_q V$
+\end_inset
+
+. Nos definimos as componentes de um tensor na base 
+\begin_inset Formula $\mathcal{B}$
+\end_inset
+
+ sendo os números
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+		T^{a_1, \dots a_p}_{b_1, \dots,b_q}:= T(f^{a_1},\dots,f^{a_p},\w_{b_1},\dots,\w_{b_q})
+	\end{equation*}
+\end_inset
+
+E podemos expressar como uma combinação.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Formula \begin{equation*}
+		T = \underbrace{\sum_{a_1=1}^{\dim V}\!\cdots\!\sum_{b_q=1}^{\dim V}}_{p+q \text{ vezes}} T^{a_1\ldots a_p}_{\phantom{a_1\ldots a_p}b_1\ldots b_q} e_{a_1}\otimes\cdots\otimes e_{a_p} \otimes f^{b_1}\otimes \cdots\otimes f^{b_q},
+	\end{equation*}
+\end_inset
+
+
+\begin_inset Formula $\cL$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Section
+Determinantes
+\end_layout
+
+\end_body
+\end_document

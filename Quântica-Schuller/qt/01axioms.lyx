@@ -1,0 +1,6308 @@
+#LyX file created by tex2lyx 2.4
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin /home/nata/repo/LateX-notes/Quântica-Schuller/qt/
+\textclass article
+\use_default_options false
+\begin_modules
+theorems-ams
+tcolorbox
+\end_modules
+\maintain_unincluded_children no
+\language english
+\language_package none
+\inputencoding utf8
+\fontencoding T1
+\font_roman "default" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family default
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\paperfontsize 11
+\spacing single
+\use_hyperref true
+\pdf_title "Schuller's Lectures on Quantum Theory"
+\pdf_author "Frederic P. Schuller, Simon Rea"
+\pdf_bookmarks 0
+\pdf_bookmarksnumbered 0
+\pdf_bookmarksopen 0
+\pdf_bookmarksopenlevel 1
+\pdf_breaklinks 1
+\pdf_pdfborder 0
+\pdf_colorlinks 1
+\pdf_backref section
+\pdf_pdfusetitle 0
+\pdf_quoted_options "linkcolor=black,bookmarksnumbered=true,pdfencoding=unicode,pdfstartview={FitH},pdfcreator={pdfLaTeX/Overleaf}"
+\papersize a4
+\use_geometry false
+\use_package amsmath 2
+\use_package amssymb 2
+\use_package cancel 2
+\use_package esint 1
+\use_package mathdots 0
+\use_package mathtools 0
+\use_package mhchem 0
+\use_package stackrel 0
+\use_package stmaryrd 0
+\use_package undertilde 0
+\cite_engine basic
+\cite_engine_type default
+\biblio_style plain
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 0
+\use_minted 0
+\use_lineno false
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout Standard
+People discovered what was wrong with classical mechanics bit by bit and, consequently, the historical development of quantum mechanics was highly 
+\begin_inset Quotes eld
+\end_inset
+
+non-linear
+\begin_inset Quotes erd
+\end_inset
+
+. Rather than following this development, we will afford the luxury of having a well-working theory of quantum mechanics, and we will present it from the foundations up. We begin by writing down a list things we would like to have. 
+\end_layout
+
+\begin_layout Subsection
+
+\begin_inset Argument 1
+status collapsed
+
+
+\begin_layout Standard
+Desiderata
+\end_layout
+
+\end_inset
+
+Desiderata
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+protect
+\end_layout
+
+\end_inset
+
+
+\begin_inset Foot
+status collapsed
+
+
+\begin_layout Standard
+Educated term for 
+\begin_inset Quotes eld
+\end_inset
+
+wishlist
+\begin_inset Quotes erd
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A working theory of quantum mechanics would need to account for the following.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ben
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+[
+\end_layout
+
+\end_inset
+
+label=(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+alph*
+\end_layout
+
+\end_inset
+
+)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+]
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+item 
+\end_layout
+
+\end_inset
+
+
+\shape italic
+Measurements of observables, unlike in classical mechanics, don't just range over an interval 
+\begin_inset Formula $I\subseteq \R$
+\end_inset
+
+.
+\shape default
+
+\end_layout
+
+\begin_layout Standard
+Recall that in classical mechanics an observable is a map 
+\begin_inset Formula $F\cl\Gamma\to\R$
+\end_inset
+
+, where 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is the phase space of the system, typically given by the cotangent space 
+\begin_inset Formula $T^*Q$
+\end_inset
+
+ of some configuration manifold 
+\begin_inset Formula $Q$
+\end_inset
+
+. The map is taken to be at least continuous with respect to the standard topology on 
+\begin_inset Formula $\R$
+\end_inset
+
+ and an appropriate topology on 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+, and hence if 
+\begin_inset Formula $\Gamma$
+\end_inset
+
+ is connected, we have 
+\begin_inset Formula $F(\Gamma)=I\subseteq\R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Consider, for instance, the two-body problem. We have a potential 
+\begin_inset Formula $V(r)=-\tfrac{1}{r}$
+\end_inset
+
+ and, assuming that the angular momentum 
+\begin_inset Formula $L$
+\end_inset
+
+ is non-zero, the energy observable (or Hamiltonian) 
+\begin_inset Formula $H$
+\end_inset
+
+ satisfies 
+\begin_inset Formula $H(\Gamma)=[E_{\mathrm{min}},\infty)\subset \R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+However, measurements of the spectrum of the hydrogen atom give the following values for the energies (in electronvolts) assumed by the electron 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ {-13.6
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+times
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+tfrac
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+1
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+n2
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mid
+\end_layout
+
+\end_inset
+
+ n
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+N
+\end_layout
+
+\end_inset
+
++} 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+cup
+\end_layout
+
+\end_inset
+
+ (0,
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+infty
+\end_layout
+
+\end_inset
+
+). 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ Hence, we need to turn to new mathematics in which we can define a notion of observable that allows for a spectrum of measurement results for a quantum observable 
+\begin_inset Formula $A$
+\end_inset
+
+ of the form 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sigma
+\end_layout
+
+\end_inset
+
+(A)=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+text
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+discrete part 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+cup
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+text
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+ continuous part
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ An example would be the energies of the hydrogen atom 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+rCl
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sigma
+\end_layout
+
+\end_inset
+
+(H) & =
+\begin_inset space \space{}
+
+\end_inset
+
+& 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[baseline=($ (current bounding box.center)- (0,-6pt) $)]
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {1,2,...,9,10}{
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gray] (3-2/
+\backslash
+i,0.1) -- (3-2/
+\backslash
+i,-0.1);
+\end_layout
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+fill[lightgray]  (2.79,0.1) rectangle (5.5,-0.1);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[->] (0,0)--(6,0);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (1,-0.1) node[below=2pt]{$-13.6$ eV};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (2.8,-0.1) node[below=2pt]{$0$ eV};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ei
+\end_layout
+
+\end_inset
+
+ Note that one of the parts may actually be empty. For instance, as we will later show, the simple quantum harmonic oscillator has the following energy spectrum 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+rCl
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sigma
+\end_layout
+
+\end_inset
+
+(H) & =
+\begin_inset space \space{}
+
+\end_inset
+
+& 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[baseline=($ (current bounding box.center)- (0,-7.5pt) $)]
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {2,...,9}{
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[gray] (0.6*
+\backslash
+i,0.1) -- (0.6*
+\backslash
+i,-0.1);
+\end_layout
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (1.2,-0.1) node[below]{$
+\backslash
+tfrac{1}{2}
+\backslash
+hbar 
+\backslash
+omega$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (4,-0.1) node[below]{$(
+\backslash
+tfrac{1}{2}+n)
+\backslash
+hbar 
+\backslash
+omega$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[->] (0,0)--(6,0);
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ei
+\end_layout
+
+\end_inset
+
+ while the spectrum of the position operator 
+\begin_inset Formula $Q$
+\end_inset
+
+ is 
+\begin_inset Formula $\sigma(Q) =  \R$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Also, the continuous part need not be connected, as is the case with spectrum of the Hamiltonian an electron in a periodic potential 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+rCl
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sigma
+\end_layout
+
+\end_inset
+
+(H) & =
+\begin_inset space \space{}
+
+\end_inset
+
+& 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {0,1,2}{
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+fill[lightgray]  (1.8*
+\backslash
+i,0.1) rectangle (1+1.8*
+\backslash
+i,-0.1);
+\end_layout
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[->] (-0.7,0)--(5.3,0);
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ei
+\end_layout
+
+\end_inset
+
+ It turns out that self-adjoint linear maps on a complex Hilbert space provide a suitable formalism to describe the observables of quantum mechanics. 
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+item 
+\end_layout
+
+\end_inset
+
+
+\shape italic
+An irreducible impact that each measurement has on the state of a quantum system.
+\shape default
+
+\end_layout
+
+\begin_layout Standard
+The crucial example demonstrating this is the Stern-Gerlach experiment
+\begin_inset Index idx
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+Stern-Gerlach experiment
+\end_layout
+
+\end_inset
+
+, which consists in the following. Silver atoms are heated up in an oven and sent against a screen with a hole. The atoms passing through the hole are then subjected to an inhomogeneous magnetic field, which deflects them according to the component of their angular momentum in the direction of the field. Finally, a screen detects the various deflections.
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[every text node part/.style=align=center]
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {0,1,...,10} {
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[dashed,gray] (0.8,0) -- (2.5,2.25-0.45*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[fill=white] (0.9,1.5*sin 10) arc (10:351:1.5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[ultra thick] (2.5,2.5)--(2.5,0.18);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[ultra thick] (2.5,-0.18)--(2.5,-2.5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (-0.6,0)  node {Ag
+\backslash
+
+\backslash
+ atoms};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {1,...,9} {
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[dashed,gray] (2.4,0) -- (6.5,2.25-0.45*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {0,1,...,4} {
+\end_layout
+
+\begin_layout Plain Layout
+  
+\backslash
+foreach 
+\backslash
+j in {1,2,3} {
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[thick,->] (3+0.75*
+\backslash
+j,-2.3+0.9*
+\backslash
+i) -- (3+0.75*
+\backslash
+j,-2+0.9*
+\backslash
+i^1.1);
+\end_layout
+
+\begin_layout Plain Layout
+};};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+fill[lightgray] (6.5-0.1,2.25-0.45*9) rectangle (6.5+0.1,2.25-0.45);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[thick] (6.5,-2.5)--(6.5,2.5) node[above=2pt] {$S$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+fill[lightgray] (8.5-0.1,2.25-0.45*9) rectangle (8.5+0.1,2.25-8.5*0.45);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+fill[lightgray] (8.5-0.1,2.25-0.45*1.5) rectangle (8.5+0.1,2.25-0.45);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[thick] (8.5,-2.5)--(8.5,2.5) node[above=2pt] {$W
+\backslash
+tau
+\backslash
+varphi$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (4.5,-2.5) node[below=4pt] {inhomogeneous 
+\backslash
+
+\backslash
+ magnetic field};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Since the angular momentum distribution of the silver atoms coming from the oven is random, we would expect an even distribution of values of the component along the direction of the magnetic field to be recorded on the final screen, as in 
+\begin_inset Formula $S$
+\end_inset
+
+. However, the impact pattern actually detected is that on the 
+\begin_inset Formula $W\tau\varphi$
+\end_inset
+
+ screen. In fact, 50% of the incoming atoms impact at the top and we say that their angular momentum component is 
+\begin_inset Formula $\uparrow$
+\end_inset
+
+, and the other 50% hit the bottom region, and we say that their angular momentum component is 
+\begin_inset Formula $\downarrow$
+\end_inset
+
+. This is another instance of our earlier point: there seem to be only two possible values for the component of angular momentum along the direction of the magnetic field, i.e.
+\begin_inset space \space{}
+
+\end_inset
+
+the spectrum is discrete. Hence, this is not particularly surprising at this point.
+\end_layout
+
+\begin_layout Standard
+Let us now consider successive iterations of this experiment. Introduce some system of cartesian coordinates 
+\begin_inset Formula $(x,y,z)$
+\end_inset
+
+ and let 
+\begin_inset Formula $\mathrm{SG}(x)$
+\end_inset
+
+ and 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ denotes a Stern-Gerlach apparatus whose magnetic field points in the 
+\begin_inset Formula $x$
+\end_inset
+
+ and 
+\begin_inset Formula $z$
+\end_inset
+
+-direction, respectively.
+\end_layout
+
+\begin_layout Standard
+Suppose that we sent the atoms through a first 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ apparatus, and then we use the 
+\begin_inset Formula $z^\uparrow$
+\end_inset
+
+-output as the input of a second 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ apparatus. 
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[scale=0.5]
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (-2,2) -- (0,2);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (2,2) node {$
+\backslash
+mathrm{SG}(z)$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (0,0) rectangle (4,4);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (4,3.5) -- (7,3.5) node[above,midway] {$z^
+\backslash
+uparrow$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (4,0.5) -- (7,0.5) node[above,midway] {$z^
+\backslash
+downarrow$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (7,1.5) rectangle (11,5.5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (7,1) rectangle (8.5,-0.5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (11,5) -- (14,5)  node[above,midway] {$z^
+\backslash
+uparrow$} node[right] {100
+\backslash
+%};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw[dashed]  (11,2) -- (14,2) node[above,midway] {$z^
+\backslash
+downarrow$} node[right] {0
+\backslash
+%};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node at (9,3.5) {$
+\backslash
+mathrm{SG}(z)$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {1,...,5} {
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (7+0.3*
+\backslash
+i,1)--(7,1-0.3*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (7+0.3*
+\backslash
+i,-0.5)--(8.5,1-0.3*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+The second 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ apparatus finds no 
+\begin_inset Formula $z^\downarrow$
+\end_inset
+
+-atoms. This is not surprising since, intuitively, we 
+\begin_inset Quotes eld
+\end_inset
+
+filtered out
+\begin_inset Quotes erd
+\end_inset
+
+ all the 
+\begin_inset Formula $z^\downarrow$
+\end_inset
+
+-atoms with the first apparatus. Suppose now that we feed the 
+\begin_inset Formula $z^\uparrow$
+\end_inset
+
+ output of a 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ apparatus into a 
+\begin_inset Formula $\mathrm{SG}(x)$
+\end_inset
+
+ apparatus.
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[scale=0.5]
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (-2,2) -- (0,2);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (2,2) node {$
+\backslash
+mathrm{SG}(z)$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (0,0) rectangle (4,4);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (4,3.5) -- (7,3.5) node[above,midway] {$z^
+\backslash
+uparrow$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (4,0.5) -- (7,0.5) node[above,midway] {$z^
+\backslash
+downarrow$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (7,1.5) rectangle (11,5.5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (7,1) rectangle (8.5,-0.5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (11,5) -- (14,5)  node[above,midway] {$x^
+\backslash
+uparrow$} node[right] {50
+\backslash
+%};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (11,2) -- (14,2) node[above,midway] {$x^
+\backslash
+downarrow$} node[right] {50
+\backslash
+%};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node at (9,3.5) {$
+\backslash
+mathrm{SG}(x)$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {1,...,5} {
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (7+0.3*
+\backslash
+i,1)--(7,1-0.3*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (7+0.3*
+\backslash
+i,-0.5)--(8.5,1-0.3*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Experimentally, we find that about half of the atoms are detected in the state 
+\begin_inset Formula $x^\uparrow$
+\end_inset
+
+ and half in the state 
+\begin_inset Formula $x^\downarrow$
+\end_inset
+
+. This is, again, not surprising since we only filtered out the 
+\begin_inset Formula $z^\uparrow$
+\end_inset
+
+ atoms, and hence we can interpret this result as saying that the 
+\begin_inset Formula $x^\uparrow$
+\end_inset
+
+, 
+\begin_inset Formula $x^\downarrow$
+\end_inset
+
+ states are independent from the 
+\begin_inset Formula $z^\uparrow$
+\end_inset
+
+, 
+\begin_inset Formula $z^\downarrow$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+If our ideas of 
+\begin_inset Quotes eld
+\end_inset
+
+filtering states out
+\begin_inset Quotes erd
+\end_inset
+
+ is correct, then feeding the 
+\begin_inset Formula $x^\uparrow$
+\end_inset
+
+-output of the previous set-up to another 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ apparatus should clearly produce a 
+\begin_inset Formula $100\%$
+\end_inset
+
+ 
+\begin_inset Formula $z^\uparrow$
+\end_inset
+
+-output, since we already filtered out all the 
+\begin_inset Formula $z^\downarrow$
+\end_inset
+
+ ones in the previous step.
+\end_layout
+
+\begin_layout Standard
+\align center
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{tikzpicture}[scale=0.5]
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (-2,2) -- (0,2);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (2,2) node {$
+\backslash
+mathrm{SG}(z)$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (0,0) rectangle (4,4);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (4,3.5) -- (7,3.5) node[above,midway] {$z^
+\backslash
+uparrow$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (4,0.5) -- (7,0.5) node[above,midway] {$z^
+\backslash
+downarrow$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (7,1.5) rectangle (11,5.5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (11,5) -- (14,5)  node[above,midway] {$x^
+\backslash
+uparrow$} ;
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (11,2) -- (14,2) node[above,midway] {$x^
+\backslash
+downarrow$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+node at (9,3.5) {$
+\backslash
+mathrm{SG}(x)$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (7,1) rectangle (8.5,-0.5);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {1,...,5} {
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (7+0.3*
+\backslash
+i,1)--(7,1-0.3*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (7+0.3*
+\backslash
+i,-0.5)--(8.5,1-0.3*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (14,2.5) rectangle (15.5,1);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+foreach 
+\backslash
+i in {1,...,5} {
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (14+0.3*
+\backslash
+i,2.5)--(14,2.5-0.3*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (14+0.3*
+\backslash
+i,2-1)--(15.5,2.5-0.3*
+\backslash
+i);
+\end_layout
+
+\begin_layout Plain Layout
+};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw  (14,3) rectangle (18,7);
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (16,5) node {$
+\backslash
+mathrm{SG}(z)$};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (18,6.5) -- (21,6.5) node[above,midway] {$z^
+\backslash
+uparrow$} node[right] {50
+\backslash
+%};
+\end_layout
+
+\begin_layout Plain Layout
+
+\backslash
+draw (18,3.5) -- (21,3.5) node[above,midway] {$z^
+\backslash
+downarrow$} node[right] {50
+\backslash
+%};
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{tikzpicture}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+Surprisingly, the output is again 
+\begin_inset Formula $50$
+\end_inset
+
+-
+\begin_inset Formula $50$
+\end_inset
+
+. The idea behind this result is the following. The 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ apparatus left the atoms in a state such that a repeated measurement with the 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ apparatus would give the same result, and similarly for the 
+\begin_inset Formula $\mathrm{SG}(x)$
+\end_inset
+
+ apparatus. However, the measurement of the 
+\begin_inset Formula $\mathrm{SG}(x)$
+\end_inset
+
+ apparatus somehow altered the state of the atoms in such a way as to 
+\begin_inset Quotes eld
+\end_inset
+
+reset
+\begin_inset Quotes erd
+\end_inset
+
+ them with respect to a measurement by the 
+\begin_inset Formula $\mathrm{SG}(z)$
+\end_inset
+
+ apparatus. For more details on the Stern-Gerlach experiment and further conclusions one can draw from its results, you should consult the book 
+\shape italic
+Modern Quantum Mechanics
+\shape default
+ by J. J. Sakurai. The conclusion that we are interested in here is that measurements can alter the state of a system.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+item 
+\end_layout
+
+\end_inset
+
+
+\shape italic
+Even if the state 
+\begin_inset Formula $\rho$
+\end_inset
+
+ of a quantum system is completely known, the only prediction one can make for the measurement of some observable 
+\begin_inset Formula $A$
+\end_inset
+
+ is the probability that the measured value, which is an element of the spectrum 
+\begin_inset Formula $\sigma(A)$
+\end_inset
+
+, lies within a Borel-measurable subset 
+\begin_inset Formula $E\subseteq \R$
+\end_inset
+
+, denoted by 
+\begin_inset Formula $\mu^A_{\rho}(E)$
+\end_inset
+
+
+\shape default
+.
+\end_layout
+
+\begin_layout Standard
+In particular, one cannot predict which concrete outcome an isolated measurement will produce. This is even more annoying given that the precise impact that a measurement has on the state of the system (see previous point) depends on the observed outcome of the measurement. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+een
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+A suitable theory that accommodates all known experimental facts has been developed between 1900 and 1927 on the physics side by, among others, Schrödinger, Heisenberg and Dirac, and on the mathematical side almost single-handedly by von Neumann who invented a massive proportion of a field known today as functional analysis.
+\end_layout
+
+\begin_layout Subsection
+The axioms of quantum mechanics
+\end_layout
+
+\begin_layout Standard
+We will now present the axioms of quantum mechanics by using notions and terminology that will be defined later in the course. In this sense, this section constitutes a preview of the next few lectures.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Flex Color Box
+status collapsed
+
+\begin_layout Standard
+
+\begin_inset Argument 1
+status collapsed
+
+
+\begin_layout Standard
+colframe=blue!10!black,before skip=10pt,after skip=10pt
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{axiom}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+[
+\end_layout
+
+\end_inset
+
+Quantum systems and states
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+]
+\end_layout
+
+\end_inset
+
+ To every quantum system there is associated a separable complex Hilbert space 
+\begin_inset Formula $(\mathcal{H},+,\cdot,\langle \cdot | \cdot \rangle)$
+\end_inset
+
+. The states of the system are all positive, trace-class linear maps 
+\begin_inset Formula $\rho\cl \mathcal{H}\to \mathcal{H}$
+\end_inset
+
+ for which 
+\begin_inset Formula $\Tr\rho=1$
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{axiom}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+br
+\end_layout
+
+\end_inset
+
+ Throughout the quantum mechanics literature, it is stated that the unit, or normalised, elements 
+\begin_inset Formula $\psi\in\mathcal{H}$
+\end_inset
+
+ (that is, 
+\begin_inset Formula $\langle\psi|\psi\rangle=1$
+\end_inset
+
+) are the states of the quantum system. This is not correct.
+\end_layout
+
+\begin_layout Standard
+States can be pure or mixed. A state 
+\begin_inset Formula $\rho\cl \mathcal{H}\to \mathcal{H}$
+\end_inset
+
+ is called 
+\emph on
+pure
+\emph default
+ if 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+exists
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathcal
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+H
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ : 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+alpha
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathcal
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+H
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ : 
+\begin_inset space \space{}
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rho
+\end_layout
+
+\end_inset
+
+(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+alpha
+\end_layout
+
+\end_inset
+
+) = 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+frac
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+langle
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+|
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+alpha
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rangle
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+langle
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+|
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rangle
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ Thus, we can associate to each pure state 
+\begin_inset Formula $\rho$
+\end_inset
+
+ an element 
+\begin_inset Formula $\psi\in\mathcal{H}$
+\end_inset
+
+. However, this correspondence is not one-to-one. Even if we restrict to pure states and impose the normalisation condition, there can be many 
+\begin_inset Formula $\psi\in\mathcal{H}$
+\end_inset
+
+ representing the same pure state 
+\begin_inset Formula $\rho$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+Therefore, it is wrong to say that the states of the quantum system are the normalised elements of the Hilbert space, since they do not represent all the states of the system, and do not even represent uniquely the states that they do represent. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+er
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The terms used in Axiom 1 are defined as follows.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bd
+\end_layout
+
+\end_inset
+
+ A 
+\emph on
+complex Hilbert space
+\emph default
+
+\begin_inset Index idx
+range none
+pageformat default
+status collapsed
+
+\begin_layout Plain Layout
+Hilbert space
+\end_layout
+
+\end_inset
+
+ is a tuple 
+\begin_inset Formula $(\mathcal{H},+,\cdot,\langle \cdot | \cdot \rangle)$
+\end_inset
+
+ where 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+ is a set 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $+$
+\end_inset
+
+ is a map 
+\begin_inset Formula $+\cl\mathcal{H}\times \mathcal{H}\to \mathcal{H}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\cdot$
+\end_inset
+
+ is a map 
+\begin_inset Formula $\cdot \cl \C \times \mathcal{H}\to \mathcal{H}$
+\end_inset
+
+ (typically suppressed in the notation) 
+\end_layout
+
+\begin_layout Standard
+such that the triple 
+\begin_inset Formula $(\mathcal{H},+,\cdot)$
+\end_inset
+
+ is a vector space over 
+\begin_inset Formula $\C$
+\end_inset
+
+, and 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\langle \cdot | \cdot \rangle$
+\end_inset
+
+ is a 
+\emph on
+sesqui-linear
+\begin_inset Foot
+status collapsed
+
+
+\begin_layout Standard
+sesqui is Latin for 
+\begin_inset Quotes eld
+\end_inset
+
+one and a half
+\begin_inset Quotes erd
+\end_inset
+
+.
+\end_layout
+
+\end_inset
+
+inner product
+\emph default
+, i.e.
+\begin_inset space \space{}
+
+\end_inset
+
+a map 
+\begin_inset Formula $\langle \cdot | \cdot \rangle\cl\mathcal{H}\times \mathcal{H}\to \mathcal{H}$
+\end_inset
+
+ satisfying 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ben
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+[
+\end_layout
+
+\end_inset
+
+label=(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+roman*
+\end_layout
+
+\end_inset
+
+)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+]
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\langle \varphi|\psi\rangle=\overline{\langle \psi|\varphi\rangle}$
+\end_inset
+
+
+\begin_inset space \hfill{}
+
+\end_inset
+
+(conjugate symmetry/Hermitian property) 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\langle \varphi|z\psi_1+\psi_2\rangle=z\langle \varphi|\psi_1\rangle+\langle \varphi|\psi_2\rangle$
+\end_inset
+
+ 
+\begin_inset space \hfill{}
+
+\end_inset
+
+(linearity in the second argument) 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\langle \psi | \psi\rangle \geq 0$
+\end_inset
+
+ and 
+\begin_inset Formula $\langle \psi|\psi\rangle = 0 \Leftrightarrow \psi = 0$
+\end_inset
+
+ 
+\begin_inset space \hfill{}
+
+\end_inset
+
+(positive-definiteness) 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+een
+\end_layout
+
+\end_inset
+
+ for all 
+\begin_inset Formula $\varphi,\psi_1,\psi_2\in\mathcal{H}$
+\end_inset
+
+ and 
+\begin_inset Formula $z\in \C$
+\end_inset
+
+, 
+\end_layout
+
+\begin_layout Standard
+and moreover 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+ is a 
+\emph on
+complete metric space
+\emph default
+ with respect to the metric induced by the norm induced in turn by the sesqui-linear map 
+\begin_inset Formula $\langle \cdot | \cdot \rangle$
+\end_inset
+
+. Explicitly, for every sequence 
+\begin_inset Formula $\phi\cl \N \to \mathcal{H}$
+\end_inset
+
+ that satisfies the 
+\emph on
+Cauchy property
+\emph default
+, namely 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varepsilon
+\end_layout
+
+\end_inset
+
+ > 0 : 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+exists
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ N
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+N
+\end_layout
+
+\end_inset
+
+ : 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ n,m 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+geq
+\end_layout
+
+\end_inset
+
+ N : 
+\begin_inset space \space{}
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+|
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+phi
+\end_layout
+
+\end_inset
+
+n-
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+phi
+\end_layout
+
+\end_inset
+
+m
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+|
+\end_layout
+
+\end_inset
+
+< 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varepsilon
+\end_layout
+
+\end_inset
+
+, 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ where 
+\begin_inset Formula $\phi_n:=\phi(n)$
+\end_inset
+
+ and 
+\begin_inset Formula $\|\psi\|:=\sqrt{\langle \psi | \psi \rangle}$
+\end_inset
+
+, then the sequence converges in 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+, i.e.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+exists
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varphi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathcal
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+H
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+:
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varepsilon
+\end_layout
+
+\end_inset
+
+ > 0 : 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+exists
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ N
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+N
+\end_layout
+
+\end_inset
+
+ : 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ n 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+geq
+\end_layout
+
+\end_inset
+
+ N : 
+\begin_inset space \space{}
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+|
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varphi
+\end_layout
+
+\end_inset
+
+-
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+phi
+\end_layout
+
+\end_inset
+
+n
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+|
+\end_layout
+
+\end_inset
+
+< 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varepsilon
+\end_layout
+
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+ Note that the 
+\begin_inset Formula $\C$
+\end_inset
+
+-vector space 
+\begin_inset Formula $(\mathcal{H},+,\cdot)$
+\end_inset
+
+ need not be finite-dimensional and, in fact, we will mostly work with infinite-dimensional Hilbert spaces.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bd
+\end_layout
+
+\end_inset
+
+ A map 
+\begin_inset Formula $A\cl\mathcal{D}_A\to \mathcal{H}$
+\end_inset
+
+, where the subspace 
+\begin_inset Formula $\mathcal{D}_A\subseteq \mathcal{H}$
+\end_inset
+
+ is called the 
+\emph on
+domain
+\emph default
+ of 
+\begin_inset Formula $A$
+\end_inset
+
+, is a 
+\emph on
+linear map
+\emph default
+ if 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varphi
+\end_layout
+
+\end_inset
+
+,
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathcal
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+D
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+A:
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ z 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+C
+\end_layout
+
+\end_inset
+
+ : 
+\begin_inset space \space{}
+
+\end_inset
+
+A(z
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varphi
+\end_layout
+
+\end_inset
+
++
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+)=zA(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varphi
+\end_layout
+
+\end_inset
+
+)+A(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+). 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+ From now on, if there is no risk of confusion, we will write 
+\begin_inset Formula $A\varphi:=A(\varphi)$
+\end_inset
+
+ in order to spare some brackets. We will be particularly interested in special types of linear map.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+% 
+\backslash
+bd
+\end_layout
+
+\begin_layout Plain Layout
+% A linear map $A
+\backslash
+cl
+\backslash
+mathcal{D}_A
+\backslash
+to 
+\backslash
+mathcal{H}$ is said to be
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+begin{itemize}
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+item 
+\backslash
+emph{densely defined} if $
+\backslash
+mathcal{D}_A$ is 
+\backslash
+emph{dense} in $
+\backslash
+mathcal{H}$, i.e.
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+bse
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+forall 
+\backslash
+, 
+\backslash
+psi
+\backslash
+in 
+\backslash
+mathcal{H} : 
+\backslash
+exists 
+\backslash
+, 
+\backslash
+alpha 
+\backslash
+in 
+\backslash
+mathcal{D}_A : 
+\backslash
+forall 
+\backslash
+, 
+\backslash
+varepsilon >0 :
+\backslash
+ 
+\backslash
+|
+\backslash
+alpha-
+\backslash
+psi
+\backslash
+|<
+\backslash
+varepsilon
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+ese
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+item 
+\backslash
+emph{positive} if 
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+bse
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+forall 
+\backslash
+, 
+\backslash
+psi
+\backslash
+in
+\backslash
+mathcal{D}_A : 
+\backslash
+ 
+\backslash
+langle
+\backslash
+psi|A
+\backslash
+psi
+\backslash
+rangle
+\backslash
+geq 0
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+ese
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+item of 
+\backslash
+emph{trace-class} if $
+\backslash
+mathcal{D}_A=
+\backslash
+mathcal{H}$ and, for any orthonormal basis $
+\backslash
+{e_n
+\backslash
+}$ of $
+\backslash
+mathcal{H}$, the sum/series
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+bse
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+sum_n 
+\backslash
+langle e_n|Ae_n
+\backslash
+rangle < 
+\backslash
+infty.
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+ese
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+end{itemize}
+\end_layout
+
+\begin_layout Plain Layout
+% 
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bd
+\end_layout
+
+\end_inset
+
+ A linear map 
+\begin_inset Formula $A\cl\mathcal{D}_A\to \mathcal{H}$
+\end_inset
+
+ is 
+\emph on
+densely defined
+\emph default
+ if 
+\begin_inset Formula $\mathcal{D}_A$
+\end_inset
+
+ is 
+\emph on
+dense
+\emph default
+ in 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+, i.e.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathcal
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+H
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ : 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varepsilon
+\end_layout
+
+\end_inset
+
+ >0: 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+exists
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+alpha
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathcal
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+D
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+A :
+\begin_inset space \space{}
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+|
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+alpha
+\end_layout
+
+\end_inset
+
+-
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+|
+\end_layout
+
+\end_inset
+
+<
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+varepsilon
+\end_layout
+
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bd
+\end_layout
+
+\end_inset
+
+ A linear map 
+\begin_inset Formula $A\cl\mathcal{D}_A\to \mathcal{H}$
+\end_inset
+
+ is said to be 
+\emph on
+positive
+\emph default
+ if 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+forall
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+in
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathcal
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+D
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+A : 
+\begin_inset space \space{}
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+langle
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+|A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+psi
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rangle
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+geq
+\end_layout
+
+\end_inset
+
+ 0. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bd
+\end_layout
+
+\end_inset
+
+ A linear map 
+\begin_inset Formula $A\cl\mathcal{D}_A\to \mathcal{H}$
+\end_inset
+
+ is said to be of 
+\emph on
+trace-class
+\emph default
+ if 
+\begin_inset Formula $\mathcal{D}_A=\mathcal{H}$
+\end_inset
+
+ and, for any orthonormal basis 
+\begin_inset Formula $\{e_n\}$
+\end_inset
+
+ of 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+, the sum/series 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sum
+\end_layout
+
+\end_inset
+
+n 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+langle
+\end_layout
+
+\end_inset
+
+ en|Aen
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rangle
+\end_layout
+
+\end_inset
+
+ < 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+infty
+\end_layout
+
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+ If 
+\begin_inset Formula $A\cl\mathcal{H}\to \mathcal{H}$
+\end_inset
+
+ is of trace-class, one can show that the value of 
+\begin_inset Formula $\sum_n \langle e_n|Ae_n\rangle$
+\end_inset
+
+ does not depend on the choice of orthonormal basis 
+\begin_inset Formula $\{e_n\}$
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bd
+\end_layout
+
+\end_inset
+
+ Let 
+\begin_inset Formula $A\cl\mathcal{H}\to \mathcal{H}$
+\end_inset
+
+ be of trace-class. Then the 
+\emph on
+trace
+\emph default
+ of 
+\begin_inset Formula $A$
+\end_inset
+
+ is 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+Tr
+\end_layout
+
+\end_inset
+
+ A :=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+sum
+\end_layout
+
+\end_inset
+
+n 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+langle
+\end_layout
+
+\end_inset
+
+ en|Aen
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rangle
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ where 
+\begin_inset Formula $\{e_n\}$
+\end_inset
+
+ is any orthonormal basis of 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Flex Color Box
+status collapsed
+
+\begin_layout Standard
+
+\begin_inset Argument 1
+status collapsed
+
+
+\begin_layout Standard
+colframe=blue!10!black
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{axiom}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+[
+\end_layout
+
+\end_inset
+
+Observables
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+]
+\end_layout
+
+\end_inset
+
+ The observables of a quantum system are the self-adjoint linear maps 
+\begin_inset Formula $A\cl\mathcal{D}_A\to \mathcal{H}$
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{axiom}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+ While the notion of a self-adjoint map is easy to define in finite-dimensional spaces, it is much more subtle for infinite-dimensional spaces.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bd
+\end_layout
+
+\end_inset
+
+ A densely defined linear map 
+\begin_inset Formula $A\cl\mathcal{D}_A\to \mathcal{H}$
+\end_inset
+
+ is said to be of 
+\emph on
+self-adjoint
+\emph default
+ if it coincides with its adjoint map 
+\begin_inset Formula $A^*\cl\mathcal{D}_{A^*}\to \mathcal{H}$
+\end_inset
+
+, that is 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\mathcal{D}_A=\mathcal{D}_{A^*}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\forall \, \varphi\in\mathcal{D}_A : \ A\varphi=A^*\varphi$
+\end_inset
+
+. 
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+%The subtle part is the definition of the adjoint map itself.
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bd
+\end_layout
+
+\end_inset
+
+ The 
+\emph on
+adjoint map
+\emph default
+ 
+\begin_inset Formula $A^*\cl\mathcal{D}_{A^*}\to \mathcal{H}$
+\end_inset
+
+ of a linear map 
+\begin_inset Formula $A\cl\mathcal{D}_A\to \mathcal{H}$
+\end_inset
+
+ is defined by 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $\mathcal{D}_{A^*}:=\{\psi\in\mathcal{H}\mid \forall \, \alpha \in \mathcal{D}_A:\exists \, \eta \in \mathcal{H} : \langle\psi|A\alpha\rangle=\langle\eta|\alpha\rangle\}$
+\end_inset
+
+ 
+\end_layout
+
+\begin_layout Itemize
+
+\begin_inset Formula $A^*\psi:=\eta$
+\end_inset
+
+. 
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ed
+\end_layout
+
+\end_inset
+
+ We will later show that the adjoint map is well-defined, i.e.
+\begin_inset space \space{}
+
+\end_inset
+
+for each 
+\begin_inset Formula $\alpha\in\mathcal{D}_A$
+\end_inset
+
+ and 
+\begin_inset Formula $\psi\in\mathcal{H}$
+\end_inset
+
+ there exists at most one 
+\begin_inset Formula $\eta\in\mathcal{H}$
+\end_inset
+
+ such that 
+\begin_inset Formula $\langle\psi|A\alpha\rangle = \langle\eta|\alpha\rangle$
+\end_inset
+
+.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+br
+\end_layout
+
+\end_inset
+
+ If we defined 
+\begin_inset Formula $\mathcal{D}_{A^*}$
+\end_inset
+
+ by requiring that 
+\begin_inset Formula $\eta\in \mathcal{D}_{A}$
+\end_inset
+
+, we would obtain a notion of self-adjointness which has undesirable properties. In particular, the spectrum (to be defined later) of a self-adjoint operator would not be guaranteed to be a subset of 
+\begin_inset Formula $\R$
+\end_inset
+
+. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+er
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Flex Color Box
+status collapsed
+
+\begin_layout Standard
+
+\begin_inset Argument 1
+status collapsed
+
+
+\begin_layout Standard
+colframe=blue!10!black
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{axiom}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+[
+\end_layout
+
+\end_inset
+
+Measurement
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+]
+\end_layout
+
+\end_inset
+
+ The probability that a measurement of an observable 
+\begin_inset Formula $A$
+\end_inset
+
+ on a system that is in the state 
+\begin_inset Formula $\rho$
+\end_inset
+
+ yields a result in the Borel set 
+\begin_inset Formula $E\subseteq \R$
+\end_inset
+
+ is given by 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mu
+\end_layout
+
+\end_inset
+
+A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rho
+\end_layout
+
+\end_inset
+
+(E):=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+Tr
+\end_layout
+
+\end_inset
+
+(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+P
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \negthinspace{}
+
+\end_inset
+
+A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+(E)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+circ
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rho
+\end_layout
+
+\end_inset
+
+) 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ where the map 
+\begin_inset Formula $\mathrm{P}_{\!A}\cl \Borel(\R)\to\mathcal{L}(\mathcal{H})$
+\end_inset
+
+, from the Borel-measurable subsets of 
+\begin_inset Formula $\R$
+\end_inset
+
+ to the Banach space of bounded linear maps on 
+\begin_inset Formula $\mathcal{H}$
+\end_inset
+
+, is the unique projection-valued measure that is associated with the self-adjoint map 
+\begin_inset Formula $A$
+\end_inset
+
+ according to the spectral theorem.
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{axiom}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+We will later see that the composition of a bounded linear map with a trace-class map is again of trace-class, so that 
+\begin_inset Formula $\Tr(\mathrm{P}_{\!A}(E)\circ\rho)$
+\end_inset
+
+ is well-defined. For completeness, the spectral theorem states that for any self-adjoint map 
+\begin_inset Formula $A$
+\end_inset
+
+ there exists a projection-valued measure 
+\begin_inset Formula $\mathrm{P}_{\!A}$
+\end_inset
+
+ such that 
+\begin_inset Formula $A$
+\end_inset
+
+ can be represented in terms of the Lebesgue-Stieltjes integral as 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ A = 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+int
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+R
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+lambda
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+d{
+\backslash
+mathrm}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+P
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \negthinspace{}
+
+\end_inset
+
+A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+lambda
+\end_layout
+
+\end_inset
+
+). 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ This is the infinite-dimensional analogue of the diagonalisation theorem for symmetric or Hermitian matrices on finite-dimensional vector spaces, and it is the theorem in which the first half of the course will find its climax.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Flex Color Box
+status collapsed
+
+\begin_layout Standard
+
+\begin_inset Argument 1
+status collapsed
+
+
+\begin_layout Standard
+colframe=blue!10!black,before skip=10pt
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{axiom}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+[
+\end_layout
+
+\end_inset
+
+Unitary dynamics
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+]
+\end_layout
+
+\end_inset
+
+ In a time interval 
+\begin_inset Formula $(t_1,t_2)\subseteq \R$
+\end_inset
+
+ in which no measurement occurs, the state 
+\begin_inset Formula $\rho$
+\end_inset
+
+ at time 
+\begin_inset Formula $t_1$
+\end_inset
+
+, denoted 
+\begin_inset Formula $\rho(t_1)$
+\end_inset
+
+, is related to the state 
+\begin_inset Formula $\rho$
+\end_inset
+
+ at time 
+\begin_inset Formula $t_2$
+\end_inset
+
+, denoted 
+\begin_inset Formula $\rho(t_2)$
+\end_inset
+
+, by 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rho
+\end_layout
+
+\end_inset
+
+(t2) = U(t2-t1)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rho
+\end_layout
+
+\end_inset
+
+(t1) U
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+-1
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+(t2-t1) 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ with the unitary evolution operator 
+\begin_inset Formula $U$
+\end_inset
+
+ defined as 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ U(t) := 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+exp
+\end_layout
+
+\end_inset
+
+(-
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+tfrac
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+i
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+hbar
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+Ht), 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ where 
+\begin_inset Formula $H$
+\end_inset
+
+ is the energy observable and, for any observable 
+\begin_inset Formula $A$
+\end_inset
+
+ and 
+\begin_inset Formula $f\cl \R\to \C$
+\end_inset
+
+, we define 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ f(A):=
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+int
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+R
+\end_layout
+
+\end_inset
+
+ f(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+lambda
+\end_layout
+
+\end_inset
+
+) 
+\begin_inset space \thinspace{}
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+d{
+\backslash
+mathrm}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+P
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \negthinspace{}
+
+\end_inset
+
+A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+lambda
+\end_layout
+
+\end_inset
+
+). 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{axiom}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+ Note that, as was the case for the previous axiom, the spectral theorem is crucial since it is needed to define the unitary evolution operator.
+\end_layout
+
+\begin_layout Standard
+
+\begin_inset Flex Color Box
+status collapsed
+
+\begin_layout Standard
+
+\begin_inset Argument 1
+status collapsed
+
+
+\begin_layout Standard
+colframe=blue!10!black,before skip=10pt
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+begin{axiom}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+[
+\end_layout
+
+\end_inset
+
+Projective dynamics
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+]
+\end_layout
+
+\end_inset
+
+ The state 
+\begin_inset Formula $\rho_{\mathrm{after}}$
+\end_inset
+
+ of a quantum system immediately following the measurement of an observable 
+\begin_inset Formula $A$
+\end_inset
+
+ is 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+bse
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rho
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+after
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ := 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+frac
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+P
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \negthinspace{}
+
+\end_inset
+
+A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+(E)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+circ
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rho
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+before
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+circ
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+P
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \negthinspace{}
+
+\end_inset
+
+A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+(E)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+Tr
+\end_layout
+
+\end_inset
+
+(
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+P
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \negthinspace{}
+
+\end_inset
+
+A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+(E)
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+circ
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+rho
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+before
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+circ
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+mathrm
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+P
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+{
+\end_layout
+
+\end_inset
+
+
+\begin_inset space \negthinspace{}
+
+\end_inset
+
+A
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+(E))
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+}
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+ese
+\end_layout
+
+\end_inset
+
+ where 
+\begin_inset Formula $\rho_{\mathrm{before}}$
+\end_inset
+
+ is the state immediately preceding the measurement and 
+\begin_inset Formula $E\subseteq\R$
+\end_inset
+
+ is the smallest Borel set in which the actual outcome of the measurement happened to lie. 
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+\backslash
+end{axiom}
+\end_layout
+
+\end_inset
+
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document

@@ -1,0 +1,73 @@
+\begin{problem}
+	Denote por $C^1[a, b]$ o conjunto das funções contínuas diferenciáveis $\psi : [a, b] \to
+	\mathbb{R}$. 
+	
+	Defina a seguinte aplicação ($\psi'$ indica a derivada)
+	\begin{equation*}
+		\norm{\psi}_C^1:= \sup_{t \in [a,b]}|\psi(t)|+\sup_{t \in [a,b]}|\psi'(t)|
+	\end{equation*}
+	Prove que $\norm{\cdot}_{C^1}$ ´e uma norma e $\left(C^1[a,b], \norm{\cdot}_C^1\right)$ é de Banach. Generalizar para
+	funções de classe $C^r$. Analisar a convergência da sequencia 
+	$\phi(t)=\frac{t^n}{n}-\frac{t^{n+1}}{n+1}$
+	\end{problem}
+	
+	\begin{proof}
+	Primeiro, irei demonstrar que $\norm{\cdot}$ é de fato uma norma em $C^1$, irei omitir o subindice da norma quando não houver ambiguidade. Como  os supremos estão em conjuntos de valores que são não-negativos $(|\psi(t)|)$ temos que a essa aplicação é não negativa. Suponha que $\norm{\psi}=0$, então a soma dos supremos deve ser nula mas como cada um deles é necessariamente não negativo teremos que cada um individualmente tem que ser nulo. Mas se o supremo do  valor absoluto do conjunto imagem de uma função for nula então ela é identicamente nula. Reciprocamente, se a função for a função nula temos que a sua norma é nula. Portanto $\norm{\psi}=0 \iff 0$. Agora considere a função $\alpha \psi$ dada de forma usual, onde $\alpha \in \mathbb{F}$. Temos que 
+	\begin{align}
+		\norm{\alpha \psi}&=\sup_{t \in [a,b]}|\alpha \psi(t)|+\sup_{t \in [a,b]}|\alpha \psi'(t)|
+		\\&=\sup_{t \in [a,b]}|\alpha|| \psi(t)|+\sup_{t \in [a,b]}|\alpha|| \psi'(t)|
+	\end{align}
+	Como o supremo em relação ao conjunto imagem está apenas no parâmetro $t$. Temos que isso é equivalente a
+	\begin{align}
+		\norm{\alpha \psi}&=|\alpha|(\sup_{t \in [a,b]}| \psi(t)|+\sup_{t \in [a,b]}| \psi'(t)|)=|\alpha|\norm{\psi}
+	\end{align}
+	Agora, partirei para a desigualdade triangular, primeiro notando que  
+	\begin{equation*}
+		\sup_{t \in [a,b]}|\psi(t)+\phi(t)|\leq \sup_{t \in [a,b]}|\psi(t)|+\sup_{t \in [a,b]}|\phi(t)|
+	\end{equation*}
+	Então, teremos que
+	
+	\begin{equation*}
+		\norm{\psi +\phi}\leq \sup_{t \in [a,b]}|\psi(t)|+\sup_{t \in [a,b]}|\phi(t)|+\sup_{t \in [a,b]}|\psi'(t)|+\sup_{t \in [a,b]}|\phi'(t)|=\norm{\psi}+\norm{\phi}
+	\end{equation*}
+	Então, essa aplicação é de fato uma norma em $C^1[a,b]$
+	Agora, seja $f_n \in C^1$ de Cauchy. Então, seja $d(f,g):=\norm{f-g}$
+	Temos que 
+	
+	\begin{equation*}
+		\forall \epsilon, \exists N \in \mathbb{N}; \forall n,m \ge N \implies \norm{f_n-f_m}\le \epsilon
+	\end{equation*}
+	Mas isso é o mesmo que dizer
+	
+	\begin{equation*}
+		\norm{f_n-f_m}_\infty \le \epsilon 
+	\end{equation*}
+	e
+	
+	
+	\begin{equation*}
+		\norm{f'_n-f'_m}_\infty \le \epsilon 
+	\end{equation*}
+	
+	Isso leva que as sequencias de números reais $f_n(x)$ são de cauchy, como  são convergentes uniformemente, então seja $f(x)= \lim_{n} f_n(x)$ e como é uma convergência uniforme a sua derivada também converge uniformemente existe então $f \in C^1$ Podemos tomar  $m \to \infty$ e dai teremos que $f=\lim_{n} f_n$. Logo, o $C$ é completo. Então, ao tomar também $m \to \infty$ na norma do $C^1$ teremos 
+	
+	\begin{equation*}
+		\norm{f_n-f}= \sup_{t \in [a,b]}|f_n(x)-f(x)|+ \sup_{t \in [a,b]}|f'_n(x)-f'(x)| \le \epsilon
+	\end{equation*}
+	
+	\end{proof}
+	
+\begin{problem}
+Seja $c = c(\mathbb{N})$ e $c_0 = c_0(\mathbb{N})$ os conjuntos das sequencias $\alpha =(\alpha_n)$cujos limites 
+$\lim \alpha_n$ existem e $\lim \alpha_n = 0$, respetivamente. Prove que esses conjuntos s˜ao
+subespaços fechados de $l^\infty(\mathbb{N})$ e, portanto, são de Banach com a norma $\norm{\alpha}_\infty =
+\sup_{n} |\alpha_n|.	$		
+\end{problem}
+\begin{proof}
+	Seja $x \in c$. Como é uma sequencia convergente temos que ela será limitada. De fato, digamos que ela convirja para $a$ então para $n \ge N$ temos que $x_n \in B(a,\epsilon)$ com $\epsilon$ fixo qualquer. E para $n<N$ temos finitos numeros $x_1,x_2, \dots x_{N}$. Tomando o máximo de todos esses numeros temos que $|x_n|\geq M \, ,\forall n \in \mathbb{N}$. Logo a sequencia é limitada então existe $\norm{x}=\sup_{n} |x_n|$. Portanto, $x \in l^\infty$. Agora basta mostrar que ele é fechado. Tomando então, um ponto pertencente ao fecho, i.e, $x \in \bar{c} \iff x= \lim_{k} x^k, \textbf{ com} x^k \in c$. 
+	Considerando
+	\begin{align*}
+		\norm{x-a}\leq \norm{x-a_k}+\norm{a_k-a}
+	\end{align*}
+	Onde $a_k$ é a sequencia tal que $a=\lim_{k}a_k$ dada por $\lim_n x^k_n=a_k$
+\end{proof}
